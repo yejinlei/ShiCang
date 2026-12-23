@@ -437,7 +437,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     const dyns=new Set(), gens=new Set();
     works.forEach(w=>{ if(w._d) dyns.add(w._d); if(w._g) gens.add(w._g); });
     const DYNO=['先秦','六朝','唐','五代','宋','元','明','明清','清'];
-    const GENO=['诗','词','曲','辞','其他'];
+    const GENO=['诗','词','曲','辞','文','其他'];
     selectDyn.innerHTML = '<option value="">全部朝代</option>'
       + DYNO.filter(d=>dyns.has(d)).map(d=>'<option value="'+d+'">'+d+'</option>').join('')
       + [...dyns].filter(d=>!DYNO.includes(d)).sort().map(d=>'<option value="'+d+'">'+d+'</option>').join('');
