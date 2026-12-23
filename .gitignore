@@ -9,3 +9,10 @@ shicang_data/missing.json
 # shicang_data/jingdu/
 chinese-poetry/
 shicang_data/jingdu/deep_backup_dynastyfix/
+
+# 阶段一降级过程产物（不入库）
+shicang_data/jingdu/_backup_degrade_*/
+shicang_data/jingdu/_en_corpus.pkl
+_audit_full.json
+_verify_render.py
+诗藏内容体检/

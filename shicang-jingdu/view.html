@@ -427,6 +427,13 @@ body.opt-big .ch .zi{font-size:28px;}
         document.head.appendChild(style);
       }
     }
+    // 无白话／英译内容时隐藏对应开关（宁缺毋滥）
+    const zhHas = zhSents.filter(x=>x&&String(x).trim()).length>0;
+    const enHas = enSentsPer.filter(x=>x&&String(x).trim()).length>0;
+    const bz = document.querySelector('.sw[data-opt="opt-zh"]');
+    const be = document.querySelector('.sw[data-opt="opt-en"]');
+    if(bz) bz.style.display = zhHas ? '' : 'none';
+    if(be) be.style.display = enHas ? '' : 'none';
   }
 
   function isRhyme(ch, endChars){
