@@ -815,14 +815,19 @@
       "谁省，谁省",
       "从此簟纹灯影"
     ],
-    "note": "",
+    "note": "【辘轳金井】井上装有辘轳、井栏饰金的井。\n【砌】台阶。\n【蓦地】突然。\n【眼波】流转的目光。\n【省】明白、省察。\n【簟纹】竹席的纹路。\n【灯影】灯下的影子。",
     "tr": "",
-    "appr": "",
-    "st": "上片以\"人在骖鸾深院\"起笔，铺写眼前之景与心中之情；下片以\"云淡水平天远\"转进，把情感推向深化。",
-    "img": "梅：寒梅疏影；云：白云悠悠",
-    "bg": "此为宋纳兰性德写闺情之作，描摹闺中人心绪，具体创作时间已难确考。",
-    "theme": "写闺中思妇的孤寂与相思，刻画女性细腻幽怨的情感。",
-    "en_body": [],
+    "appr": "《如梦令》是纳兰性德写初遇心动的小令。起句「正是辘轳金井，满砌落花红冷」，以井畔落花、红冷之景写相遇的时序与氛围，冷艳而幽静。次句「蓦地一相逢，心事眼波难定」，一「蓦地」写相逢之突然、之意外，而「心事眼波难定」五字，把一见倾心、目光流连而心绪难平的微妙，写得极准。复叠「谁省，谁省」，是一片心事的无人可诉；结以「从此簟纹灯影」，则相别之后，唯余竹簟的纹路与灯下的孤影。全词短小而宛转，一遇之惊喜、一别之怅惘，都在这三十三字中。",
+    "st": "【起】正是辘轳金井，满砌落花红冷——以井畔落花之景起笔，定相遇的时地与氛围。\n【承】蓦地一相逢，心事眼波难定——写相逢之突然与心动之难平，是全篇的关节。\n【转】谁省，谁省——以叠句一转，写满腹心事无人能知。\n【合】从此簟纹灯影——以别后之景收束，唯余簟纹与灯影，怅惘不尽。",
+    "img": "【辘轳金井】井上装有辘轳、井栏饰金的井。\n【落花】飘落的花，写相逢时节。\n【眼波】流转的目光。\n【簟纹】竹席的纹路，写独处之状。\n【灯影】灯下的影子，写孤寂。",
+    "bg": "纳兰性德（1655—1685），字容若，清初词人，词风清丽婉约、真挚自然，尤长于小令写情。此词写一见倾心的瞬间与别后的怅惘，似为追忆一段早年情事。词中「辘轳金井」「簟纹灯影」皆以景物写情，是纳兰小令的典型笔法。",
+    "theme": "写初见时的心动难平与别后的孤寂怅惘，短小而情致宛转。",
+    "en_body": [
+      "It was by the windlass of the golden well, where fallen flowers lay cold and red on the whole terrace.",
+      "Suddenly we met, and my heart's care and the flowing glances could not be stilled.",
+      "Who knows, who knows?",
+      "From then on, only the mat's weave and the lamp's shadow remain."
+    ],
     "en_translator": "",
     "emotion": "爱情",
     "tags": [
@@ -845,19 +850,34 @@
     "translation": "",
     "appreciation": "",
     "structure": "上片以\"人在骖鸾深院\"起笔，铺写眼前之景与心中之情；下片以\"云淡水平天远\"转进，把情感推向深化。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"零乱舞东风，\"句\n\n【云】或写飘逸或写沉郁，见\"云淡水平天远。\"句\n\n【梅】写高洁坚贞，见\"误认落梅疏片。\"句\n\n【梦】写思念虚幻，见\"\"句",
-    "background": "此为宋纳兰性德写闺情之作，描摹闺中人心绪，具体创作时间已难确考。",
-    "en_translation": [],
+    "imagery": "【辘轳金井】井上装有辘轳、井栏饰金的井。\n【落花】飘落的花，写相逢时节。\n【眼波】流转的目光。\n【簟纹】竹席的纹路，写独处之状。\n【灯影】灯下的影子，写孤寂。",
+    "background": "纳兰性德（1655—1685），字容若，清初词人，词风清丽婉约、真挚自然，尤长于小令写情。此词写一见倾心的瞬间与别后的怅惘，似为追忆一段早年情事。词中「辘轳金井」「簟纹灯影」皆以景物写情，是纳兰小令的典型笔法。",
     "en_title": "如梦令",
     "en_author": "纳兰性德",
     "en_dynasty": "宋",
-    "baihua_lines": [],
-    "baihua": "",
-    "en_lines": [],
+    "baihua_lines": [
+      "正是井上辘轳、金饰水井之畔，满阶落花一片红，透着寒意。",
+      "蓦然与他相遇，满腹心事，眼波流转，难以安定。",
+      "谁明白，谁明白。",
+      "从此以后，只剩竹席的纹路和灯下的影子。"
+    ],
+    "baihua": [
+      "正是井上辘轳、金饰水井之畔，满阶落花一片红，透着寒意。",
+      "蓦然与他相遇，满腹心事，眼波流转，难以安定。",
+      "谁明白，谁明白。",
+      "从此以后，只剩竹席的纹路和灯下的影子。"
+    ],
+    "en_lines": [
+      "It was by the windlass of the golden well, where fallen flowers lay cold and red on the whole terrace.",
+      "Suddenly we met, and my heart's care and the flowing glances could not be stilled.",
+      "Who knows, who knows?",
+      "From then on, only the mat's weave and the lamp's shadow remain."
+    ],
     "en_ready": "",
     "key": "3cce03410f",
     "id": "deep_0561",
-    "body_fix": "2026-12"
+    "body_fix": "2026-12",
+    "content_stage": "stage3-batch7"
   },
   {
     "slug": "deep_0622",
@@ -947,14 +967,17 @@
       "谁念西风独自凉，萧萧黄叶闭疏窗，沉思往事立残阳",
       "被酒莫惊春睡重，赌书消得泼茶香，当时只道是寻常"
     ],
-    "note": "",
+    "note": "【西风】秋风。\n【疏窗】雕花的窗。\n【被酒】中酒，酒后微醉。\n【春睡重】春日的睡意浓重。\n【赌书】用李清照与赵明诚赌书饮茶事，喻夫妻闺中雅趣。\n【泼茶】指赌书时泼翻茶盏、香气沾衣。\n【当时只道是寻常】谓当时不觉珍贵，如今方知难得。",
     "tr": "",
-    "appr": "",
-    "st": "上片以\"十里西畴熟稻香\"起笔，铺写眼前之景与心中之情；下片以\"浓雾知秋晨气润\"转进，把情感推向深化。",
-    "img": "花：繁花满眼；日：日光明朗；竹：竹影婆娑；云：白云悠悠；秋：秋气萧森",
-    "bg": "此为宋纳兰性德体察民情时所作，写农人疾苦，饱含现实关怀。",
-    "theme": "写农人劳作之辛苦，表达对民生疾苦的同情。",
-    "en_body": [],
+    "appr": "《浣溪沙·谁念西风独自凉》是纳兰性德悼念亡妻的绝唱。起句「谁念西风独自凉」，以一「谁念」二字写尽无人共凉的凄凉，萧萧黄叶、闭窗残阳，皆是秋深之景，而「沉思往事立残阳」把词人独处于暮色中的静默身影写得可触。下片以「被酒莫惊春睡重」忆昔日闺中的温存，再以「赌书消得泼茶香」用李清照与赵明诚赌书饮茶的雅事，写夫妻闺房之乐；末句「当时只道是寻常」一句轻轻荡开，却重若千钧——当时以为平常的琐细家常，如今已是不可再得。以寻常之语写锥心之痛，是纳兰词最动人之处。",
+    "st": "【起】谁念西风独自凉——以「谁念」发问起笔，写无人共凉的孤凄。\n【承】萧萧黄叶闭疏窗，沉思往事立残阳——承以黄叶、疏窗、残阳之景，写独立暮色中追忆往事。\n【转】被酒莫惊春睡重，赌书消得泼茶香——由今日转入昔日，忆闺中温存与赌书泼茶之乐。\n【合】当时只道是寻常——以一句轻描淡写收束，把今昔之痛尽付于「寻常」二字。",
+    "img": "【西风】秋风，写秋深与凄寒。\n【黄叶】枯黄的落叶，秋日萧瑟之物。\n【疏窗】雕花的窗，指其所居。\n【赌书泼茶】用李清照与赵明诚赌书饮茶之典，喻夫妻闺中之乐。",
+    "bg": "纳兰性德，清初词人，字容若。其妻卢氏于康熙十七年病逝，纳兰哀痛甚深，作悼亡词多首，此其一。词以秋日独处之凄凉起笔，回想昔日闺中琐细的温存，末句「当时只道是寻常」尤为传诵，写尽「失去方知珍贵」的痛楚。",
+    "theme": "悼念亡妻，以昔日闺中寻常琐事对照今日独处的凄凉，写「失去方知珍贵」之痛。",
+    "en_body": [
+      "Who cares that in the west wind I am cold and alone? Rustling yellow leaves, the latticed window shut; I stand in the setting sun, pondering the past.",
+      "After wine, do not wake my heavy spring sleep; the joy of wagering over books that spilled the tea's fragrance I then thought only ordinary."
+    ],
     "en_translator": "",
     "emotion": "爱情",
     "tags": [
@@ -975,19 +998,28 @@
     "translation": "",
     "appreciation": "",
     "structure": "上片以\"十里西畴熟稻香\"起笔，铺写眼前之景与心中之情；下片以\"浓雾知秋晨气润\"转进，把情感推向深化。",
-    "imagery": "【日】或写时光流逝或抒豪情，见\"薄云遮日午阴凉。\"句\n\n【云】或写飘逸或写沉郁，见\"薄云遮日午阴凉。\"句\n\n【雾】写朦胧迷茫，见\"浓雾知秋晨气润，\"句\n\n【山】写巍峨阻隔或隐逸，见\"垂垂山果挂青黄。\"句\n\n【溪】写清幽隐逸，见\"\"句\n\n【花】写美好或伤春，见\"槿花篱落竹丝长。\"句",
-    "background": "此为宋纳兰性德体察民情时所作，写农人疾苦，饱含现实关怀。",
-    "en_translation": [],
+    "imagery": "【西风】秋风，写秋深与凄寒。\n【黄叶】枯黄的落叶，秋日萧瑟之物。\n【疏窗】雕花的窗，指其所居。\n【赌书泼茶】用李清照与赵明诚赌书饮茶之典，喻夫妻闺中之乐。",
+    "background": "纳兰性德，清初词人，字容若。其妻卢氏于康熙十七年病逝，纳兰哀痛甚深，作悼亡词多首，此其一。词以秋日独处之凄凉起笔，回想昔日闺中琐细的温存，末句「当时只道是寻常」尤为传诵，写尽「失去方知珍贵」的痛楚。",
     "en_title": "浣溪沙",
     "en_author": "纳兰性德",
     "en_dynasty": "宋",
-    "baihua_lines": [],
-    "baihua": "",
-    "en_lines": [],
+    "baihua_lines": [
+      "谁怜惜我在西风中独自凄寒，萧萧黄叶，关上雕花的窗，我立在残阳里沉思往事。",
+      "酒后酣睡，请不要惊扰；当年赌书斗胜、泼翻茶香的日子，那时只道是寻常小事。"
+    ],
+    "baihua": [
+      "谁怜惜我在西风中独自凄寒，萧萧黄叶，关上雕花的窗，我立在残阳里沉思往事。",
+      "酒后酣睡，请不要惊扰；当年赌书斗胜、泼翻茶香的日子，那时只道是寻常小事。"
+    ],
+    "en_lines": [
+      "Who cares that in the west wind I am cold and alone? Rustling yellow leaves, the latticed window shut; I stand in the setting sun, pondering the past.",
+      "After wine, do not wake my heavy spring sleep; the joy of wagering over books that spilled the tea's fragrance I then thought only ordinary."
+    ],
     "en_ready": "",
     "key": "7fb945dc90",
     "id": "deep_0563",
-    "body_fix": "2026-12"
+    "body_fix": "2026-12",
+    "content_stage": "stage3-batch7"
   },
   {
     "slug": "deep_0624",
@@ -1002,14 +1034,19 @@
       "浆向蓝桥易乞，药成碧海难奔",
       "若容相访饮牛津，相对忘贫"
     ],
-    "note": "",
+    "note": "【一生一代一双人】谓一对佳偶本应一生一世相守。\n【争教】怎教。\n【销魂】魂魄离散，极言伤感。\n【蓝桥】唐人裴航于蓝桥遇仙女得浆的传说。\n【药成碧海】用嫦娥服药奔月事。\n【饮牛津】传说天河之滨有饮牛之处，喻与所爱相聚的仙境。\n【忘贫】忘却贫贱。",
     "tr": "",
-    "appr": "",
-    "st": "上片以\"湖光乘雨碧连天\"起笔，铺写眼前之景与心中之情；下片以\"还是春风客路\"转进，把情感推向深化。",
-    "img": "春风：春风和煦；春：春日明丽；花：繁花满眼；柳：杨柳依依；云：白云悠悠",
-    "bg": "此为宋纳兰性德体察民情时所作，写农人疾苦，饱含现实关怀。",
-    "theme": "写农人劳作之辛苦，表达对民生疾苦的同情。",
-    "en_body": [],
+    "appr": "《画堂春·一生一代一双人》是纳兰性德写爱而不能相守的悲慨。起句「一生一代一双人，争教两处销魂」，以「一生一代」的郑重与「两处销魂」的惨痛相对，一句便道尽有情人天各一方的哀伤。次句「相思相望不相亲」写尽相望而不能相近的折磨，而「天为谁春」四字更以质问苍天作结，沉痛之极。下片连用蓝桥求浆、碧海奔月两典：蓝桥易乞是易得的幸福，碧海难奔是难越的阻隔；末以「若容相访饮牛津，相对忘贫」发一痴愿，若能相守，纵贫亦甘。全词感情炽烈，痴语动人。",
+    "st": "【起】一生一代一双人，争教两处销魂——以「一双人」与「两处销魂」相对起笔，写天各一方之痛。\n【承】相思相望不相亲，天为谁春——承写相望而不能相近，以质问苍天加深沉痛。\n【转】浆向蓝桥易乞，药成碧海难奔——连用两典作转，写易得的幸福与难越的阻隔。\n【合】若容相访饮牛津，相对忘贫——以痴愿收束，若能相守，虽贫亦甘。",
+    "img": "【一双人】指一对本该相守的佳偶。\n【销魂】魂魄离散，极言伤感。\n【蓝桥】唐人裴航于蓝桥遇仙女得浆的传说。\n【碧海】用嫦娥服药奔月升入碧海之事。\n【饮牛津】传说天河之滨有饮牛之处，喻与所爱相聚的仙境。",
+    "bg": "纳兰性德，清初词人。此词写爱而不能相守的悲慨，多用仙话典故：蓝桥求浆、碧海奔月、饮牛之津。「饮牛津」相传在天河之滨，牛郎饮牛之地；词以「相访饮牛津」为愿，欲与所爱相守，纵贫亦甘，是纳兰痴情至语的典型。",
+    "theme": "写有情人天各一方、相望不能相近之痛，以痴愿作结，见其情之炽烈。",
+    "en_body": [
+      "A pair meant for one life, one age; how can they be left to grieve in two places?",
+      "Longing and gazing yet never close, for whom then does heaven bring spring?",
+      "The syrup at the Blue Bridge is easy to beg, but the elixir, once made, can scarce be sped from the jade sea.",
+      "If I may visit the Ox-Drinking Ford, facing each other we would forget poverty."
+    ],
     "en_translator": "",
     "emotion": "爱情",
     "tags": [
@@ -1032,19 +1069,34 @@
     "translation": "",
     "appreciation": "",
     "structure": "上片以\"湖光乘雨碧连天\"起笔，铺写眼前之景与心中之情；下片以\"还是春风客路\"转进，把情感推向深化。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"舞风杨柳欲撕绵。\"句\n\n【雨】常带凄清愁绪，见\"湖光乘雨碧连天。\"句\n\n【云】或写飘逸或写沉郁，见\"暮寒楼阁碧云间。\"句\n\n【烟】写朦胧愁绪，见\"依依起翠烟。\"句\n\n【湖】写开阔宁静，见\"湖光乘雨碧连天。\"句\n\n【花】写美好或伤春，见\"对花时、空负蝉娟。\"句",
-    "background": "此为宋纳兰性德体察民情时所作，写农人疾苦，饱含现实关怀。",
-    "en_translation": [],
+    "imagery": "【一双人】指一对本该相守的佳偶。\n【销魂】魂魄离散，极言伤感。\n【蓝桥】唐人裴航于蓝桥遇仙女得浆的传说。\n【碧海】用嫦娥服药奔月升入碧海之事。\n【饮牛津】传说天河之滨有饮牛之处，喻与所爱相聚的仙境。",
+    "background": "纳兰性德，清初词人。此词写爱而不能相守的悲慨，多用仙话典故：蓝桥求浆、碧海奔月、饮牛之津。「饮牛津」相传在天河之滨，牛郎饮牛之地；词以「相访饮牛津」为愿，欲与所爱相守，纵贫亦甘，是纳兰痴情至语的典型。",
     "en_title": "画堂春",
     "en_author": "纳兰性德",
     "en_dynasty": "宋",
-    "baihua_lines": [],
-    "baihua": "",
-    "en_lines": [],
+    "baihua_lines": [
+      "一生一世本该是一双人，怎奈教人两地各自销魂。",
+      "相互思念、相互盼望却不能亲近，上天究竟为谁而春。",
+      "蓝桥求浆尚容易乞得，可炼成仙药飞入碧海却难以奔去。",
+      "如果容许我去访问那饮牛之津般的仙境，能与你相对，便忘却贫贱。"
+    ],
+    "baihua": [
+      "一生一世本该是一双人，怎奈教人两地各自销魂。",
+      "相互思念、相互盼望却不能亲近，上天究竟为谁而春。",
+      "蓝桥求浆尚容易乞得，可炼成仙药飞入碧海却难以奔去。",
+      "如果容许我去访问那饮牛之津般的仙境，能与你相对，便忘却贫贱。"
+    ],
+    "en_lines": [
+      "A pair meant for one life, one age; how can they be left to grieve in two places?",
+      "Longing and gazing yet never close, for whom then does heaven bring spring?",
+      "The syrup at the Blue Bridge is easy to beg, but the elixir, once made, can scarce be sped from the jade sea.",
+      "If I may visit the Ox-Drinking Ford, facing each other we would forget poverty."
+    ],
     "en_ready": "",
     "key": "bed262b091",
     "id": "deep_0564",
-    "body_fix": "2026-12"
+    "body_fix": "2026-12",
+    "content_stage": "stage3-batch7"
   },
   {
     "slug": "deep_0625",
@@ -1057,17 +1109,21 @@
       "晶帘一片伤心白，云鬟香雾成遥隔",
       "无语问添衣，桐阴月已西",
       "西风鸣络纬，不许愁人睡",
-      "只是去年秋，如何泪欲流",
-      " "
+      "只是去年秋，如何泪欲流"
     ],
-    "note": "",
+    "note": "【晶帘】水晶帘。\n【伤心白】白得令人伤心。\n【云鬟香雾】如云的发髻与如雾的香气。\n【遥隔】远远隔离。\n【络纬】纺织娘，秋虫。\n【桐阴】梧桐树的树荫。",
     "tr": "",
-    "appr": "",
-    "st": "上片以\"薄衾小枕重门闭\"起笔，铺写眼前之景与心中之情；下片以\"深闺香暖处\"转进，把情感推向深化。",
-    "img": "春：春日明丽；寒：寒意侵人；孤：孤怀落寞；雨：冷雨敲窗",
-    "bg": "此为宋纳兰性德体察民情时所作，写农人疾苦，饱含现实关怀。",
-    "theme": "写农人劳作之辛苦，表达对民生疾苦的同情。",
-    "en_body": [],
+    "appr": "《菩萨蛮·晶帘一片伤心白》是纳兰性德写秋夜怀人的小令。起句「晶帘一片伤心白」，以水晶帘白得令人伤心起笔，一「伤心」便把无色之白染上浓情；「云鬟香雾成遥隔」，写所念之人已远隔难近。次句「无语问添衣，桐阴月已西」，无一语而只问「添衣」，是极亲昵的关切，而梧桐月西，夜已将阑。「西风鸣络纬，不许愁人睡」，秋虫鸣于西风，写长夜不寐之愁。末以「只是去年秋，如何泪欲流」，明明只说去年之秋，泪却已先流，写情之不能自禁。全词以景起、以情结，语淡而情深。",
+    "st": "【起】晶帘一片伤心白，云鬟香雾成遥隔——以晶帘之白起笔，写物色之凄与所念之人的远隔。\n【承】无语问添衣，桐阴月已西——写关切的无声与夜阑月西，情在言外。\n【转】西风鸣络纬，不许愁人睡——转写秋虫西风，言长夜不寐之愁。\n【合】只是去年秋，如何泪欲流——以「只是」二字作结，语轻而泪已先落，情难自禁。",
+    "img": "【晶帘】水晶帘，写清冷之物色。\n【伤心白】白得令人伤心。\n【云鬟香雾】如云的发髻与如雾的香气。\n【络纬】纺织娘，秋虫。",
+    "bg": "纳兰性德，清初词人。此词写秋夜怀人：帘白月西，虫鸣不寐，末句「只是去年秋，如何泪欲流」以平淡语出之，而情不能禁，是纳兰小令「以景写情、语浅情深」的典型。所怀之人或为亡妻卢氏，或为早年情事。",
+    "theme": "写秋夜怀人，以晶帘、月西、虫鸣写不寐之愁，语淡而情不能禁。",
+    "en_body": [
+      "The crystal curtain is a sheet of heart-breaking white; her cloudlike hair and misty scent are cut off far away.",
+      "Speechless, I ask whether to add a coat; below the paulownia's shade the moon has sunk west.",
+      "The west wind rings with katydids, not letting the sorrowing one sleep.",
+      "It is only last year's autumn — why do tears already come?"
+    ],
     "en_translator": "",
     "emotion": "爱情",
     "tags": [
@@ -1091,28 +1147,34 @@
     "translation": "",
     "appreciation": "",
     "structure": "上片以\"薄衾小枕重门闭\"起笔，铺写眼前之景与心中之情；下片以\"深闺香暖处\"转进，把情感推向深化。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"风雨夜来多。\"句\n\n【雨】常带凄清愁绪，见\"风雨夜来多。\"句\n\n【门】写归家送别，见\"薄衾小枕重门闭。\"句\n\n【春】写生机或伤春，见\"春寒可奈何。\"句\n\n【夜】写孤寂思念，见\"风雨夜来多。\"句\n\n【灯】写夜思孤寂，见\"孤灯照著人无寐。\"句",
-    "background": "此为宋纳兰性德体察民情时所作，写农人疾苦，饱含现实关怀。",
-    "en_translation": [],
+    "imagery": "【晶帘】水晶帘，写清冷之物色。\n【伤心白】白得令人伤心。\n【云鬟香雾】如云的发髻与如雾的香气。\n【络纬】纺织娘，秋虫。",
+    "background": "纳兰性德，清初词人。此词写秋夜怀人：帘白月西，虫鸣不寐，末句「只是去年秋，如何泪欲流」以平淡语出之，而情不能禁，是纳兰小令「以景写情、语浅情深」的典型。所怀之人或为亡妻卢氏，或为早年情事。",
     "en_title": "菩萨蛮",
     "en_author": "纳兰性德",
     "en_dynasty": "宋",
     "baihua_lines": [
-      "薄被子，小枕头，一道道门紧紧关着，",
-      "孤灯照着我，我怎么也睡不着。",
-      "夜里风雨一场接着一场，",
-      "春寒料峭，叫人无可奈何。",
-      "深闺里该是又香又暖的地方吧？",
-      "你可知道、可懂得怜惜我这游子？",
-      "只道不来归，这样的描写令读者仿佛身临其境，感受真切。",
-      "哪里知道我的心早已飞向了你那里。"
+      "水晶帘一片伤心似的白，她那云般的鬓发、雾般的香气已被远远隔开。",
+      "默默无语地询问是否要添衣，梧桐树荫下月亮已经西沉。",
+      "西风吹响纺织娘，不许愁苦的人入睡。",
+      "不过是去年的秋天罢了，为何眼泪就要流下。"
     ],
-    "baihua": "薄衾小枕重门闭。孤灯照著人无寐。风雨夜来多。春寒可奈何。深闺香暖处。还解怜人否。只道不来归。那知心似飞。",
-    "en_lines": [],
+    "baihua": [
+      "水晶帘一片伤心似的白，她那云般的鬓发、雾般的香气已被远远隔开。",
+      "默默无语地询问是否要添衣，梧桐树荫下月亮已经西沉。",
+      "西风吹响纺织娘，不许愁苦的人入睡。",
+      "不过是去年的秋天罢了，为何眼泪就要流下。"
+    ],
+    "en_lines": [
+      "The crystal curtain is a sheet of heart-breaking white; her cloudlike hair and misty scent are cut off far away.",
+      "Speechless, I ask whether to add a coat; below the paulownia's shade the moon has sunk west.",
+      "The west wind rings with katydids, not letting the sorrowing one sleep.",
+      "It is only last year's autumn — why do tears already come?"
+    ],
     "en_ready": "",
     "key": "61aa830931",
     "id": "deep_0565",
-    "body_fix": "2026-12"
+    "body_fix": "2026-12",
+    "content_stage": "stage3-batch7"
   },
   {
     "slug": "deep_0626",
@@ -1255,14 +1317,19 @@
       "情知此后来无计，强说欢期",
       "一别如斯，落尽梨花月又西"
     ],
-    "note": "",
+    "note": "【才道】方才说。\n【凄迷】凄凉迷茫。\n【红泪】女子的眼泪。\n【百事非】觉得一切都不对、都变了。\n【情知】明知。\n【无计】没有办法。\n【欢期】重逢欢聚的日期。\n【如斯】如此。",
     "tr": "",
-    "appr": "",
-    "st": "上片以\"一番飞次春风巧\"起笔，铺写眼前之景与心中之情；下片以\"玉人不与花为主\"转进，把情感推向深化。",
-    "img": "春风：春风和煦；春：春日明丽；花：繁花满眼",
-    "bg": "此为宋纳兰性德写闺情之作，描摹闺中人心绪，具体创作时间已难确考。",
-    "theme": "写闺中思妇的孤寂与相思，刻画女性细腻幽怨的情感。",
-    "en_body": [],
+    "appr": "《采桑子·而今才道当时错》是纳兰性德追悔旧情之作。起句「而今才道当时错」，一「才道」写尽事后的追悔，而「心绪凄迷」四字总写其惘然。次句「红泪偷垂，满眼春风百事非」，以春风之盛反衬百事俱非，乐景写哀，愈见其痛。下片「情知此后来无计，强说欢期」，写明知已无再会之期，却仍勉强期许，一「强」字见其自欺与痴情。末以「一别如斯，落尽梨花月又西」以梨落月西收束，把时间流逝与情之无着合为一处，余韵不尽。全词以醒悟与徒然相映，写情之不能舍。",
+    "st": "【起】而今才道当时错，心绪凄迷——以事后之悔起笔，「才道」二字见追悔之迟。\n【承】红泪偷垂，满眼春风百事非——承写泪落与百事俱非，以春风之盛反衬其痛。\n【转】情知此后来无计，强说欢期——转入明知无望而仍强许来期，见其痴与自欺。\n【合】一别如斯，落尽梨花月又西——以梨花落尽、月又西沉收束，写情之无着与时光流逝。",
+    "img": "【红泪】女子的眼泪。\n【春风】写时节之盛，反衬「百事非」。\n【梨花】春末之花，落尽则春去，喻情之凋零。\n【月又西】月亮西沉，写夜复一夜的守候与流逝。",
+    "bg": "纳兰性德，清初词人。此词写一段追悔无及的旧情：事过方知当日之错，然已无再会之期，只余强许的欢期与梨花落尽、月复西沉的长夜。纳兰以「情知」「强说」「百事非」诸语，写爱之执着与追悔，语浅而情深。",
+    "theme": "追悔旧情，写事后方知当初之错、明知无望仍强许来期，以梨落月西写情之无着。",
+    "en_body": [
+      "Only now do I say that then I was wrong; my heart is lost and confused.",
+      "Red tears secretly fall; with spring breeze filling my eyes, nothing is as it was.",
+      "I know that after this no way remains, yet I force myself to speak of a happy meeting.",
+      "One parting like this — pear blossoms all fallen, and the moon sinks west again."
+    ],
     "en_translator": "",
     "emotion": "爱情",
     "tags": [
@@ -1285,19 +1352,34 @@
     "translation": "",
     "appreciation": "",
     "structure": "上片以\"一番飞次春风巧\"起笔，铺写眼前之景与心中之情；下片以\"玉人不与花为主\"转进，把情感推向深化。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"一番飞次春风巧，\"句\n\n【花】写美好或伤春，见\"玉人不与花为主，\"句\n\n【桑】写农事田园，见\"\"句\n\n【春】写生机或伤春，见\"一番飞次春风巧，\"句\n\n【香】写美好闺情，见\"香透帘帏。\"句",
-    "background": "此为宋纳兰性德写闺情之作，描摹闺中人心绪，具体创作时间已难确考。",
-    "en_translation": [],
+    "imagery": "【红泪】女子的眼泪。\n【春风】写时节之盛，反衬「百事非」。\n【梨花】春末之花，落尽则春去，喻情之凋零。\n【月又西】月亮西沉，写夜复一夜的守候与流逝。",
+    "background": "纳兰性德，清初词人。此词写一段追悔无及的旧情：事过方知当日之错，然已无再会之期，只余强许的欢期与梨花落尽、月复西沉的长夜。纳兰以「情知」「强说」「百事非」诸语，写爱之执着与追悔，语浅而情深。",
     "en_title": "采桑子",
     "en_author": "纳兰性德",
     "en_dynasty": "宋",
-    "baihua_lines": [],
-    "baihua": "",
-    "en_lines": [],
+    "baihua_lines": [
+      "如今才说当初错了，心绪凄迷。",
+      "红泪偷偷垂下，满眼春风，却觉得万事皆非。",
+      "明知从此以后再无法可想，还勉强说着重逢之期。",
+      "一别竟如此，梨花落尽，月亮又西沉了。"
+    ],
+    "baihua": [
+      "如今才说当初错了，心绪凄迷。",
+      "红泪偷偷垂下，满眼春风，却觉得万事皆非。",
+      "明知从此以后再无法可想，还勉强说着重逢之期。",
+      "一别竟如此，梨花落尽，月亮又西沉了。"
+    ],
+    "en_lines": [
+      "Only now do I say that then I was wrong; my heart is lost and confused.",
+      "Red tears secretly fall; with spring breeze filling my eyes, nothing is as it was.",
+      "I know that after this no way remains, yet I force myself to speak of a happy meeting.",
+      "One parting like this — pear blossoms all fallen, and the moon sinks west again."
+    ],
     "en_ready": "",
     "key": "f1f268df07",
     "id": "deep_0567",
-    "body_fix": "2026-12"
+    "body_fix": "2026-12",
+    "content_stage": "stage3-batch7"
   },
   {
     "slug": "deep_0628",
@@ -2917,14 +2999,23 @@
       "灯花结。",
       "片时春梦，江南天阔。"
     ],
-    "note": "",
+    "note": "【楼阴缺】楼影缺了一块（因月照）。\n【阑干】同「栏杆」。\n【东厢】东边的厢房。\n【风露】风与露水。\n【金虬】龙形的金属漏壶嘴、计时的金制漏壶。\n【催漏】催促更漏。\n【金虬咽】漏壶滴水声如呜咽。\n【罗帏】丝罗帐子。\n【灯花结】灯芯结成花状，古人视为吉兆或远人之思。\n【片时】片刻。\n【江南天阔】江南天际辽阔。",
     "tr": "",
-    "appr": "",
-    "st": "上片以\"桃花萼\"起笔，铺写眼前之景与心中之情；下片以\"征衫辜负深闺约\"转进，把情感推向深化。",
-    "img": "桃花：桃花灼灼；春：春日明丽；花：繁花满眼；烟：淡烟轻霭；雨：冷雨敲窗",
-    "bg": "此为宋范成大所作，具体创作时间与背景已难确考。",
-    "theme": "即事感怀，抒写特定情境下的情思与感慨。",
-    "en_body": [],
+    "appr": "《忆秦娥·楼阴缺》是范成大写春夜相思的清丽之作。起句「楼阴缺，阑干影卧东厢月」，以楼影、栏影与东厢之月写夜色，一「缺」字便见月照楼角、光影半遮之态。叠用「东厢月」三字，既承词牌句式，又把月光之境回环一遍；继以「一天风露，杏花如雪」，写风露满空的春夜与杏花胜雪的明丽。下片转写更漏：金虬催漏而声如呜咽，罗帏暗淡、灯花结成，皆是夜深待人之景。末以「片时春梦，江南天阔」收束，一梦而身至江南、天宇辽阔，相思遂托于梦境，空灵酣畅。",
+    "st": "【起】楼阴缺。阑干影卧东厢月——以楼影、栏影、月光起笔，写夜的明暗与静。\n【承】东厢月。一天风露，杏花如雪——叠句承承，写风露满空、杏花如雪的春夜之美。\n【转】隔烟催漏金虬咽。罗帏暗淡灯花结——转入更漏与罗帏，写夜深待人的幽寂。\n【合】灯花结。片时春梦，江南天阔——以灯花叠句带出春梦，一梦而至江南，天阔空灵。",
+    "img": "【东厢月】照进东边厢房的月光。\n【杏花如雪】杏花开得像雪，写春夜之明丽。\n【金虬】龙形的金属漏壶嘴，计时之器。\n【灯花结】灯芯结成花状，古以为兆信或远人之思。\n【江南天阔】江南天际辽阔，喻梦境之空灵。",
+    "bg": "范成大（1126—1193），字致能，号石湖居士，南宋名臣、诗人，诗多写田园与家国，词亦清婉。此词为春夜怀人之作：月影风露、杏花如雪以写良夜，金虬催漏、灯花结成以写夜深，末以春梦江南作结，把相思寄于梦中之天阔。",
+    "theme": "写春夜相思，以月影风露、金虬灯花写夜深待人之寂，以春梦江南托相思之远。",
+    "en_body": [
+      "The tower's shadow is broken at one side.",
+      "The railing's shadow lies athwart; the moon comes to the eastern chamber.",
+      "The eastern chamber's moon.",
+      "Through a sky of wind and dew, the apricot blossoms are like snow.",
+      "Beyond the mist, the golden dragon of the water-clock chokes and urges the hours on.",
+      "The silk bed-curtain is dim; the lamp-wick has knotted into a flower.",
+      "The lamp-wick has knotted.",
+      "A brief spring dream — and the southern sky is wide."
+    ],
     "en_translator": "",
     "emotion": "思归",
     "tags": [
@@ -2951,19 +3042,46 @@
     "translation": "",
     "appreciation": "",
     "structure": "上片以\"桃花萼\"起笔，铺写眼前之景与心中之情；下片以\"征衫辜负深闺约\"转进，把情感推向深化。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"雨肥红绽东风恶。\"句\n\n【雨】常带凄清愁绪，见\"雨肥红绽东风恶。\"句\n\n【烟】写朦胧愁绪，见\"禁烟时候春罗薄。\"句\n\n【花】写美好或伤春，见\"桃花萼。\"句\n\n【桃】写春日艳美，见\"桃花萼。\"句\n\n【亭】写送别羁旅，见\"长亭无寐，\"句",
-    "background": "此为宋范成大所作，具体创作时间与背景已难确考。",
-    "en_translation": [],
+    "imagery": "【东厢月】照进东边厢房的月光。\n【杏花如雪】杏花开得像雪，写春夜之明丽。\n【金虬】龙形的金属漏壶嘴，计时之器。\n【灯花结】灯芯结成花状，古以为兆信或远人之思。\n【江南天阔】江南天际辽阔，喻梦境之空灵。",
+    "background": "范成大（1126—1193），字致能，号石湖居士，南宋名臣、诗人，诗多写田园与家国，词亦清婉。此词为春夜怀人之作：月影风露、杏花如雪以写良夜，金虬催漏、灯花结成以写夜深，末以春梦江南作结，把相思寄于梦中之天阔。",
     "en_title": "忆秦娥",
     "en_author": "范成大",
     "en_dynasty": "宋",
-    "baihua_lines": [],
-    "baihua": "",
-    "en_lines": [],
+    "baihua_lines": [
+      "楼影缺了一角。",
+      "栏杆的影子横卧着，东厢照来月光。",
+      "东厢的月光。",
+      "漫天风露，杏花开得像雪。",
+      "隔着烟雾，催促更漏的金虬声呜咽。",
+      "罗帐暗淡，灯花结成。",
+      "灯花结成。",
+      "片时的春梦，江南的天空辽阔。"
+    ],
+    "baihua": [
+      "楼影缺了一角。",
+      "栏杆的影子横卧着，东厢照来月光。",
+      "东厢的月光。",
+      "漫天风露，杏花开得像雪。",
+      "隔着烟雾，催促更漏的金虬声呜咽。",
+      "罗帐暗淡，灯花结成。",
+      "灯花结成。",
+      "片时的春梦，江南的天空辽阔。"
+    ],
+    "en_lines": [
+      "The tower's shadow is broken at one side.",
+      "The railing's shadow lies athwart; the moon comes to the eastern chamber.",
+      "The eastern chamber's moon.",
+      "Through a sky of wind and dew, the apricot blossoms are like snow.",
+      "Beyond the mist, the golden dragon of the water-clock chokes and urges the hours on.",
+      "The silk bed-curtain is dim; the lamp-wick has knotted into a flower.",
+      "The lamp-wick has knotted.",
+      "A brief spring dream — and the southern sky is wide."
+    ],
     "en_ready": "",
     "key": "741441652d",
     "id": "deep_0587",
-    "body_fix": "2026-12"
+    "body_fix": "2026-12",
+    "content_stage": "stage3-batch7"
   },
   {
     "slug": "deep_0648",
@@ -3102,14 +3220,27 @@
       "红了樱桃。",
       "绿了芭蕉。"
     ],
-    "note": "",
+    "note": "【待酒浇】等着用酒来消解。\n【帘招】酒帘招客。\n【秋娘渡】吴江地名。\n【泰娘桥】吴江地名，与秋娘渡皆以歌妓之名名地。\n【银字笙】刻有银字调名的笙。\n【心字香】形如心字的香。\n【流光】如流水般逝去的光阴。\n【红了樱桃，绿了芭蕉】以物候变化写时光推移。",
     "tr": "",
-    "appr": "",
-    "st": "上片以\"浪暖桃香欲化鱼\"起笔，铺写眼前之景与心中之情；下片以\"郡中空有辟贤书\"转进，把情感推向深化。",
-    "img": "春：春日明丽",
-    "bg": "此为宋蒋捷咏物寄意之作，借物抒怀，具体创作时间已不可考。",
-    "theme": "借咏物托物言志，形神兼备地描摹物象并寄托怀抱。",
-    "en_body": [],
+    "appr": "《一剪梅·舟过吴江》是蒋捷漂泊途中的名篇。上片以「一片春愁待酒浇」发端，一「待」字写出愁之积郁待解；继以「江上舟摇，楼上帘招」写舟行所见，一动一静；再以「秋娘度与泰娘娇」点出所过之地，「风又飘飘，雨又萧萧」两叠，以风雨飘摇写行旅之飘零。下片写归家之思：何时才能归家、洗去客袍之尘，银字笙调、心字香烧，皆是家中温存之想。末三句「流光容易把人抛，红了樱桃，绿了芭蕉」，以物候的倏忽变化写光阴之逝，色彩明丽而感慨深沉，为全词最传诵之句。",
+    "st": "【起】一片春愁待酒浇——以「春愁待酒浇」起笔，写愁之积郁待解。\n【承】江上舟摇。楼上帘招。秋娘度与泰娘娇。风又飘飘。雨又萧萧——以短句叠写舟行所过之地与风雨飘摇，写行旅之状。\n【转】何日归家洗客袍。银字笙调。心字香烧——转入归家之想，笙调香烧，是家中温存之景。\n【合】流光容易把人抛。红了樱桃。绿了芭蕉——以物候之变收束，写光阴倏忽，感慨深沉。",
+    "img": "【酒浇】用酒消解愁绪。\n【帘招】酒帘招客。\n【秋娘渡、泰娘桥】吴江地名，皆以歌妓之名名地。\n【银字笙】刻有银字调名的笙。\n【心字香】形如心字的香。\n【红了樱桃，绿了芭蕉】以物候之变写时光推移。",
+    "bg": "蒋捷，字胜欲，号竹山，宋末元初词人，宋亡后不仕，漂泊江湖。此词为其舟行过吴江（今苏州一带）时所作。词以漂泊之苦起，以归家之愿转，末以樱桃、芭蕉的颜色变化写光阴之逝，把个人的飘零与季节的更迭合为一处，是宋末遗民词中传诵最广的一篇。",
+    "theme": "写舟行漂泊与归家之愿，以物候之变写光阴倏忽，感慨身世飘零。",
+    "en_body": [
+      "A whole body of spring sorrow waits for wine to douse it.",
+      "On the river the boat tosses.",
+      "Above, the tavern banner beckons.",
+      "The Qiuniang Ferry and the Tainiang Bridge are charming.",
+      "The wind flutters on,",
+      "the rain rustles on.",
+      "When shall I go home and wash my traveling robe?",
+      "Tuning the silver-lettered reed-organ,",
+      "burning the heart-shaped incense.",
+      "Fleeting time easily casts a man aside.",
+      "It reddens the cherries,",
+      "it greens the plantains."
+    ],
     "en_translator": "",
     "emotion": "山水",
     "tags": [
@@ -3140,19 +3271,58 @@
     "translation": "",
     "appreciation": "",
     "structure": "上片以\"浪暖桃香欲化鱼\"起笔，铺写眼前之景与心中之情；下片以\"郡中空有辟贤书\"转进，把情感推向深化。",
-    "imagery": "【梅】写高洁坚贞，见\"\"句\n\n【桃】写春日艳美，见\"浪暖桃香欲化鱼，\"句\n\n【鱼】写自在，见\"浪暖桃香欲化鱼，\"句\n\n【春】写生机或伤春，见\"期逼春闱，\"句\n\n【香】写美好闺情，见\"浪暖桃香欲化鱼，\"句",
-    "background": "此为宋蒋捷咏物寄意之作，借物抒怀，具体创作时间已不可考。",
-    "en_translation": [],
+    "imagery": "【酒浇】用酒消解愁绪。\n【帘招】酒帘招客。\n【秋娘渡、泰娘桥】吴江地名，皆以歌妓之名名地。\n【银字笙】刻有银字调名的笙。\n【心字香】形如心字的香。\n【红了樱桃，绿了芭蕉】以物候之变写时光推移。",
+    "background": "蒋捷，字胜欲，号竹山，宋末元初词人，宋亡后不仕，漂泊江湖。此词为其舟行过吴江（今苏州一带）时所作。词以漂泊之苦起，以归家之愿转，末以樱桃、芭蕉的颜色变化写光阴之逝，把个人的飘零与季节的更迭合为一处，是宋末遗民词中传诵最广的一篇。",
     "en_title": "一剪梅",
     "en_author": "蒋捷",
     "en_dynasty": "宋",
-    "baihua_lines": [],
-    "baihua": "",
-    "en_lines": [],
+    "baihua_lines": [
+      "一片春愁，等着用酒来浇化。",
+      "江上船儿摇荡。",
+      "楼上的酒帘在招客。",
+      "秋娘渡与泰娘桥，风光娇美。",
+      "风又飘飘地吹。",
+      "雨又萧萧地下。",
+      "何日才能回家洗去客袍的风尘。",
+      "调弄银字笙。",
+      "烧起心字香。",
+      "流水般的时光容易把人抛下。",
+      "把樱桃变红了。",
+      "把芭蕉变绿了。"
+    ],
+    "baihua": [
+      "一片春愁，等着用酒来浇化。",
+      "江上船儿摇荡。",
+      "楼上的酒帘在招客。",
+      "秋娘渡与泰娘桥，风光娇美。",
+      "风又飘飘地吹。",
+      "雨又萧萧地下。",
+      "何日才能回家洗去客袍的风尘。",
+      "调弄银字笙。",
+      "烧起心字香。",
+      "流水般的时光容易把人抛下。",
+      "把樱桃变红了。",
+      "把芭蕉变绿了。"
+    ],
+    "en_lines": [
+      "A whole body of spring sorrow waits for wine to douse it.",
+      "On the river the boat tosses.",
+      "Above, the tavern banner beckons.",
+      "The Qiuniang Ferry and the Tainiang Bridge are charming.",
+      "The wind flutters on,",
+      "the rain rustles on.",
+      "When shall I go home and wash my traveling robe?",
+      "Tuning the silver-lettered reed-organ,",
+      "burning the heart-shaped incense.",
+      "Fleeting time easily casts a man aside.",
+      "It reddens the cherries,",
+      "it greens the plantains."
+    ],
     "en_ready": "",
     "key": "12d9360f88",
     "id": "deep_0589",
-    "body_fix": "2026-12"
+    "body_fix": "2026-12",
+    "content_stage": "stage3-batch7"
   },
   {
     "slug": "deep_0650",
