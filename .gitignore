@@ -16,3 +16,7 @@ shicang_data/jingdu/_en_corpus.pkl
 _audit_full.json
 _verify_render.py
 诗藏内容体检/
+
+# 各批次分片备份与本地工作文件（不入库）
+shicang_data/jingdu/_backup_batch*/
+_134.json
