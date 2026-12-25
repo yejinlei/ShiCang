@@ -300,13 +300,13 @@
         <div class="kpi-num" data-count="7">7</div><div class="kpi-lbl">本体层级 L0–L6</div>
       </div>
       <div class="bg-[var(--card)] rounded-xl px-4 py-4" style="border:1px solid var(--line);">
-        <div class="kpi-num" data-count="155">155</div><div class="kpi-lbl">OWL 类</div>
+        <div class="kpi-num" data-count="238">238</div><div class="kpi-lbl">OWL 类</div>
       </div>
       <div class="bg-[var(--card)] rounded-xl px-4 py-4" style="border:1px solid var(--line);">
-        <div class="kpi-num" data-count="51">51</div><div class="kpi-lbl">对象属性</div>
+        <div class="kpi-num" data-count="52">52</div><div class="kpi-lbl">对象属性</div>
       </div>
       <div class="bg-[var(--card)] rounded-xl px-4 py-4" style="border:1px solid var(--line);">
-        <div class="kpi-num" data-count="74">74</div><div class="kpi-lbl">数据属性</div>
+        <div class="kpi-num" data-count="124">124</div><div class="kpi-lbl">数据属性</div>
       </div>
       <div class="bg-[var(--card)] rounded-xl px-4 py-4" style="border:1px solid var(--line);">
         <div class="kpi-num" data-count="776">776</div><div class="kpi-lbl">诗藏典籍（部） · 38.5万篇精读</div>
@@ -337,7 +337,7 @@
   <div class="max-w-[1180px] mx-auto px-5 md:px-8">
     <div class="mb-8">
       <div class="sec-eyebrow">02 / Classes</div>
-      <h2 class="sec-title text-[28px] md:text-[40px] mt-2">类体系 · 155 类（八大典籍专属细化）</h2>
+      <h2 class="sec-title text-[28px] md:text-[40px] mt-2">类体系 · 238 类（八大典籍专属细化）</h2>
       <p class="text-[15.5px] text-[var(--ink-2)] leading-relaxed mt-3 max-w-[720px]">
         点击层级切换查看该层定义的全部类。类的层级以 <span class="mono text-[13px] text-[var(--dian)]">rdfs:subClassOf</span> 表达，顶层元类 <span class="mono text-[13px] text-[var(--dian)]">ShiCangEntity</span> 统摄 L1–L6 全部实体类。
       </p>
@@ -354,7 +354,7 @@
     <div class="grid md:grid-cols-[.9fr_1.1fr] gap-6 md:gap-12 items-end mb-9">
       <div>
         <div class="sec-eyebrow">03 / Relations</div>
-        <h2 class="sec-title text-[28px] md:text-[40px] mt-2">关系网络 · 51 对象属性</h2>
+        <h2 class="sec-title text-[28px] md:text-[40px] mt-2">关系网络 · 52 对象属性</h2>
       </div>
       <p class="text-[15.5px] text-[var(--ink-2)] leading-relaxed md:pb-2">
         关系是本体的「网」。52 个对象属性覆盖创作归属、体裁形式、意象情感、流派宗匠、典籍收录与人物传承；其中 <b style="color:var(--qing)">影响</b>具传递性、<b style="color:var(--qing)">交游</b>与<b style="color:var(--qing)">同时代</b>具对称性，多组逆属性支撑双向推理。
@@ -956,7 +956,7 @@
 
     <div class="grid md:grid-cols-2 gap-4 md:gap-5">
       <div class="bg-[var(--card)] rounded-2xl p-5 md:p-6" style="border:1px solid var(--line);">
-        <h3 class="serif font-bold text-[19px] mb-3">本体文件 · 诗藏本体论.owl</a> · <a href="shicang-ontology.owl" style="color:var(--zhu)">shicang-ontology.owl (ASCII)</h3>
+        <h3 class="serif font-bold text-[19px] mb-3">本体文件 · <a href="诗藏本体论.owl" style="color:var(--zhu)">诗藏本体论.owl</a> · <a href="shicang-ontology.owl" style="color:var(--zhu)">shicang-ontology.owl (ASCII)</a></h3>
         <p class="text-[15px] text-[var(--ink-2)] leading-relaxed">
           标准 W3C OWL 本体，可在 Protégé、TopBraid 等工具中直接打开与推理。采用 OWL/XML 序列化，命名空间前缀为 <span class="mono text-[13px] text-[var(--dian)]">shicang:</span>。
         </p>
@@ -964,10 +964,10 @@
           前缀用法示例：shicang:Poet · shicang:authored · shicang:containsImagery
         </div>
         <ul class="text-[14.5px] text-[var(--ink-2)] mt-3 space-y-1.5 list-none p-0">
-          <li>· <b>234 个类</b>（owl:Class），七层架构 + 八大典籍专属子类体系</li>
+          <li>· <b>238 个类</b>（owl:Class），七层架构 + 八大典籍专属子类体系</li>
           <li>· <b>52 个对象属性</b>（owl:ObjectProperty）</li>
-          <li>· <b>75 个数据属性</b>（owl:DatatypeProperty），为每类典籍定制专属属性</li>
-          <li>· <b>1934 个实例</b>（owl:NamedIndividual），含诗人交游、诗学命题、典故与典籍个体</li>
+          <li>· <b>124 个数据属性</b>（owl:DatatypeProperty），为每类典籍定制专属属性</li>
+          <li>· <b>16499 个实例</b>（owl:NamedIndividual），含作者、作品、体裁、典故、诗学命题与典籍个体</li>
         </ul>
       </div>
 
@@ -1066,7 +1066,7 @@
 </footer>
 
 <script>
-/* ===================== 数据（源自 诗藏本体论.owl</a> · <a href="shicang-ontology.owl" style="color:var(--zhu)">shicang-ontology.owl (ASCII)） ===================== */
+/* ===================== 数据（源自 诗藏本体论.owl） ===================== */
 const LAYERS = [
   {id:'L0',cn:'元模型层',en:'Meta-Model Layer',n:3,color:'#4b4237',
    desc:'定义类、属性、关系谓词与七层类体系，兼容 RDF/OWL 规范，是本体的元框架。'},
