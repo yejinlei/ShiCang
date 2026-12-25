@@ -46,7 +46,9 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif S
 .anth-card{border:1px solid var(--rule);border-radius:10px;background:var(--paper2);padding:16px 18px 14px;cursor:pointer;transition:.25s;display:block;text-decoration:none;color:var(--ink);position:relative;overflow:hidden;}
 .anth-card:hover{border-color:var(--main);transform:translateY(-3px);box-shadow:0 10px 26px -14px rgba(139,47,47,.35);}
 .anth-card .anth-name{font-family:'STKaiti',serif;font-size:20px;color:var(--main);letter-spacing:.16em;font-weight:600;margin-bottom:6px;}
-.anth-card .anth-meta{font-size:12.5px;color:var(--ink3);letter-spacing:.08em;margin-bottom:10px;}
+.anth-card .anth-meta{font-size:12.5px;color:var(--ink3);letter-spacing:.05em;margin-bottom:10px;}
+#deepGrid .anth-card .anth-meta{font-size:12px;letter-spacing:.03em;white-space:nowrap;}
+.anth-card .anth-meta .mt{white-space:nowrap;}
 .anth-card .anth-num{font-size:13px;color:var(--ink2);}
 .anth-card .anth-num b{color:var(--seal);font-family:'STKaiti',serif;font-size:17px;margin:0 4px;}
 .anth-card::after{content:'';position:absolute;right:-20px;bottom:-20px;width:80px;height:80px;background:radial-gradient(circle at center, rgba(168,134,47,.13), transparent 70%);border-radius:50%;pointer-events:none;}
@@ -194,7 +196,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     $('sDeep').textContent = meta.count.toLocaleString();
     $('deepGrid').innerHTML = '<div class="anth-card" onclick="openDeep()">'
       + '<div class="anth-name">深度名作全览</div>'
-      + '<div class="anth-meta">今译英译 · 注释典故 · 起承转合</div>'
+      + '<div class="anth-meta"><span class="mt">今译英译</span> · <span class="mt">注释典故</span> · <span class="mt">起承转合</span></div>'
       + '<div class="anth-num"><b>'+meta.count.toLocaleString()+'</b>篇</div>'
       + '</div>';
   }
