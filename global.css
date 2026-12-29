@@ -434,3 +434,20 @@ body{padding-top:0!important;}
 body > .container { padding-top: 1.2rem; }
 body > .hero { padding-top: 1.2rem; }
 body > section { padding-top: 1.2rem; }
+
+/* ===== 顶栏下拉菜单（主题研究 / 更多） ===== */
+.shicang-nav-dd{position:relative;display:inline-flex;}
+.shicang-nav-dd-btn{cursor:default;}
+.shicang-caret{font-size:10px;margin-left:3px;opacity:.65;}
+.shicang-nav-dd-menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);
+  min-width:200px;background:#f7f1e3;border:1px solid rgba(139,47,47,.28);border-radius:8px;
+  box-shadow:0 10px 28px rgba(100,60,30,.16);padding:6px 0;z-index:10001;margin-top:2px;}
+.shicang-nav-dd:hover .shicang-nav-dd-menu{display:block;}
+.shicang-nav-dd:hover .shicang-nav-dd-btn{color:#8b2f2f;background:rgba(139,47,47,.06);}
+.shicang-nav-dd-menu a{display:block;padding:9px 18px;color:#5a4f41;text-decoration:none;
+  font-size:14px;letter-spacing:.1em;white-space:nowrap;transition:.15s;}
+.shicang-nav-dd-menu a:hover{background:rgba(139,47,47,.08);color:#8b2f2f;}
+.shicang-mnav-group{display:block;padding:13px 28px 6px;color:#8b2f2f;font-size:13px;
+  letter-spacing:.2em;border-bottom:1px solid rgba(139,47,47,.10);}
+.shicang-mnav-sub{padding-left:44px;font-size:14px;color:#6b5f4f;}
+.shicang-nav-links > .shicang-nav-dd:last-child .shicang-nav-dd-menu{left:auto;right:0;transform:none;}

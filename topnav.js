@@ -11,29 +11,51 @@
   var active = 'home';
   if (m) {
     var d = m[1];
-    if (/^(jingdu|mingpian|poem|ci|qu|chuci)$/.test(d)) active = 'jingdu';
-    else if (d === 'poets') active = 'poets';
+    if (/^(jingdu|mingpian|poem|ci|qu|chuci|books)$/.test(d)) active = 'jingdu';
     else if (/^(galaxy|road|xinghe|poet-journey|map)$/.test(d)) active = 'galaxy';
-    else if (d === 'cipai') active = 'cipai';
-    else if (d === 'imagery') active = 'imagery';
-    else if (/^(meipi|pingshi)$/.test(d)) active = 'meipi';
-    else if (/^(duilian|duilian-corpus|zoumadeng)$/.test(d)) active = 'duilian';
-    else if (/^(yunshu|rili)$/.test(d)) active = 'yunshu';
+    else if (/^(poets|cipai|imagery|meipi|pingshi|duilian|duilian-corpus|zoumadeng|yunshu|rili)$/.test(d)) active = 'more';
   }
 
-  var NAV = [
-    {k:'home',   t:'首页',    href: prefix + 'index.html'},
-    {k:'jingdu', t:'名篇精读', href: prefix + 'shicang-jingdu/'},
-    {k:'poets', t:'诗人',     href: prefix + 'shicang-poets/'},
-    {k:'galaxy',t:'诗路星河', href: prefix + 'shicang-galaxy/'},
-    {k:'cipai', t:'词牌',    href: prefix + 'shicang-cipai/'},
-    {k:'imagery',t:'意象',   href: prefix + 'shicang-imagery/'},
-    {k:'meipi', t:'眉批',    href: prefix + 'shicang-meipi/'},
-    {k:'duilian',t:'对弈',   href: prefix + 'shicang-duilian/'},
-    {k:'yunshu',t:'韵书',    href: prefix + 'shicang-yunshu/'}
+  var TOPICS = [
+    {t:'本体论架构与类体系', href: prefix + 'index.html#layers'},
+    {t:'诗学论要与交游典故', href: prefix + 'index.html#theory'},
+    {t:'意象·流派·人物图谱', href: prefix + 'index.html#imagery'},
+    {t:'典籍总目与交付说明', href: prefix + 'index.html#library'}
+  ];
+  var MORE = [
+    {t:'诗人', href: prefix + 'shicang-poets/'},
+    {t:'词牌', href: prefix + 'shicang-cipai/'},
+    {t:'意象', href: prefix + 'shicang-imagery/'},
+    {t:'眉批', href: prefix + 'shicang-meipi/'},
+    {t:'对弈', href: prefix + 'shicang-duilian/'},
+    {t:'韵书', href: prefix + 'shicang-yunshu/'}
   ];
 
-  // ==== 构建 nav HTML ====
+  function ddHtml(k, t, items){
+    var ac = (k === active) ? ' active' : '';
+    var sub = '';
+    for (var x=0; x<items.length; x++){
+      sub += '<a href="' + items[x].href + '">' + items[x].t + '</a>';
+    }
+    return '<div class="shicang-nav-dd">' +
+             '<span class="shicang-nav-link shicang-nav-dd-btn' + ac + '">' + t +
+               '<span class="shicang-caret">▾</span></span>' +
+             '<div class="shicang-nav-dd-menu">' + sub + '</div>' +
+           '</div>';
+  }
+  function aHtml(k, href, t){
+    var ac = (k === active) ? ' active' : '';
+    return '<a href="' + href + '" class="shicang-nav-link' + ac + '">' + t + '</a>';
+  }
+  function mHtml(k, href, t){
+    var ac = (k === active) ? ' active' : '';
+    return '<a href="' + href + '" class="shicang-mnav-link' + ac + '">' + t + '</a>';
+  }
+  function msub(href, t){
+    return '<a href="' + href + '" class="shicang-mnav-link shicang-mnav-sub">' + t + '</a>';
+  }
+
+  var sep = '<span class="shicang-nav-sep">·</span>';
   var navHtml =
     '<nav class="shicang-topnav" id="shicangSiteNav">' +
       '<div class="shicang-topnav-inner">' +
@@ -41,21 +63,32 @@
           '<span class="shicang-logo-mark">詩</span>' +
           '<span>诗藏本体论</span>' +
         '</a>' +
-        '<div class="shicang-nav-links">';
-  for (var i=0; i<NAV.length; i++){
-    if (i>0) navHtml += '<span class="shicang-nav-sep">·</span>';
-    var cls = 'shicang-nav-link' + (NAV[i].k === active ? ' active' : '');
-    navHtml += '<a href="' + NAV[i].href + '" class="' + cls + '">' + NAV[i].t + '</a>';
-  }
-  navHtml +=
+        '<div class="shicang-nav-links">' +
+          aHtml('home', prefix + 'index.html', '首页') + sep +
+          aHtml('jingdu', prefix + 'shicang-jingdu/', '名篇精读') + sep +
+          ddHtml('topics', '主题研究', TOPICS) + sep +
+          aHtml('galaxy', prefix + 'shicang-galaxy/', '诗路星河') + sep +
+          ddHtml('more', '更多', MORE) +
         '</div>' +
         '<button class="shicang-menu-btn" id="shicangMenuBtn" aria-label="菜单">☰</button>' +
-        '<div class="shicang-mobile-menu" id="shicangMobileMenu">';
-  for (var j=0; j<NAV.length; j++){
-    var c2 = 'shicang-mnav-link' + (NAV[j].k === active ? ' active' : '');
-    navHtml += '<a href="' + NAV[j].href + '" class="' + c2 + '">' + NAV[j].t + '</a>';
-  }
-  navHtml += '</div></div></nav>';
+        '<div class="shicang-mobile-menu" id="shicangMobileMenu">' +
+          mHtml('home', prefix + 'index.html', '首页') +
+          mHtml('jingdu', prefix + 'shicang-jingdu/', '名篇精读') +
+          '<span class="shicang-mnav-group">主题研究</span>' +
+          msub(prefix + 'index.html#layers', '本体论架构与类体系') +
+          msub(prefix + 'index.html#theory', '诗学论要与交游典故') +
+          msub(prefix + 'index.html#imagery', '意象·流派·人物图谱') +
+          msub(prefix + 'index.html#library', '典籍总目与交付说明') +
+          mHtml('galaxy', prefix + 'shicang-galaxy/', '诗路星河') +
+          '<span class="shicang-mnav-group">更多</span>' +
+          msub(prefix + 'shicang-poets/', '诗人') +
+          msub(prefix + 'shicang-cipai/', '词牌') +
+          msub(prefix + 'shicang-imagery/', '意象') +
+          msub(prefix + 'shicang-meipi/', '眉批') +
+          msub(prefix + 'shicang-duilian/', '对弈') +
+          msub(prefix + 'shicang-yunshu/', '韵书') +
+        '</div>' +
+      '</div></nav>';
 
   // ==== 清理旧导航 ====
   function cleanupOld(){
