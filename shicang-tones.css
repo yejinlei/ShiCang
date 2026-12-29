@@ -1,0 +1,103 @@
+/* 诗藏 · 主题样式（由气质体系计算生成，勿手改；改参数请改 build_poem_temperament.py 并重跑 build_tone_theme.py） */
+:root {
+  --tone-haodang-paper:#f2ece0; --tone-haodang-ink:#1a1410; --tone-haodang-accent:#8a3a22; --tone-haodang-metal:#b08d3f;
+  --tone-haodang-paper-deep:#e1dbd0; --tone-haodang-paper-soft:#f3ede2;
+  --tone-chenyu-paper:#eceef2; --tone-chenyu-ink:#20222b; --tone-chenyu-accent:#4a4e69; --tone-chenyu-metal:#8a8fa3;
+  --tone-chenyu-paper-deep:#dbdde1; --tone-chenyu-paper-soft:#edeff3;
+  --tone-chongdan-paper:#f4f3ea; --tone-chongdan-ink:#22261f; --tone-chongdan-accent:#5f7f5f; --tone-chongdan-metal:#9aae8c;
+  --tone-chongdan-paper-deep:#e3e2da; --tone-chongdan-paper-soft:#f5f4eb;
+  --tone-qingkong-paper:#eef3f6; --tone-qingkong-ink:#1c242a; --tone-qingkong-accent:#4f7f9a; --tone-qingkong-metal:#9fc0cf;
+  --tone-qingkong-paper-deep:#dde2e5; --tone-qingkong-paper-soft:#eff4f6;
+  --tone-wanyue-paper:#f8eef0; --tone-wanyue-ink:#2a1f24; --tone-wanyue-accent:#a2606f; --tone-wanyue-metal:#d0a7ad;
+  --tone-wanyue-paper-deep:#e7dddf; --tone-wanyue-paper-soft:#f8eff1;
+  --tone-qili-paper:#f7efe4; --tone-qili-ink:#241a12; --tone-qili-accent:#ae3a2b; --tone-qili-metal:#c9a227;
+  --tone-qili-paper-deep:#e6ded4; --tone-qili-paper-soft:#f7f0e5;
+  --tone-dianya-paper:#f3efe3; --tone-dianya-ink:#22241f; --tone-dianya-accent:#7f7148; --tone-dianya-metal:#4e5b4a;
+  --tone-dianya-paper-deep:#e2ded3; --tone-dianya-paper-soft:#f4f0e4;
+  --tone-xilian-paper:#f6f6f2; --tone-xilian-ink:#22252a; --tone-xilian-accent:#48596a; --tone-xilian-metal:#9fb0bd;
+  --tone-xilian-paper-deep:#e5e5e1; --tone-xilian-paper-soft:#f6f6f3;
+}
+
+.tone-haodang {
+  --t-paper:var(--tone-haodang-paper); --t-paper-deep:var(--tone-haodang-paper-deep);
+  --t-ink:var(--tone-haodang-ink); --t-accent:var(--tone-haodang-accent); --t-metal:var(--tone-haodang-metal);
+  --t-glow:color-mix(in srgb, var(--tone-haodang-accent) 18%, transparent);
+}
+.tone-chenyu {
+  --t-paper:var(--tone-chenyu-paper); --t-paper-deep:var(--tone-chenyu-paper-deep);
+  --t-ink:var(--tone-chenyu-ink); --t-accent:var(--tone-chenyu-accent); --t-metal:var(--tone-chenyu-metal);
+  --t-glow:color-mix(in srgb, var(--tone-chenyu-accent) 18%, transparent);
+}
+.tone-chongdan {
+  --t-paper:var(--tone-chongdan-paper); --t-paper-deep:var(--tone-chongdan-paper-deep);
+  --t-ink:var(--tone-chongdan-ink); --t-accent:var(--tone-chongdan-accent); --t-metal:var(--tone-chongdan-metal);
+  --t-glow:color-mix(in srgb, var(--tone-chongdan-accent) 18%, transparent);
+}
+.tone-qingkong {
+  --t-paper:var(--tone-qingkong-paper); --t-paper-deep:var(--tone-qingkong-paper-deep);
+  --t-ink:var(--tone-qingkong-ink); --t-accent:var(--tone-qingkong-accent); --t-metal:var(--tone-qingkong-metal);
+  --t-glow:color-mix(in srgb, var(--tone-qingkong-accent) 18%, transparent);
+}
+.tone-wanyue {
+  --t-paper:var(--tone-wanyue-paper); --t-paper-deep:var(--tone-wanyue-paper-deep);
+  --t-ink:var(--tone-wanyue-ink); --t-accent:var(--tone-wanyue-accent); --t-metal:var(--tone-wanyue-metal);
+  --t-glow:color-mix(in srgb, var(--tone-wanyue-accent) 18%, transparent);
+}
+.tone-qili {
+  --t-paper:var(--tone-qili-paper); --t-paper-deep:var(--tone-qili-paper-deep);
+  --t-ink:var(--tone-qili-ink); --t-accent:var(--tone-qili-accent); --t-metal:var(--tone-qili-metal);
+  --t-glow:color-mix(in srgb, var(--tone-qili-accent) 18%, transparent);
+}
+.tone-dianya {
+  --t-paper:var(--tone-dianya-paper); --t-paper-deep:var(--tone-dianya-paper-deep);
+  --t-ink:var(--tone-dianya-ink); --t-accent:var(--tone-dianya-accent); --t-metal:var(--tone-dianya-metal);
+  --t-glow:color-mix(in srgb, var(--tone-dianya-accent) 18%, transparent);
+}
+.tone-xilian {
+  --t-paper:var(--tone-xilian-paper); --t-paper-deep:var(--tone-xilian-paper-deep);
+  --t-ink:var(--tone-xilian-ink); --t-accent:var(--tone-xilian-accent); --t-metal:var(--tone-xilian-metal);
+  --t-glow:color-mix(in srgb, var(--tone-xilian-accent) 18%, transparent);
+}
+
+/* 通用：任何挂到 .tone-scope 的容器都随所属诗的气质变色 */
+.tone-scope {
+  background: var(--t-paper, #f7f1e3);
+  color: var(--t-ink, #2b2620);
+  transition: background 0.8s ease, color 0.8s ease;
+}
+.tone-scope .t-accent, .tone-accent { color: var(--t-accent, #8b2f2f); }
+.tone-scope .t-metal { color: var(--t-metal, #b08d3f); }
+.tone-rule { border-color: var(--t-accent, #8b2f2f); }
+.tone-seal { color: var(--t-accent, #8b2f2f); border-color: var(--t-accent, #8b2f2f); }
+.tone-card {
+  background: linear-gradient(180deg, var(--t-paper, #f7f1e3) 0%, var(--t-paper-deep, #f0e6d2) 100%);
+  box-shadow: 0 6px 22px var(--t-glow, rgba(139,47,47,.08));
+}
+.tone-title { font-family: 'Ma Shan Zheng', 'STXingkai', cursive; }
+
+
+/* 动效：由基调 motion 字段计算生成 */
+/* 雄浑豪宕 · wind -> 风过林梢，横向轻拂 */
+@keyframes tone-wind { 0%{background-position:0 0} 100%{background-position:60px 0} }
+.motion-wind .tone-anim { animation: tone-wind 18s linear infinite; }
+/* 沉郁悲慨 · rain -> 细雨垂落，竖向流动 */
+@keyframes tone-rain { 0%{background-position:0 0} 100%{background-position:0 90px} }
+.motion-rain .tone-anim { animation: tone-rain 12s linear infinite; }
+/* 冲淡闲适 · cloud -> 云水缓移，椭圆呼吸 */
+@keyframes tone-cloud { 0%,100%{transform:scale(1);opacity:.92} 50%{transform:scale(1.06);opacity:1} }
+.motion-cloud .tone-anim { animation: tone-cloud 14s ease-in-out infinite; }
+/* 清空飘逸 · star -> 星点微闪，明灭不定 */
+@keyframes tone-star { 0%,100%{opacity:.75} 50%{opacity:1} }
+.motion-star .tone-anim { animation: tone-star 5s ease-in-out infinite; }
+/* 婉约含蓄 · ripple -> 微波荡漾，横向起伏 */
+@keyframes tone-ripple { 0%{transform:translateY(0)} 50%{transform:translateY(-3px)} 100%{transform:translateY(0)} }
+.motion-ripple .tone-anim { animation: tone-ripple 7s ease-in-out infinite; }
+/* 绮丽秾艳 · bloom -> 繁花流光，色彩游移 */
+@keyframes tone-bloom { 0%{filter:hue-rotate(0deg)} 100%{filter:hue-rotate(12deg)} }
+.motion-bloom .tone-anim { animation: tone-bloom 10s ease-in-out infinite alternate; }
+/* 典雅高古 · seal -> 印章沉静，缓慢旋转 */
+@keyframes tone-seal { 0%,100%{transform:rotate(-3deg)} 50%{transform:rotate(2deg)} }
+.motion-seal .tone-anim { animation: tone-seal 9s ease-in-out infinite; }
+/* 洗炼缜密 · engrave -> 刻线游走，笔画显隐 */
+@keyframes tone-engrave { 0%,100%{opacity:.65} 50%{opacity:1} }
+.motion-engrave .tone-anim { animation: tone-engrave 11s ease-in-out infinite; }
