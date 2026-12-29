@@ -21,3 +21,6 @@ _verify_render.py
 shicang_data/jingdu/_backup_batch*/
 _134.json
 shicang_data/_author_registry.json
+
+# 中间产物（体积大，可由脚本重生成）
+shicang_data/poem_temperament.json
