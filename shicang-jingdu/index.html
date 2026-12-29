@@ -149,6 +149,11 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     <button class="chip" data-f="bh">有白话</button>
     <button class="chip" data-f="ap">有赏析</button>
   </div>
+  <div class="uni-chips" id="uniScope">
+    <button class="chip on" data-k="">全部</button>
+    <button class="chip" data-k="d">深度名作</button>
+    <button class="chip" data-k="a">选本名篇</button>
+  </div>
   <div class="uni-label">诗集直达</div>
   <div class="uni-quick" id="uniQuick"></div>
   <div class="list" id="uniList"><div class="loading">展 卷 中…</div></div>
@@ -242,7 +247,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     // 深度名作：单张入口卡片，点击展开完整列表
     $('cDeep').textContent = '共 '+meta.count.toLocaleString()+' 篇';
     $('sDeep').textContent = meta.count.toLocaleString();
-    $('deepGrid').innerHTML = '<div class="anth-card" onclick="openDeep()">'
+    $('deepGrid').innerHTML = '<div class="anth-card" onclick="openDeepUnified()">'
       + '<div class="anth-name">深度名作全览</div>'
       + '<div class="anth-meta"><span class="mt">今译英译</span> · <span class="mt">注释典故</span> · <span class="mt">起承转合</span></div>'
       + '<div class="anth-num"><b>'+meta.count.toLocaleString()+'</b>篇</div>'
@@ -687,17 +692,20 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
       $('uniGen').innerHTML='<option value="">全部体裁</option>'
         +GENO.filter(g=>gens.has(g)).map(g=>'<option value="'+g+'">'+g+'</option>').join('')
         +[...gens].filter(g=>!GENO.includes(g)).sort().map(g=>'<option value="'+g+'">'+g+'</option>').join('');
+      renderDeep({count: idx.filter(x=>x.k==='d').length});
       UFILT=idx; UPAGE=0; renderUniPage();
     }).catch(e=>{
       $('uniList').innerHTML='<div class="loading" style="color:#a8322f;">检索库加载失败：'+escapeHtml(e.message)+'</div>';
     });
   }
 
+  let UKIND='';
   function uniApply(){
     if(!UINDEX) return;
     const q=$('uniSearch').value.trim();
     const dyn=$('uniDyn').value, gen=$('uniGen').value;
     UFILT=UINDEX.filter(x=>{
+      if(UKIND && x.k!==UKIND) return false;
       if(dyn && normDyn(x.d)!==dyn) return false;
       if(gen && normGen(x.g)!==gen) return false;
       for(const f of UFLAGS){ if(!x[f]) return false; }
@@ -706,6 +714,8 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     });
     UPAGE=0; renderUniPage();
   }
+  function syncScope(){ document.querySelectorAll('#uniScope .chip').forEach(b=>b.classList.toggle('on',(b.dataset.k||'')===UKIND)); }
+  window.openDeepUnified=function(){ UKIND='d'; syncScope(); if(UINDEX) uniApply(); window.scrollTo({top:$('sec-uni').offsetTop-70,behavior:'smooth'}); };
 
   function renderUniPage(){
     const total=UFILT.length;
@@ -731,6 +741,9 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
 
   document.querySelectorAll('#uniChips .chip').forEach(b=>{
     b.onclick=()=>{ const f=b.dataset.f; if(UFLAGS.has(f)){UFLAGS.delete(f);b.classList.remove('on');} else {UFLAGS.add(f);b.classList.add('on');} uniApply(); };
+  });
+  document.querySelectorAll('#uniScope .chip').forEach(b=>{
+    b.onclick=()=>{ UKIND=b.dataset.k||''; syncScope(); uniApply(); };
   });
   $('uniSearch').addEventListener('input',()=>{clearTimeout(window._ust);window._ust=setTimeout(uniApply,220);});
   $('uniDyn').addEventListener('change',uniApply);
