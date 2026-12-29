@@ -91,6 +91,30 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
   .grid-deep{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;}
   .grid-anth{grid-template-columns:1fr;gap:10px;}
 }
+
+/* ===== 统一检索 ===== */
+.uni-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px;}
+.uni-tools input{flex:1;min-width:240px;padding:12px 20px;border:1px solid var(--rule);border-radius:24px;background:var(--paper2);font-family:inherit;font-size:15px;color:var(--ink);outline:none;transition:.2s;}
+.uni-tools input:focus{border-color:var(--seal);box-shadow:0 2px 12px -6px rgba(168,50,47,.5);}
+.uni-tools select{padding:10px 28px 10px 14px;border:1px solid var(--rule);border-radius:20px;background:var(--paper2);font-family:inherit;font-size:13px;color:var(--ink2);outline:none;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink3) 50%),linear-gradient(135deg,var(--ink3) 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;}
+.uni-tools select:hover{border-color:var(--seal);color:var(--ink);}
+/* 内容完整度筛选 */
+.uni-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;}
+.chip{border:1px solid var(--rule);background:rgba(255,255,255,.55);color:var(--ink2);padding:7px 16px;border-radius:18px;font-family:inherit;font-size:13px;letter-spacing:.08em;cursor:pointer;transition:.22s;user-select:none;}
+.chip:hover{border-color:var(--main);color:var(--main);}
+.chip.on{background:var(--seal);border-color:var(--seal);color:#fbf7ec;}
+/* 诗集直达 */
+.uni-label{font-size:12px;color:var(--ink3);letter-spacing:.18em;margin:0 0 8px;}
+.uni-quick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;}
+.chip2{border:1px dashed var(--rule);background:transparent;color:var(--main);padding:6px 15px;border-radius:16px;font-family:'STKaiti',serif;font-size:14px;letter-spacing:.12em;cursor:pointer;transition:.22s;}
+.chip2:hover{border-style:solid;border-color:var(--main);background:rgba(139,47,47,.06);}
+/* 结果里的完整度标记 */
+.ub{display:inline-block;font-size:10.5px;letter-spacing:.06em;border-radius:4px;padding:0 5px;margin-left:4px;border:1px solid transparent;}
+.ub.en{color:#1d6b4f;border-color:#bcdcc9;background:#eef7f0;}
+.ub.nt{color:#8a6d1f;border-color:#e2d3a0;background:#faf5e2;}
+.ub.bh{color:#5a4f8a;border-color:#cfc7e2;background:#f1eef8;}
+.ub.ap{color:#a8322f;border-color:#e7c2c0;background:#fbeeee;}
+.uni-src{color:var(--ink3);}
 </style>
 <link rel="stylesheet" href="../global.css">
 </head>
@@ -105,6 +129,30 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     <span>全本总集<b id="sColl">—</b>首</span>
   </div>
   <div class="rule-deco"></div>
+</div>
+
+<!-- 〇、统一检索 -->
+<div class="section" id="sec-uni">
+  <div class="sec-head">
+    <h2>统一检索</h2>
+    <span class="sec-sub">深度名作 · 历代选本合为一处，可按有无英译 / 注释筛选</span>
+    <span class="sec-count" id="cUni"></span>
+  </div>
+  <div class="uni-tools">
+    <input id="uniSearch" placeholder="检索题名、作者、首句、出处…">
+    <select id="uniDyn"><option value="">全部朝代</option></select>
+    <select id="uniGen"><option value="">全部体裁</option></select>
+  </div>
+  <div class="uni-chips" id="uniChips">
+    <button class="chip" data-f="en">有英译</button>
+    <button class="chip" data-f="nt">有注释</button>
+    <button class="chip" data-f="bh">有白话</button>
+    <button class="chip" data-f="ap">有赏析</button>
+  </div>
+  <div class="uni-label">诗集直达</div>
+  <div class="uni-quick" id="uniQuick"></div>
+  <div class="list" id="uniList"><div class="loading">展 卷 中…</div></div>
+  <div class="pager" id="uniPager"></div>
 </div>
 
 <!-- 一、深度名作 -->
@@ -237,7 +285,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
 
   window.closeColl = function(){
     $('collView').classList.remove('show');
-    ['sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='');
+    ['sec-uni','sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='');
     window.scrollTo({top:$('sec-coll').offsetTop-60,behavior:'smooth'});
   };
 
@@ -245,7 +293,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     const meta = (window._CATALOG_COLLS||[]).find(c=>c.id===id);
     if(!meta) return;
     CUR_COLL = meta; CUR_VOL=0; CUR_PAGE=0;
-    ['sec-deep','sec-anth','sec-coll'].forEach(xid=>$(xid).style.display='none');
+    ['sec-uni','sec-deep','sec-anth','sec-coll'].forEach(xid=>$(xid).style.display='none');
     $('collView').classList.add('show');
     $('collBread').innerHTML = '<a onclick="closeColl()">← 名篇精读</a>　/　<b style="color:var(--main);font-family:STKaiti,serif;letter-spacing:.15em;font-size:15px;">'+escapeHtml(meta.title)+'</b>　<span style="color:var(--ink3);">'+escapeHtml((meta.dynasty||'')+' · '+(meta.genre||'')+' · '+FMT(meta.count)+'首')+'</span>';
     $('collSearch').value='';
@@ -407,7 +455,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
   }
 
   window.openDeep = function(){
-    ['sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='none');
+    ['sec-uni','sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='none');
     $('deepView').classList.add('show');
     $('deepSearch').value='';
     $('deepDynFilter').value=''; $('deepGenFilter').value='';
@@ -417,7 +465,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
   };
   window.closeDeep = function(){
     $('deepView').classList.remove('show');
-    ['sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='');
+    ['sec-uni','sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='');
     window.scrollTo({top:$('sec-deep').offsetTop-60,behavior:'smooth'});
   };
   function applyDeepFilter(){
@@ -526,7 +574,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     const meta = (window._CATALOG_ANTH||[]).find(a=>a.key===key);
     if(!meta) return;
     ANTH_CUR=meta; ANTH_PAGE=0; ANTH_FILTERED=[];
-    ['sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='none');
+    ['sec-uni','sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='none');
     $('anthView').classList.add('show');
     $('anthBread').innerHTML = '<a onclick="closeAnth()">← 名篇精读</a>　/　<b style="color:var(--main);font-family:STKaiti,serif;letter-spacing:.15em;font-size:15px;">'+escapeHtml(meta.name)+'</b>　<span style="color:var(--ink3);">'+escapeHtml((meta.dynasty||'')+' · '+(meta.genre||'')+' · '+(meta.count||0).toLocaleString()+'篇')+'</span>';
     $('anthSearch').value='';
@@ -543,7 +591,7 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
 
   window.closeAnth = function(){
     $('anthView').classList.remove('show');
-    ['sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='');
+    ['sec-uni','sec-deep','sec-anth','sec-coll'].forEach(id=>$(id).style.display='');
     window.scrollTo({top:$('sec-anth').offsetTop-60,behavior:'smooth'});
   };
 
@@ -610,12 +658,94 @@ footer{max-width:1100px;margin:50px auto 0;padding:26px 26px 44px;text-align:cen
     renderAnth(c.anth);
     window._CATALOG_ANTH = c.anth;
     renderColl(c.collections);
+    initUni();
+    renderUniQuick();
   }).catch(e=>{
     console.error('catalog load failed',e);
     ['deepGrid','anthGrid','collGrid'].forEach(id=>{
       $(id).innerHTML = '<div class="loading" style="color:#a8322f;">目录加载失败：'+escapeHtml(e.message)+'</div>';
     });
   });
+
+  // ================= 统一检索 =================
+  let UINDEX=null, UFILT=[], UPAGE=0;
+  const U_PAGE=60;
+  const UFLAGS=new Set();
+
+  function initUni(){
+    if(UINDEX){ uniApply(); return; }
+    fetch('../shicang_data/jingdu/search_index.json',{cache:'no-cache'}).then(r=>r.json()).then(idx=>{
+      UINDEX=idx;
+      $('cUni').textContent = '共 '+idx.length.toLocaleString()+' 篇';
+      const dyns=new Set(), gens=new Set();
+      idx.forEach(x=>{ if(x.d) dyns.add(normDyn(x.d)); if(x.g) gens.add(normGen(x.g)); });
+      const DYNO=['先秦','六朝','唐','五代','宋','元','明','明清','清'];
+      $('uniDyn').innerHTML='<option value="">全部朝代</option>'
+        +DYNO.filter(d=>dyns.has(d)).map(d=>'<option value="'+d+'">'+d+'</option>').join('')
+        +[...dyns].filter(d=>!DYNO.includes(d)).sort().map(d=>'<option value="'+d+'">'+d+'</option>').join('');
+      const GENO=['诗','词','曲','辞','文','其他'];
+      $('uniGen').innerHTML='<option value="">全部体裁</option>'
+        +GENO.filter(g=>gens.has(g)).map(g=>'<option value="'+g+'">'+g+'</option>').join('')
+        +[...gens].filter(g=>!GENO.includes(g)).sort().map(g=>'<option value="'+g+'">'+g+'</option>').join('');
+      UFILT=idx; UPAGE=0; renderUniPage();
+    }).catch(e=>{
+      $('uniList').innerHTML='<div class="loading" style="color:#a8322f;">检索库加载失败：'+escapeHtml(e.message)+'</div>';
+    });
+  }
+
+  function uniApply(){
+    if(!UINDEX) return;
+    const q=$('uniSearch').value.trim();
+    const dyn=$('uniDyn').value, gen=$('uniGen').value;
+    UFILT=UINDEX.filter(x=>{
+      if(dyn && normDyn(x.d)!==dyn) return false;
+      if(gen && normGen(x.g)!==gen) return false;
+      for(const f of UFLAGS){ if(!x[f]) return false; }
+      if(q){ const hay=(x.t||'')+' '+(x.a||'')+' '+(x.f||'')+' '+(x.n||''); if(hay.indexOf(q)<0) return false; }
+      return true;
+    });
+    UPAGE=0; renderUniPage();
+  }
+
+  function renderUniPage(){
+    const total=UFILT.length;
+    const pages=Math.max(1,Math.ceil(total/U_PAGE));
+    if(UPAGE>=pages) UPAGE=pages-1;
+    const slice=UFILT.slice(UPAGE*U_PAGE,(UPAGE+1)*U_PAGE);
+    $('uniList').innerHTML = slice.map(x=>{
+      const href = x.k==='d' ? ('view.html?deep='+encodeURIComponent(x.r)) : ('view.html?s='+encodeURIComponent(x.r));
+      const badge = (x.en?'<span class="ub en">英译</span>':'')+(x.nt?'<span class="ub nt">注释</span>':'')+(x.bh?'<span class="ub bh">白话</span>':'')+(x.ap?'<span class="ub ap">赏析</span>':'');
+      const src = x.n ? '<span class="uni-src">'+escapeHtml(x.n)+'</span>' : (x.k==='d'?'深度名作':'选本');
+      return '<a class="card" href="'+href+'"><div class="ct">'+escapeHtml(x.t||'(无题)')+(x.a?'　<span style="color:var(--ink3);font-size:13px;font-weight:normal;">'+escapeHtml(x.a)+'</span>':'')+'</div>'
+        +(x.f?'<div class="cl">'+escapeHtml(x.f)+'</div>':'')
+        +'<div class="cg">'+escapeHtml((x.d||'')+' · '+(x.g||''))+' · '+src+' '+badge+'</div></a>';
+    }).join('') || '<div class="loading">未找到匹配篇目</div>';
+    const pg=$('uniPager');
+    if(pages<=1){ pg.innerHTML = total?('<span>共 '+total.toLocaleString()+' 篇</span>'):''; return; }
+    let html='<button onclick="uniGo('+(UPAGE-1)+')"'+(UPAGE===0?' disabled':'')+'>← 上一页</button>';
+    html+='<span>第 <span class="cur">'+(UPAGE+1)+'</span> / '+pages+' 页 · 共 '+total.toLocaleString()+' 篇</span>';
+    html+='<button onclick="uniGo('+(UPAGE+1)+')"'+(UPAGE===pages-1?' disabled':'')+'>下一页 →</button>';
+    pg.innerHTML=html;
+  }
+  window.uniGo=function(p){ UPAGE=p; renderUniPage(); window.scrollTo({top:$('sec-uni').offsetTop-70,behavior:'smooth'}); };
+
+  document.querySelectorAll('#uniChips .chip').forEach(b=>{
+    b.onclick=()=>{ const f=b.dataset.f; if(UFLAGS.has(f)){UFLAGS.delete(f);b.classList.remove('on');} else {UFLAGS.add(f);b.classList.add('on');} uniApply(); };
+  });
+  $('uniSearch').addEventListener('input',()=>{clearTimeout(window._ust);window._ust=setTimeout(uniApply,220);});
+  $('uniDyn').addEventListener('change',uniApply);
+  $('uniGen').addEventListener('change',uniApply);
+
+  function renderUniQuick(){
+    const colls=window._CATALOG_COLLS||[];
+    const anth=window._CATALOG_ANTH||[];
+    const cWant=['cpo_chuci','cpo_shijing','cpo_tang','cpo_songci','cpo_huajianji','cpo_nalan','cpo_nantang','cpo_caocao'];
+    const aWant=['qianjiashi','songci300','jin300','jumiaohaoci','wanshou','yuanshi','mingshi','qingshi'];
+    const btns=[];
+    cWant.forEach(id=>{ const c=colls.find(x=>x.id===id); if(c) btns.push('<button class="chip2" onclick="openColl(\''+id+'\')">'+escapeHtml(c.title)+'</button>'); });
+    aWant.forEach(k=>{ const a=anth.find(x=>x.key===k); if(a) btns.push('<button class="chip2" onclick="openAnth(\''+k+'\')">'+escapeHtml(a.name)+'</button>'); });
+    $('uniQuick').innerHTML = btns.join('') || '<span style="color:var(--ink3);font-size:12.5px">集目加载中…</span>';
+  }
 })();
 </script>
 <script>
