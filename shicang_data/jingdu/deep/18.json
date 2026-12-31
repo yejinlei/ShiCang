@@ -14,39 +14,57 @@
       "人传有笙鹤，时过北山头。"
     ],
     "baihua_lines": [
-      "诗人漫游着眼前之景，心中感慨万千。",
-      "诗人以凝练笔触描绘出彩云萧史驻，文字鲁恭留的动人情景。",
-      "诗人以凝练笔触描绘出宫阙通群帝，乾坤到十洲的动人情景。",
-      "诗人以凝练笔触描绘出人传有笙鹤，时过北山头的动人情景。"
+      "高塔因滕王建造而立，我登上古台访寻往昔的游踪。",
+      "彩云间似有仙人萧史驻足，观中文字如鲁恭王壁中古书般留存。",
+      "宫阙高耸似与诸天上帝相通，登临四望仿佛遍历海上十洲仙山。",
+      "人们传说这里有仙人的笙音鹤影，时时飞过北山的峰头。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代高适的《玉台观》是《千家诗》中的经典诗作品。全诗以凝练的语言诗人漫游着眼前之景，心中感慨万千。诗人以凝练笔触描绘出彩云萧史驻，文字鲁恭留的动人情景。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"浩劫因王造，平台访古游\"起笔点题；次句\"彩云萧史驻，文字鲁恭留\"承接延展；三句\"宫阙通群帝，乾坤到十洲\"转折翻进；末句\"人传有笙鹤，时过北山头\"收束点旨。",
-    "img": "云：白云悠悠",
-    "bg": "此为上古祭歌（或唐高适所作），用于祭祀神灵，体现先民的虔敬信仰。",
-    "theme": "用于祭祀神灵，表达对神明的崇敬与祈愿。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "The towering pagoda was raised by a prince; on the ancient terrace I come in search of the past.",
+      "In colored clouds the immortal Xiao Shi lingers; writings remain like the classics hidden in Prince Gong's wall.",
+      "The palace halls reach up to the gods of heaven; the whole world seems to stretch to the Ten Isles of the sea.",
+      "Men say the immortal's pipe and crane still pass, from time to time, above the northern hill."
+    ],
+    "note": "【浩劫】道家称塔之层级为“劫”，浩劫言其高峻；此指玉台观的高塔。\n【因王造】因，凭借、由；相传玉台观为唐滕王李元婴所建（李元婴曾为阆州刺史）。\n【平台】西汉梁孝王所筑平台，借指观中古台，兼点访古之游。\n【萧史】传说秦穆公时仙人，娶穆公女弄玉，教之吹箫，后双双乘凤升仙；此喻观中仙迹。\n【鲁恭】鲁恭王，汉景帝之子，坏孔子旧宅于壁中得古文经传；此谓观中文字碑版如鲁壁遗书之可贵。\n【群帝】诸天上帝；宫阙通群帝，言观之高仿佛与诸天相通。\n【十洲】传说海内十洲，皆仙人居住之地。\n【笙鹤】仙人王子乔乘白鹤、吹笙之典；谓时时有仙音鹤影过北山之巅。",
+    "baihua": "高塔因滕王建造而立，我登上古台访寻往昔的游踪。\n彩云间似有仙人萧史驻足，观中文字如鲁恭王壁中古书般留存。\n宫阙高耸似与诸天上帝相通，登临四望仿佛遍历海上十洲仙山。\n人们传说这里有仙人的笙音鹤影，时时飞过北山的峰头。",
+    "appr": "高适游玉台观之作，以仙道意象写观中之高古宏丽。“浩劫因王造”点明创建之由，“彩云萧史驻，文字鲁恭留”一句仙踪一句碑版，虚实对举，写观中遗迹之古；“宫阙通群帝，乾坤到十洲”极言其高远，天上人间浑然一体，气象堂皇；结以王子乔笙鹤时时过北山之头，仙音缥缈不绝，游观之趣化为游仙之想。全篇典重宏丽，是盛唐游观题咏的典型手笔。",
+    "st": "【起】浩劫因王造、平台访古游——点观之所由建与登临访古之兴。\n【承】彩云萧史驻、文字鲁恭留——仙迹与古文对举，写观中古意。\n【转】宫阙通群帝、乾坤到十洲——极写高远宏阔。\n【合】人传有笙鹤、时过北山头——以仙音鹤影缥缈作结。",
+    "img": "【浩劫·平台】高塔古台的主体形象。\n【彩云萧史】仙踪缥缈的想象。\n【鲁恭文字】碑版留传的古意。\n【群帝·十洲】天上仙境的宏阔。\n【笙鹤·北山头】仙音鹤影的收束意象。",
+    "bg": "高适（约704—765），渤海蓨人，盛唐边塞诗人，与岑参并称“高岑”，官至散骑常侍，封渤海县侯。玉台观相传为滕王李元婴所建，李元婴高宗时历任滕州、隆州、阆州刺史，好营建宫室道观。此诗为游观题咏之作。",
+    "theme": "游观怀古；以仙道典故写玉台观之高古宏丽，寄寓访古游仙之趣。",
+    "en_body": [
+      "The towering pagoda was raised by a prince; on the ancient terrace I come in search of the past.",
+      "In colored clouds the immortal Xiao Shi lingers; writings remain like the classics hidden in Prince Gong's wall.",
+      "The palace halls reach up to the gods of heaven; the whole world seems to stretch to the Ten Isles of the sea.",
+      "Men say the immortal's pipe and crane still pass, from time to time, above the northern hill."
+    ],
+    "en_translation": [
+      "The towering pagoda was raised by a prince; on the ancient terrace I come in search of the past.",
+      "In colored clouds the immortal Xiao Shi lingers; writings remain like the classics hidden in Prince Gong's wall.",
+      "The palace halls reach up to the gods of heaven; the whole world seems to stretch to the Ten Isles of the sea.",
+      "Men say the immortal's pipe and crane still pass, from time to time, above the northern hill."
+    ],
     "en_title": "玉台观",
     "en_author": "高适",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "宏丽飘逸",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "高适",
+      "游观",
+      "怀古"
     ],
     "anthology": "千家诗",
     "incipit": "浩劫因王造，平台访古游",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"浩劫因王造，平台访古游\"起笔点题；次句\"彩云萧史驻，文字鲁恭留\"承接延展；三句\"宫阙通群帝，乾坤到十洲\"转折翻进；末句\"人传有笙鹤，时过北山头\"收束点旨。",
-    "imagery": "【云】或写飘逸或写沉郁，见\"彩云萧史驻，文字鲁恭留。\"句\n\n【山】写巍峨阻隔或隐逸，见\"人传有笙鹤，时过北山头。\"句\n\n【鹤】写高洁隐逸，见\"人传有笙鹤，时过北山头。\"句\n\n【台】写登高怀古，见\"浩劫因王造，平台访古游。\"句",
-    "background": "此为上古祭歌（或唐高适所作），用于祭祀神灵，体现先民的虔敬信仰。"
+    "notes": "【浩劫】道家称塔之层级为“劫”，浩劫言其高峻；此指玉台观的高塔。\n【因王造】因，凭借、由；相传玉台观为唐滕王李元婴所建（李元婴曾为阆州刺史）。\n【平台】西汉梁孝王所筑平台，借指观中古台，兼点访古之游。\n【萧史】传说秦穆公时仙人，娶穆公女弄玉，教之吹箫，后双双乘凤升仙；此喻观中仙迹。\n【鲁恭】鲁恭王，汉景帝之子，坏孔子旧宅于壁中得古文经传；此谓观中文字碑版如鲁壁遗书之可贵。\n【群帝】诸天上帝；宫阙通群帝，言观之高仿佛与诸天相通。\n【十洲】传说海内十洲，皆仙人居住之地。\n【笙鹤】仙人王子乔乘白鹤、吹笙之典；谓时时有仙音鹤影过北山之巅。",
+    "appreciation": "高适游玉台观之作，以仙道意象写观中之高古宏丽。“浩劫因王造”点明创建之由，“彩云萧史驻，文字鲁恭留”一句仙踪一句碑版，虚实对举，写观中遗迹之古；“宫阙通群帝，乾坤到十洲”极言其高远，天上人间浑然一体，气象堂皇；结以王子乔笙鹤时时过北山之头，仙音缥缈不绝，游观之趣化为游仙之想。全篇典重宏丽，是盛唐游观题咏的典型手笔。",
+    "structure": "【起】浩劫因王造、平台访古游——点观之所由建与登临访古之兴。\n【承】彩云萧史驻、文字鲁恭留——仙迹与古文对举，写观中古意。\n【转】宫阙通群帝、乾坤到十洲——极写高远宏阔。\n【合】人传有笙鹤、时过北山头——以仙音鹤影缥缈作结。",
+    "imagery": "【浩劫·平台】高塔古台的主体形象。\n【彩云萧史】仙踪缥缈的想象。\n【鲁恭文字】碑版留传的古意。\n【群帝·十洲】天上仙境的宏阔。\n【笙鹤·北山头】仙音鹤影的收束意象。",
+    "background": "高适（约704—765），渤海蓨人，盛唐边塞诗人，与岑参并称“高岑”，官至散骑常侍，封渤海县侯。玉台观相传为滕王李元婴所建，李元婴高宗时历任滕州、隆州、阆州刺史，好营建宫室道观。此诗为游观题咏之作。",
+    "content_stage": "complete"
   },
   {
     "key": "78a3d97def",
@@ -63,39 +81,57 @@
       "此生随万物，何处出尘氛。"
     ],
     "baihua_lines": [
-      "江水悠悠流淌，载着无尽思绪。",
-      "诗人看见着眼前之景，心中感慨万千。",
-      "诗人以凝练笔触描绘出范蠡舟偏小，王乔鹤不群的动人情景。",
-      "诗人以凝练笔触描绘出此生随万物，何处出尘氛的动人情景。"
+      "画中海上仙山方丈浑然与海水相连，天台山总在云气缭绕之中。",
+      "人间常能见到这样的好画，我却老了，此身拘限，只可空闻仙山之名。",
+      "那小舟偏偏像范蠡泛湖的小舟，那白鹤更像王乔离群的仙鹤。",
+      "此生随万物浮沉流转，何处才能超脱这尘世的氛埃？"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代杜甫的《观李固请司马弟山水图》是《千家诗》中的经典诗作品。全诗以凝练的语言江水悠悠流淌，载着无尽思绪。诗人看见着眼前之景，心中感慨万千。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"方丈浑连水，天台总映云\"起笔点题；次句\"人间长见画，老去限空闻\"承接延展；三句\"范蠡舟偏小，王乔鹤不群\"转折翻进；末句\"此生随万物，何处出尘氛\"收束点旨。",
-    "img": "云：白云悠悠",
-    "bg": "此为唐杜甫游赏山水时所作，描摹自然景物，约作于游历或闲居期间。",
-    "theme": "描摹山水自然之美，表达寄情山水的悠然心境。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "In the painting Fangzhang island seems wholly joined to the waters; Mount Tiantai forever veiled in cloud.",
+      "Such paintings one may often see in this world; but old now and confined, I only hear their names in vain.",
+      "The little boat is just like Fan Li's skiff; the crane, apart from all, like Wang Qiao's immortal bird.",
+      "This life of mine drifts with all things—where shall I ever rise beyond this dusty world?"
+    ],
+    "note": "【方丈】传说东海仙山名，与蓬莱、瀛洲并称；此指画中仙山。\n【浑连水】浑，全然；仙山全然与海水相连。\n【天台】浙江天台山，风景胜绝；画中总在云气缭绕之中。\n【限空闻】限，拘限；空闻，徒然听闻；谓身老拘限尘世，仙境只能空闻其名。\n【范蠡】春秋越国大夫，助越灭吴后泛舟五湖而去；谓画中小舟如范蠡扁舟。\n【王乔】仙人王子乔，相传乘白鹤成仙；谓画中鹤如王乔之鹤离群不凡。\n【出尘氛】超脱尘世的氛埃。",
+    "baihua": "画中海上仙山方丈浑然与海水相连，天台山总在云气缭绕之中。\n人间常能见到这样的好画，我却老了，此身拘限，只可空闻仙山之名。\n那小舟偏偏像范蠡泛湖的小舟，那白鹤更像王乔离群的仙鹤。\n此生随万物浮沉流转，何处才能超脱这尘世的氛埃？",
+    "appr": "杜甫观司马弟所绘山水图而作。前二句写画中仙境：方丈连水、天台映云，画笔与仙境浑融无间；“人间长见画，老去限空闻”由画入情，叹身老拘限、徒闻仙境，题画之中已伏身世之感；颈联以范蠡小舟、王乔仙鹤两点睛，画中舟鹤皆成仙隐之缘；尾联“此生随万物，何处出尘氛”观画兴叹，仙凡之隔一问悠然不尽。题画诗而融身世之慨，正是杜诗沉郁本色。",
+    "st": "【起】方丈浑连水、天台总映云——写画中仙境。\n【承】人间长见画、老去限空闻——由画入情，叹身老拘限。\n【转】范蠡舟偏小、王乔鹤不群——画中仙隐之迹。\n【合】此生随万物、何处出尘氛——观画兴叹作结。",
+    "img": "【方丈·天台】画中仙山的主体形象。\n【范蠡舟】江湖之隐的小舟。\n【王乔鹤】离群不凡的仙禽。\n【尘氛】身世拘限的象征。",
+    "bg": "杜甫（712—770），字子美，盛唐现实主义诗歌高峰，与李白并称“李杜”。诗题谓观李固之弟（官司马，善画山水）所绘山水图而作，一般系于杜甫漂泊西南时期。画以海上仙山入题，诗遂由观画而生出世之想。",
+    "theme": "题画咏仙境；观画兴叹身世拘限，仙凡之隔的怅惘。",
+    "en_body": [
+      "In the painting Fangzhang island seems wholly joined to the waters; Mount Tiantai forever veiled in cloud.",
+      "Such paintings one may often see in this world; but old now and confined, I only hear their names in vain.",
+      "The little boat is just like Fan Li's skiff; the crane, apart from all, like Wang Qiao's immortal bird.",
+      "This life of mine drifts with all things—where shall I ever rise beyond this dusty world?"
+    ],
+    "en_translation": [
+      "In the painting Fangzhang island seems wholly joined to the waters; Mount Tiantai forever veiled in cloud.",
+      "Such paintings one may often see in this world; but old now and confined, I only hear their names in vain.",
+      "The little boat is just like Fan Li's skiff; the crane, apart from all, like Wang Qiao's immortal bird.",
+      "This life of mine drifts with all things—where shall I ever rise beyond this dusty world?"
+    ],
     "en_title": "观李固请司马弟山水图",
     "en_author": "杜甫",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "沉郁怅惘",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "杜甫",
+      "题画",
+      "仙境"
     ],
     "anthology": "千家诗",
     "incipit": "方丈浑连水，天台总映云",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"方丈浑连水，天台总映云\"起笔点题；次句\"人间长见画，老去限空闻\"承接延展；三句\"范蠡舟偏小，王乔鹤不群\"转折翻进；末句\"此生随万物，何处出尘氛\"收束点旨。",
-    "imagery": "【云】或写飘逸或写沉郁，见\"方丈浑连水，天台总映云。\"句\n\n【尘】写奔波世俗，见\"此生随万物，何处出尘氛。\"句\n\n【山】写巍峨阻隔或隐逸，见\"\"句\n\n【鹤】写高洁隐逸，见\"范蠡舟偏小，王乔鹤不群。\"句\n\n【马】写行旅征战，见\"\"句\n\n【舟】写漂泊隐逸，见\"范蠡舟偏小，王乔鹤不群。\"句",
-    "background": "此为唐杜甫游赏山水时所作，描摹自然景物，约作于游历或闲居期间。"
+    "notes": "【方丈】传说东海仙山名，与蓬莱、瀛洲并称；此指画中仙山。\n【浑连水】浑，全然；仙山全然与海水相连。\n【天台】浙江天台山，风景胜绝；画中总在云气缭绕之中。\n【限空闻】限，拘限；空闻，徒然听闻；谓身老拘限尘世，仙境只能空闻其名。\n【范蠡】春秋越国大夫，助越灭吴后泛舟五湖而去；谓画中小舟如范蠡扁舟。\n【王乔】仙人王子乔，相传乘白鹤成仙；谓画中鹤如王乔之鹤离群不凡。\n【出尘氛】超脱尘世的氛埃。",
+    "appreciation": "杜甫观司马弟所绘山水图而作。前二句写画中仙境：方丈连水、天台映云，画笔与仙境浑融无间；“人间长见画，老去限空闻”由画入情，叹身老拘限、徒闻仙境，题画之中已伏身世之感；颈联以范蠡小舟、王乔仙鹤两点睛，画中舟鹤皆成仙隐之缘；尾联“此生随万物，何处出尘氛”观画兴叹，仙凡之隔一问悠然不尽。题画诗而融身世之慨，正是杜诗沉郁本色。",
+    "structure": "【起】方丈浑连水、天台总映云——写画中仙境。\n【承】人间长见画、老去限空闻——由画入情，叹身老拘限。\n【转】范蠡舟偏小、王乔鹤不群——画中仙隐之迹。\n【合】此生随万物、何处出尘氛——观画兴叹作结。",
+    "imagery": "【方丈·天台】画中仙山的主体形象。\n【范蠡舟】江湖之隐的小舟。\n【王乔鹤】离群不凡的仙禽。\n【尘氛】身世拘限的象征。",
+    "background": "杜甫（712—770），字子美，盛唐现实主义诗歌高峰，与李白并称“李杜”。诗题谓观李固之弟（官司马，善画山水）所绘山水图而作，一般系于杜甫漂泊西南时期。画以海上仙山入题，诗遂由观画而生出世之想。",
+    "content_stage": "complete"
   },
   {
     "key": "088a2cd45e",
@@ -112,39 +148,57 @@
       "为报空潭橘，无媒寄洛桥。"
     ],
     "baihua_lines": [
-      "望着远方，思乡之情油然而生。",
-      "江水悠悠流淌，载着无尽思绪。",
-      "微风轻轻吹拂，带来远方的气息。",
-      "诗人以凝练笔触描绘出为报空潭橘，无媒寄洛桥的动人情景。"
+      "楚地的山峦望不到尽头，归乡的路上只见一片萧条。",
+      "晴日里海天相接处看那如雨的暮色，深夜里听江上潮水的声音。",
+      "佩剑客居在南斗分野的吴地，家书想托北风寄去，路途却是遥远。",
+      "想摘下空潭的橘子寄回家乡，可惜无人为我捎带到洛桥。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代祖咏的《江南旅情》是《千家诗》中的经典诗作品。全诗以凝练的语言望着远方，思乡之情油然而生。江水悠悠流淌，载着无尽思绪。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"楚山不可极，归路但萧条\"起笔点题；次句\"海色晴看雨，江声夜听潮\"承接延展；三句\"剑留南斗近，书寄北风遥\"转折翻进；末句\"为报空潭橘，无媒寄洛桥\"收束点旨。",
-    "img": "晴：天朗气清；雨：冷雨敲窗",
-    "bg": "此为唐祖咏游赏山水时所作，描摹自然景物，约作于游历或闲居期间。",
-    "theme": "描摹山水自然之美，表达寄情山水的悠然心境。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "The hills of Chu stretch beyond my sight; the homeward road lies desolate and bare.",
+      "In clear weather the sea shows hues of rain; at night the river murmurs with the tide.",
+      "My sword stays here in the south beneath the Southern Dipper; letters entrusted to the north wind are far away.",
+      "I would pluck oranges by the empty pool and send them home—but no one carries them to the bridge of Luoyang."
+    ],
+    "note": "【楚山】古楚地（长江中下游一带）之山；旅居江南所望。\n【不可极】极，穷尽；山程望不到尽头，言归路之远。\n【萧条】寂寞冷落之貌。\n【海色晴看雨】晴日远望海天，其色如雨；写江南晴雨变幻之奇。\n【江声夜听潮】夜里江上涛声，正是潮水涨落。\n【南斗】星宿名，其分野当吴地；剑留南斗近，谓佩剑客居吴地，久滞江南。\n【北风遥】北风起时欲寄家书，而道路遥远难达。\n【空潭橘】空潭之地的橘树；橘为江南之产，欲摘以寄远。\n【无媒】没有为之传递的媒介之人。\n【洛桥】洛阳桥，代指故乡洛阳。",
+    "baihua": "楚地的山峦望不到尽头，归乡的路上只见一片萧条。\n晴日里海天相接处看那如雨的暮色，深夜里听江上潮水的声音。\n佩剑客居在南斗分野的吴地，家书想托北风寄去，路途却是遥远。\n想摘下空潭的橘子寄回家乡，可惜无人为我捎带到洛桥。",
+    "appr": "祖咏羁旅江南思归之作。首联楚山不尽、归路萧条，起笔即见旅愁；颔联“海色晴看雨，江声夜听潮”一视一听，写江南晴雨潮汐的变幻，句法精工而气象空阔，为传诵名句；颈联剑留南斗、书寄北风，南北对举，把客滞与思归写成两难；尾联欲摘橘寄远而无媒可托，小小柑橘亦不能致，乡思遂无可排遣。全篇景真情切，是唐人羁旅诗的精纯之作。",
+    "st": "【起】楚山不可极、归路萧条——望山思归。\n【承】海色晴看雨、江声夜听潮——江南晴雨潮汐之景。\n【转】剑留南斗近、书寄北风遥——客滞与寄书的两难。\n【合】为报空潭橘、无媒寄洛桥——欲寄无由，乡思不尽。",
+    "img": "【楚山萧条】望不见尽头的归路。\n【海色·江潮】江南水国晴雨昼夜的声色。\n【南斗剑影】客滞吴地的象征。\n【空潭橘·洛桥】欲寄无从的乡思意象。",
+    "bg": "祖咏，洛阳人，盛唐诗人，与王维友善，开元十二年（724）进士。此诗为旅居江南（古楚地）思归之作；洛桥即洛阳桥，代指故乡洛阳。",
+    "theme": "羁旅思乡；江南声色之美与归路无媒的两难。",
+    "en_body": [
+      "The hills of Chu stretch beyond my sight; the homeward road lies desolate and bare.",
+      "In clear weather the sea shows hues of rain; at night the river murmurs with the tide.",
+      "My sword stays here in the south beneath the Southern Dipper; letters entrusted to the north wind are far away.",
+      "I would pluck oranges by the empty pool and send them home—but no one carries them to the bridge of Luoyang."
+    ],
+    "en_translation": [
+      "The hills of Chu stretch beyond my sight; the homeward road lies desolate and bare.",
+      "In clear weather the sea shows hues of rain; at night the river murmurs with the tide.",
+      "My sword stays here in the south beneath the Southern Dipper; letters entrusted to the north wind are far away.",
+      "I would pluck oranges by the empty pool and send them home—but no one carries them to the bridge of Luoyang."
+    ],
     "en_title": "江南旅情",
     "en_author": "祖咏",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "羁愁乡思",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "祖咏",
+      "羁旅",
+      "思乡"
     ],
     "anthology": "千家诗",
     "incipit": "楚山不可极，归路但萧条",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"楚山不可极，归路但萧条\"起笔点题；次句\"海色晴看雨，江声夜听潮\"承接延展；三句\"剑留南斗近，书寄北风遥\"转折翻进；末句\"为报空潭橘，无媒寄洛桥\"收束点旨。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"剑留南斗近，书寄北风遥。\"句\n\n【雨】常带凄清愁绪，见\"海色晴看雨，江声夜听潮。\"句\n\n【山】写巍峨阻隔或隐逸，见\"楚山不可极，归路但萧条。\"句\n\n【江】写壮阔或羁旅，见\"海色晴看雨，江声夜听潮。\"句\n\n【海】写壮阔豪情，见\"海色晴看雨，江声夜听潮。\"句\n\n【剑】写壮志豪迈，见\"剑留南斗近，书寄北风遥。\"句",
-    "background": "此为唐祖咏游赏山水时所作，描摹自然景物，约作于游历或闲居期间。"
+    "notes": "【楚山】古楚地（长江中下游一带）之山；旅居江南所望。\n【不可极】极，穷尽；山程望不到尽头，言归路之远。\n【萧条】寂寞冷落之貌。\n【海色晴看雨】晴日远望海天，其色如雨；写江南晴雨变幻之奇。\n【江声夜听潮】夜里江上涛声，正是潮水涨落。\n【南斗】星宿名，其分野当吴地；剑留南斗近，谓佩剑客居吴地，久滞江南。\n【北风遥】北风起时欲寄家书，而道路遥远难达。\n【空潭橘】空潭之地的橘树；橘为江南之产，欲摘以寄远。\n【无媒】没有为之传递的媒介之人。\n【洛桥】洛阳桥，代指故乡洛阳。",
+    "appreciation": "祖咏羁旅江南思归之作。首联楚山不尽、归路萧条，起笔即见旅愁；颔联“海色晴看雨，江声夜听潮”一视一听，写江南晴雨潮汐的变幻，句法精工而气象空阔，为传诵名句；颈联剑留南斗、书寄北风，南北对举，把客滞与思归写成两难；尾联欲摘橘寄远而无媒可托，小小柑橘亦不能致，乡思遂无可排遣。全篇景真情切，是唐人羁旅诗的精纯之作。",
+    "structure": "【起】楚山不可极、归路萧条——望山思归。\n【承】海色晴看雨、江声夜听潮——江南晴雨潮汐之景。\n【转】剑留南斗近、书寄北风遥——客滞与寄书的两难。\n【合】为报空潭橘、无媒寄洛桥——欲寄无由，乡思不尽。",
+    "imagery": "【楚山萧条】望不见尽头的归路。\n【海色·江潮】江南水国晴雨昼夜的声色。\n【南斗剑影】客滞吴地的象征。\n【空潭橘·洛桥】欲寄无从的乡思意象。",
+    "background": "祖咏，洛阳人，盛唐诗人，与王维友善，开元十二年（724）进士。此诗为旅居江南（古楚地）思归之作；洛桥即洛阳桥，代指故乡洛阳。",
+    "content_stage": "complete"
   },
   {
     "key": "9d898d1fb7",
@@ -161,39 +215,57 @@
       "天花落不尽，处处鸟衔飞。"
     ],
     "baihua_lines": [
-      "望着远方，思乡之情油然而生。",
-      "诗人以凝练笔触描绘出灯明方丈室，珠系比丘衣的动人情景。",
-      "诗人以凝练笔触描绘出白日传心净，青莲喻法微的动人情景。",
-      "花瓣纷纷飘落，带着春意逝去。"
+      "在香烟缭绕的古寺中流连，夜里竟忘了归去，松间清风拂过古殿的门扉。",
+      "小小的方丈室里灯火通明，僧人的衣上系着念珠。",
+      "传心之法如白日般明净，青莲之喻道出佛法的微妙。",
+      "天女散花般的花瓣落之不尽，处处有飞鸟衔着花瓣飞去。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代綦毋潜的《宿龙兴寺》是《千家诗》中的经典诗作品。全诗以凝练的语言望着远方，思乡之情油然而生。诗人以凝练笔触描绘出灯明方丈室，珠系比丘衣的动人情景。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"香刹夜忘归，松清古殿扉\"起笔点题；次句\"灯明方丈室，珠系比丘衣\"承接延展；三句\"白日传心净，青莲喻法微\"转折翻进；末句\"天花落不尽，处处鸟衔飞\"收束点旨。",
-    "img": "花：繁花满眼；日：日光明朗；莲：莲叶田田；松：苍松劲节",
-    "bg": "此为唐綦毋潜所作，具体创作时间与背景已难确考。",
-    "theme": "即事感怀，抒写特定情境下的情思与感慨。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "In the incense-scented temple I linger, forgetting home at night; through clear pines pass the doors of the ancient hall.",
+      "Lamps burn bright in the small abbot's chamber; prayer-beads hang from the monk's robe.",
+      "The transmitted mind is pure as the white sun; the blue lotus figures the subtlety of the dharma.",
+      "Heavenly flowers fall and never cease; birds everywhere carry them off in flight."
+    ],
+    "note": "【香刹】刹（chà），寺前柱幡，代指佛寺。\n【松清古殿扉】古殿门扉掩映于清苍松影之间。\n【方丈室】相传维摩诘居士居方丈之室而容大千世界；此指寺中小室。\n【比丘】梵语，出家受具足戒的僧人。\n【传心】佛家谓以心印相传法要；谓传心之法如白日般明净。\n【青莲喻法】以青莲花比喻佛法的清净微妙。\n【天花】《维摩诘经》天女散花之典；谓寺中讲法妙义如天花缤纷。",
+    "baihua": "在香烟缭绕的古寺中流连，夜里竟忘了归去，松间清风拂过古殿的门扉。\n小小的方丈室里灯火通明，僧人的衣上系着念珠。\n传心之法如白日般明净，青莲之喻道出佛法的微妙。\n天女散花般的花瓣落之不尽，处处有飞鸟衔着花瓣飞去。",
+    "appr": "綦毋潜夜宿龙兴寺闻法之作。殷璠《河岳英灵集》称其诗“举体清秀”，此篇正是一例：“香刹夜忘归”一句即见流连之深；颔联灯明珠系，寺中夜景清肃可掬；颈联“白日传心净，青莲喻法微”以白日、青莲设喻写佛理，净、微二字兼摄形神；尾联化用天女散花之典而以“处处鸟衔飞”收束，庄严法界化为飞鸟衔花的灵动画面，禅意与生机相映成趣。全篇清幽淡远，是唐代佛教题材五律的佳构。",
+    "st": "【起】香刹夜忘归、松清古殿扉——夜宿古寺之境。\n【承】灯明方丈室、珠系比丘衣——寺中夜景与人。\n【转】白日传心净、青莲喻法微——写闻法悟理之微妙。\n【合】天花落不尽、处处鸟衔飞——以散花飞鸟收束禅境。",
+    "img": "【香刹松扉】古寺清幽的环境。\n【灯明珠系】夜宿的肃穆细节。\n【白日·青莲】佛法明净微妙的比喻。\n【天花·鸟衔飞】散花衔飞的灵动收束。",
+    "bg": "綦毋潜（约691—约756），字孝通，虔州人，盛唐诗人，多写方外之情，与王维、储光羲交游，开元十四年（726）进士。龙兴寺：唐时诸州多敕置龙兴寺。此诗为夜宿寺中听讲闻法之作。",
+    "theme": "夜宿佛寺闻法；禅境的清净微妙与天花飞鸟的灵动禅意。",
+    "en_body": [
+      "In the incense-scented temple I linger, forgetting home at night; through clear pines pass the doors of the ancient hall.",
+      "Lamps burn bright in the small abbot's chamber; prayer-beads hang from the monk's robe.",
+      "The transmitted mind is pure as the white sun; the blue lotus figures the subtlety of the dharma.",
+      "Heavenly flowers fall and never cease; birds everywhere carry them off in flight."
+    ],
+    "en_translation": [
+      "In the incense-scented temple I linger, forgetting home at night; through clear pines pass the doors of the ancient hall.",
+      "Lamps burn bright in the small abbot's chamber; prayer-beads hang from the monk's robe.",
+      "The transmitted mind is pure as the white sun; the blue lotus figures the subtlety of the dharma.",
+      "Heavenly flowers fall and never cease; birds everywhere carry them off in flight."
+    ],
     "en_title": "宿龙兴寺",
     "en_author": "綦毋潜",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "清幽禅悦",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "綦毋潜",
+      "禅意",
+      "纪游"
     ],
     "anthology": "千家诗",
     "incipit": "香刹夜忘归，松清古殿扉",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"香刹夜忘归，松清古殿扉\"起笔点题；次句\"灯明方丈室，珠系比丘衣\"承接延展；三句\"白日传心净，青莲喻法微\"转折翻进；末句\"天花落不尽，处处鸟衔飞\"收束点旨。",
-    "imagery": "【日】或写时光流逝或抒豪情，见\"白日传心净，青莲喻法微。\"句\n\n【花】写美好或伤春，见\"天花落不尽，处处鸟衔飞。\"句\n\n【松】写坚贞长青，见\"香刹夜忘归，松清古殿扉。\"句\n\n【鸟】写生机或羁愁，见\"天花落不尽，处处鸟衔飞。\"句\n\n【夜】写孤寂思念，见\"香刹夜忘归，松清古殿扉。\"句\n\n【灯】写夜思孤寂，见\"灯明方丈室，珠系比丘衣。\"句",
-    "background": "此为唐綦毋潜所作，具体创作时间与背景已难确考。"
+    "notes": "【香刹】刹（chà），寺前柱幡，代指佛寺。\n【松清古殿扉】古殿门扉掩映于清苍松影之间。\n【方丈室】相传维摩诘居士居方丈之室而容大千世界；此指寺中小室。\n【比丘】梵语，出家受具足戒的僧人。\n【传心】佛家谓以心印相传法要；谓传心之法如白日般明净。\n【青莲喻法】以青莲花比喻佛法的清净微妙。\n【天花】《维摩诘经》天女散花之典；谓寺中讲法妙义如天花缤纷。",
+    "appreciation": "綦毋潜夜宿龙兴寺闻法之作。殷璠《河岳英灵集》称其诗“举体清秀”，此篇正是一例：“香刹夜忘归”一句即见流连之深；颔联灯明珠系，寺中夜景清肃可掬；颈联“白日传心净，青莲喻法微”以白日、青莲设喻写佛理，净、微二字兼摄形神；尾联化用天女散花之典而以“处处鸟衔飞”收束，庄严法界化为飞鸟衔花的灵动画面，禅意与生机相映成趣。全篇清幽淡远，是唐代佛教题材五律的佳构。",
+    "structure": "【起】香刹夜忘归、松清古殿扉——夜宿古寺之境。\n【承】灯明方丈室、珠系比丘衣——寺中夜景与人。\n【转】白日传心净、青莲喻法微——写闻法悟理之微妙。\n【合】天花落不尽、处处鸟衔飞——以散花飞鸟收束禅境。",
+    "imagery": "【香刹松扉】古寺清幽的环境。\n【灯明珠系】夜宿的肃穆细节。\n【白日·青莲】佛法明净微妙的比喻。\n【天花·鸟衔飞】散花衔飞的灵动收束。",
+    "background": "綦毋潜（约691—约756），字孝通，虔州人，盛唐诗人，多写方外之情，与王维、储光羲交游，开元十四年（726）进士。龙兴寺：唐时诸州多敕置龙兴寺。此诗为夜宿寺中听讲闻法之作。",
+    "content_stage": "complete"
   },
   {
     "key": "81273c7d4f",
@@ -210,39 +282,57 @@
       "那知旧遗逸，不在五湖中。"
     ],
     "baihua_lines": [
-      "远处的青山巍峨耸立，连绵不绝。",
-      "江水悠悠流淌，载着无尽思绪。",
-      "诗人以凝练笔触描绘出鸟道高原去，人烟小径通的动人情景。",
-      "诗人以凝练笔触描绘出那知旧遗逸，不在五湖中的动人情景。"
+      "远处的山色与长空相接含混，水乡泽国苍茫无际，这驿站在它的东边。",
+      "近海天明得早，先看到日出；江面泛白辽远，风声远远传来。",
+      "沿着只有飞鸟可通的险路走向高原，人烟在山间小径上相通。",
+      "哪里知道旧时的隐士遗老，已经不在五湖之中了。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代张佑的《题松汀驿》是《千家诗》中的经典诗作品。全诗以凝练的语言远处的青山巍峨耸立，连绵不绝。江水悠悠流淌，载着无尽思绪。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"山色远含空，苍茫泽国东\"起笔点题；次句\"海明先见日，江白迥闻风\"承接延展；三句\"鸟道高原去，人烟小径通\"转折翻进；末句\"那知旧遗逸，不在五湖中\"收束点旨。",
-    "img": "日：日光明朗；烟：淡烟轻霭",
-    "bg": "此为唐张佑感时伤世之作，写乱世忧愤，约作于战乱或政局动荡时期。",
-    "theme": "感时伤世，写乱世动荡中的忧愤与沉痛。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "The distant hills melt into the sky; eastward of the vast watery land this post-station lies.",
+      "By the sea dawn comes early and the sun appears first; the white river stretches far, the wind heard from afar.",
+      "A bird-path climbs away toward the highland; human smoke threads the narrow paths below.",
+      "But who would know that the recluses of old are no longer among the Five Lakes?"
+    ],
+    "note": "【泽国】水乡，多湖泊沼泽之地；松汀驿正在泽国之中。\n【海明先见日】近海天明得早，先见日出。\n【江白迥闻风】江面泛白辽远，风声远远可闻；迥（jiǒng），远。\n【鸟道】只有飞鸟可过的险峻高路。\n【人烟】人家炊烟，指村落。\n【那知】哪里知道。\n【遗逸】遗世隐居的高士。\n【五湖】太湖及其附属湖泊，范蠡功成泛舟五湖之处，代指隐逸之地。",
+    "baihua": "远处的山色与长空相接含混，水乡泽国苍茫无际，这驿站在它的东边。\n近海天明得早，先看到日出；江面泛白辽远，风声远远传来。\n沿着只有飞鸟可通的险路走向高原，人烟在山间小径上相通。\n哪里知道旧时的隐士遗老，已经不在五湖之中了。",
+    "appr": "张祜题驿之作。前半写泽国驿路之景：山色含空、苍茫泽国，海明先见日、江白迥闻风，一先一迥写尽水国晨昏之奇；颈联鸟道人烟，一险一通，驿路情状如绘；尾联陡转——寻访旧时遗逸而不在五湖之中，怀古寻隐之意怅然落空，为苍茫水国添一层渺远的人事之叹。景阔而情深，以问语作结，余味不尽，是张祜山水题咏的本色。",
+    "st": "【起】山色远含空、苍茫泽国东——总写驿路形胜。\n【承】海明先见日、江白迥闻风——水国晨景。\n【转】鸟道高原去、人烟小径通——驿路通往之境。\n【合】那知旧遗逸、不在五湖中——寻隐不遇，怅然作结。",
+    "img": "【山色含空】泽国苍茫的远景。\n【海日江风】晨光风声的动感。\n【鸟道·人烟】险路与人间烟火。\n【五湖】隐逸之地与寻隐不遇的怅惘。",
+    "bg": "张祜（约785—约849），字承吉，清河人，中唐诗人，以宫词、题咏著称，令狐楚曾表荐于朝而不遇。松汀驿：驿站名，在江南水乡（一说在太湖流域）。此诗为题驿写景怀古之作。",
+    "theme": "题驿写景；泽国驿路的苍茫之景与寻访遗逸不遇的怅惘。",
+    "en_body": [
+      "The distant hills melt into the sky; eastward of the vast watery land this post-station lies.",
+      "By the sea dawn comes early and the sun appears first; the white river stretches far, the wind heard from afar.",
+      "A bird-path climbs away toward the highland; human smoke threads the narrow paths below.",
+      "But who would know that the recluses of old are no longer among the Five Lakes?"
+    ],
+    "en_translation": [
+      "The distant hills melt into the sky; eastward of the vast watery land this post-station lies.",
+      "By the sea dawn comes early and the sun appears first; the white river stretches far, the wind heard from afar.",
+      "A bird-path climbs away toward the highland; human smoke threads the narrow paths below.",
+      "But who would know that the recluses of old are no longer among the Five Lakes?"
+    ],
     "en_title": "题松汀驿",
     "en_author": "张佑",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "苍茫怅惘",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "张祜",
+      "题驿",
+      "寻隐"
     ],
     "anthology": "千家诗",
     "incipit": "山色远含空，苍茫泽国东",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"山色远含空，苍茫泽国东\"起笔点题；次句\"海明先见日，江白迥闻风\"承接延展；三句\"鸟道高原去，人烟小径通\"转折翻进；末句\"那知旧遗逸，不在五湖中\"收束点旨。",
-    "imagery": "【日】或写时光流逝或抒豪情，见\"海明先见日，江白迥闻风。\"句\n\n【风】渲染氛围，或萧瑟或舒畅，见\"海明先见日，江白迥闻风。\"句\n\n【烟】写朦胧愁绪，见\"鸟道高原去，人烟小径通。\"句\n\n【山】写巍峨阻隔或隐逸，见\"山色远含空，苍茫泽国东。\"句\n\n【江】写壮阔或羁旅，见\"海明先见日，江白迥闻风。\"句\n\n【湖】写开阔宁静，见\"那知旧遗逸，不在五湖中。\"句",
-    "background": "此为唐张佑感时伤世之作，写乱世忧愤，约作于战乱或政局动荡时期。"
+    "notes": "【泽国】水乡，多湖泊沼泽之地；松汀驿正在泽国之中。\n【海明先见日】近海天明得早，先见日出。\n【江白迥闻风】江面泛白辽远，风声远远可闻；迥（jiǒng），远。\n【鸟道】只有飞鸟可过的险峻高路。\n【人烟】人家炊烟，指村落。\n【那知】哪里知道。\n【遗逸】遗世隐居的高士。\n【五湖】太湖及其附属湖泊，范蠡功成泛舟五湖之处，代指隐逸之地。",
+    "appreciation": "张祜题驿之作。前半写泽国驿路之景：山色含空、苍茫泽国，海明先见日、江白迥闻风，一先一迥写尽水国晨昏之奇；颈联鸟道人烟，一险一通，驿路情状如绘；尾联陡转——寻访旧时遗逸而不在五湖之中，怀古寻隐之意怅然落空，为苍茫水国添一层渺远的人事之叹。景阔而情深，以问语作结，余味不尽，是张祜山水题咏的本色。",
+    "structure": "【起】山色远含空、苍茫泽国东——总写驿路形胜。\n【承】海明先见日、江白迥闻风——水国晨景。\n【转】鸟道高原去、人烟小径通——驿路通往之境。\n【合】那知旧遗逸、不在五湖中——寻隐不遇，怅然作结。",
+    "imagery": "【山色含空】泽国苍茫的远景。\n【海日江风】晨光风声的动感。\n【鸟道·人烟】险路与人间烟火。\n【五湖】隐逸之地与寻隐不遇的怅惘。",
+    "background": "张祜（约785—约849），字承吉，清河人，中唐诗人，以宫词、题咏著称，令狐楚曾表荐于朝而不遇。松汀驿：驿站名，在江南水乡（一说在太湖流域）。此诗为题驿写景怀古之作。",
+    "content_stage": "complete"
   },
   {
     "key": "8793da15d6",
@@ -259,39 +349,57 @@
       "下方城郭近，钟磬杂笙歌。"
     ],
     "baihua_lines": [
-      "诗人以凝练笔触描绘出路自中峰上，盘回出薜萝的动人情景。",
-      "江水悠悠流淌，载着无尽思绪。",
-      "诗人以凝练笔触描绘出古木丛青蔼，遥天浸白波的动人情景。",
-      "诗人以凝练笔触描绘出下方城郭近，钟磬杂笙歌的动人情景。"
+      "寺路从山的中峰盘旋而上，在薜荔女萝的藤蔓间蜿蜒穿出。",
+      "到了江边，吴地的疆界到此已尽；隔江对岸，越地的山峦重重叠叠。",
+      "古木丛中凝聚着青色云气，遥远的天光浸润在白色的波光里。",
+      "俯视山下，城郭历历近在眼前，寺里的钟磬声与城中的笙歌混杂相闻。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代释处默的《圣果寺》是《千家诗》中的经典诗作品。全诗以凝练的语言诗人以凝练笔触描绘出路自中峰上，盘回出薜萝的动人情景。江水悠悠流淌，载着无尽思绪。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"路自中峰上，盘回出薜萝\"起笔点题；次句\"到江吴地尽，隔岸越山多\"承接延展；三句\"古木丛青蔼，遥天浸白波\"转折翻进；末句\"下方城郭近，钟磬杂笙歌\"收束点旨。",
-    "img": "",
-    "bg": "此为唐释处默闲居时所作，写日常闲适意趣，约作于罢官或归隐时期。",
-    "theme": "写闲居自适的生活意趣，表达恬淡自足的心境。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "The temple path climbs from the mountain's central peak, winding out through ivy and usnea vines.",
+      "Here at the river the land of Wu comes to its end; across the water the hills of Yue rise thick and many.",
+      "Ancient trees gather mists of green; the far sky steeps in the gleam of white waves.",
+      "Look down: the city walls are near at hand; the temple's bell and chime are mingled with the flutes and songs below."
+    ],
+    "note": "【中峰】山的中央主峰；圣果寺路自凤凰山中峰而上。\n【薜萝】薜荔与女萝，皆蔓生植物，隐者之服；谓寺路在藤萝间盘旋而上。\n【到江吴地尽】到江边即吴地已尽；古以钱塘江为吴、越分界。\n【隔岸越山多】隔江对岸即越地，山峦众多。\n【青蔼】蔼（ǎi），云气；古木丛间凝聚的青色云气。\n【浸白波】遥天的光色倒映、浸润在白波之中。\n【城郭】城邑，指俯瞰所见的杭州城。\n【钟磬】磬（qìng），佛寺诵经所击之器；钟磬，寺中法音。",
+    "baihua": "寺路从山的中峰盘旋而上，在薜荔女萝的藤蔓间蜿蜒穿出。\n到了江边，吴地的疆界到此已尽；隔江对岸，越地的山峦重重叠叠。\n古木丛中凝聚着青色云气，遥远的天光浸润在白色的波光里。\n俯视山下，城郭历历近在眼前，寺里的钟磬声与城中的笙歌混杂相闻。",
+    "appr": "唐末诗僧处默题杭州圣果寺之作，以“到江吴地尽，隔岸越山多”一联最为传诵：十字写尽吴越分野的山川大势，气象宏阔而用笔极简，历来推为题寺绝唱。全篇由路入寺：中峰盘回、薜萝掩映，写登寺之径；颔联吴地尽、越山多，江分两国，纵目千里；颈联青蔼白波，上下辉映；尾联“钟磬杂笙歌”尤妙——方外法音与人间笙歌相杂，写尽圣果寺地近城郭、半入尘世半入禅的境味，亦暗含出尘之思。僧人写山寺而眼界开阔，宏丽中不失空灵。",
+    "st": "【起】路自中峰上、盘回出薜萝——写登寺之径。\n【承】到江吴地尽、隔岸越山多——江分吴越的大势。\n【转】古木丛青蔼、遥天浸白波——上下辉映之景。\n【合】下方城郭近、钟磬杂笙歌——方外与人间相杂作结。",
+    "img": "【中峰薜萝】幽曲的登寺山径。\n【吴越分江】“到江吴地尽”的宏阔分野。\n【青蔼白波】山林与江天的辉映。\n【钟磬笙歌】禅音与尘世之声的交杂。",
+    "bg": "处默，唐末诗僧，与贯休、罗隐同时交游（一说杭州人，一说婺州人）。圣果寺：故址在杭州凤凰山，下临钱塘江；古以钱塘江为吴、越两国分界，故有“吴地尽”“越山多”之句。",
+    "theme": "题咏山寺；吴越分野的山川大势与方外钟磬近傍人间笙歌的境味。",
+    "en_body": [
+      "The temple path climbs from the mountain's central peak, winding out through ivy and usnea vines.",
+      "Here at the river the land of Wu comes to its end; across the water the hills of Yue rise thick and many.",
+      "Ancient trees gather mists of green; the far sky steeps in the gleam of white waves.",
+      "Look down: the city walls are near at hand; the temple's bell and chime are mingled with the flutes and songs below."
+    ],
+    "en_translation": [
+      "The temple path climbs from the mountain's central peak, winding out through ivy and usnea vines.",
+      "Here at the river the land of Wu comes to its end; across the water the hills of Yue rise thick and many.",
+      "Ancient trees gather mists of green; the far sky steeps in the gleam of white waves.",
+      "Look down: the city walls are near at hand; the temple's bell and chime are mingled with the flutes and songs below."
+    ],
     "en_title": "圣果寺",
     "en_author": "释处默",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "空灵宏阔",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "释处默",
+      "题寺",
+      "山水"
     ],
     "anthology": "千家诗",
     "incipit": "路自中峰上，盘回出薜萝",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"路自中峰上，盘回出薜萝\"起笔点题；次句\"到江吴地尽，隔岸越山多\"承接延展；三句\"古木丛青蔼，遥天浸白波\"转折翻进；末句\"下方城郭近，钟磬杂笙歌\"收束点旨。",
-    "imagery": "【山】写巍峨阻隔或隐逸，见\"到江吴地尽，隔岸越山多。\"句\n\n【江】写壮阔或羁旅，见\"到江吴地尽，隔岸越山多。\"句\n\n【峰】写高峻壮志，见\"路自中峰上，盘回出薜萝。\"句\n\n【钟】写寺院悠远，见\"下方城郭近，钟磬杂笙歌。\"句\n\n【路】写漂泊前程，见\"路自中峰上，盘回出薜萝。\"句",
-    "background": "此为唐释处默闲居时所作，写日常闲适意趣，约作于罢官或归隐时期。"
+    "notes": "【中峰】山的中央主峰；圣果寺路自凤凰山中峰而上。\n【薜萝】薜荔与女萝，皆蔓生植物，隐者之服；谓寺路在藤萝间盘旋而上。\n【到江吴地尽】到江边即吴地已尽；古以钱塘江为吴、越分界。\n【隔岸越山多】隔江对岸即越地，山峦众多。\n【青蔼】蔼（ǎi），云气；古木丛间凝聚的青色云气。\n【浸白波】遥天的光色倒映、浸润在白波之中。\n【城郭】城邑，指俯瞰所见的杭州城。\n【钟磬】磬（qìng），佛寺诵经所击之器；钟磬，寺中法音。",
+    "appreciation": "唐末诗僧处默题杭州圣果寺之作，以“到江吴地尽，隔岸越山多”一联最为传诵：十字写尽吴越分野的山川大势，气象宏阔而用笔极简，历来推为题寺绝唱。全篇由路入寺：中峰盘回、薜萝掩映，写登寺之径；颔联吴地尽、越山多，江分两国，纵目千里；颈联青蔼白波，上下辉映；尾联“钟磬杂笙歌”尤妙——方外法音与人间笙歌相杂，写尽圣果寺地近城郭、半入尘世半入禅的境味，亦暗含出尘之思。僧人写山寺而眼界开阔，宏丽中不失空灵。",
+    "structure": "【起】路自中峰上、盘回出薜萝——写登寺之径。\n【承】到江吴地尽、隔岸越山多——江分吴越的大势。\n【转】古木丛青蔼、遥天浸白波——上下辉映之景。\n【合】下方城郭近、钟磬杂笙歌——方外与人间相杂作结。",
+    "imagery": "【中峰薜萝】幽曲的登寺山径。\n【吴越分江】“到江吴地尽”的宏阔分野。\n【青蔼白波】山林与江天的辉映。\n【钟磬笙歌】禅音与尘世之声的交杂。",
+    "background": "处默，唐末诗僧，与贯休、罗隐同时交游（一说杭州人，一说婺州人）。圣果寺：故址在杭州凤凰山，下临钱塘江；古以钱塘江为吴、越两国分界，故有“吴地尽”“越山多”之句。",
+    "content_stage": "complete"
   },
   {
     "key": "ea056f22b6",
@@ -308,39 +416,57 @@
       "相顾无相识，长歌怀采薇。"
     ],
     "baihua_lines": [
-      "诗人远望着眼前之景，心中感慨万千。",
-      "花瓣纷纷飘落，带着春意逝去。",
-      "望着远方，思乡之情油然而生。",
-      "诗人以凝练笔触描绘出相顾无相识，长歌怀采薇的动人情景。"
+      "傍晚时分在东皋眺望，徘徊不定，不知何处是归依。",
+      "每一棵树都染上秋色，每一座山都只余落日的余晖。",
+      "牧人驱赶着牛犊返回，猎人骑着马带着猎物归来。",
+      "相顾之间竟没有相识之人，我放声长歌，怀念古代采薇而食的隐士。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代王绩的《野望》是《千家诗》中的经典诗作品。全诗以凝练的语言诗人远望着眼前之景，心中感慨万千。花瓣纷纷飘落，带着春意逝去。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"东皋薄暮望，徙倚欲何依\"起笔点题；次句\"树树皆秋色，山山惟落晖\"承接延展；三句\"牧人驱犊返，猎马带禽归\"转折翻进；末句\"相顾无相识，长歌怀采薇\"收束点旨。",
-    "img": "秋：秋气萧森；暮：暮色沉沉",
-    "bg": "此为唐王绩登临远眺时所作，登高望远，寄托身世与家国之感。",
-    "theme": "登高望远，俯仰古今，抒发身世之感与家国之思。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "At dusk I gaze from the eastern upland, pacing back and forth—on what can I lean?",
+      "Every tree is dyed with autumn; every hill holds nothing but the setting glow.",
+      "Herdsmen are driving their calves home; the hunters' horses bring back their game.",
+      "We look at one another, and none is known to me; I sing a long song, longing for the men who gathered vetch of old."
+    ],
+    "note": "【东皋】皋（gāo），水边高地；王绩自号“东皋子”，此指其隐居躬耕之地，亦取陶渊明“登东皋以舒啸”之意。\n【薄暮】傍晚，日将落之时。\n【徙倚】徘徊、流连不去之貌。\n【依】依托、归依；欲何依，写无所归依的彷徨。\n【落晖】落日的余光。\n【驱犊返】驱赶着牛犊返家。\n【带禽归】猎马驮着猎获的禽鸟归来。\n【采薇】薇，野豌豆；伯夷、叔齐隐于首阳山采薇而食之典，此指高洁的隐逸之志。",
+    "baihua": "傍晚时分在东皋眺望，徘徊不定，不知何处是归依。\n每一棵树都染上秋色，每一座山都只余落日的余晖。\n牧人驱赶着牛犊返回，猎人骑着马带着猎物归来。\n相顾之间竟没有相识之人，我放声长歌，怀念古代采薇而食的隐士。",
+    "appr": "王绩是隋末唐初的隐逸诗人，此诗被推为唐代最早成熟的五律之一。首联“东皋薄暮望，徙倚欲何依”点时点地，彷徨无依之情笼罩全篇；颔联“树树皆秋色，山山惟落晖”叠字对举，秋色落晖，静穆苍茫，为千古写秋名句；颈联牧人猎马，一返一归，人间烟火了然，反衬诗人之无所归依；尾联“相顾无相识，长歌怀采薇”，由眼前无识之人转向首阳采薇的伯夷叔齐，孤独与高洁并见。全诗由望而生情，景情相生，是唐人五律的开山示范之作。",
+    "st": "【起】东皋薄暮望、徙倚欲何依——点望之时地与彷徨之情。\n【承】树树皆秋色、山山惟落晖——望中萧瑟远景。\n【转】牧人驱犊返、猎马带禽归——人间归有所依，反衬己之无依。\n【合】相顾无相识、长歌怀采薇——孤独中向古隐士寄怀。",
+    "img": "【东皋薄暮】日暮登高的诗人形象。\n【树树秋色·山山落晖】叠字铺陈的秋望图。\n【牧返猎归】人间归依的反衬。\n【采薇】首阳高隐的精神归宿。",
+    "bg": "王绩（约590—644），字无功，自号东皋子，绛州龙门人，隋末唐初诗人，仕隋为秘书省正字，入唐为太乐丞，不久弃官归隐，嗜酒，著《醉乡记》。此诗作于隐居东皋之时，易代之际遗逸彷徨的心态跃然纸上，也被视为唐代五律定型的先声。",
+    "theme": "秋野晚望的彷徨孤独；人间归有所依与隐者无所归依的对照，怀采薇以寄高洁之志。",
+    "en_body": [
+      "At dusk I gaze from the eastern upland, pacing back and forth—on what can I lean?",
+      "Every tree is dyed with autumn; every hill holds nothing but the setting glow.",
+      "Herdsmen are driving their calves home; the hunters' horses bring back their game.",
+      "We look at one another, and none is known to me; I sing a long song, longing for the men who gathered vetch of old."
+    ],
+    "en_translation": [
+      "At dusk I gaze from the eastern upland, pacing back and forth—on what can I lean?",
+      "Every tree is dyed with autumn; every hill holds nothing but the setting glow.",
+      "Herdsmen are driving their calves home; the hunters' horses bring back their game.",
+      "We look at one another, and none is known to me; I sing a long song, longing for the men who gathered vetch of old."
+    ],
     "en_title": "野望",
     "en_author": "王绩",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "萧瑟彷徨",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "王绩",
+      "隐逸",
+      "秋望"
     ],
     "anthology": "千家诗",
     "incipit": "东皋薄暮望，徙倚欲何依",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"东皋薄暮望，徙倚欲何依\"起笔点题；次句\"树树皆秋色，山山惟落晖\"承接延展；三句\"牧人驱犊返，猎马带禽归\"转折翻进；末句\"相顾无相识，长歌怀采薇\"收束点旨。",
-    "imagery": "【山】写巍峨阻隔或隐逸，见\"树树皆秋色，山山惟落晖。\"句\n\n【树】写苍劲生机，见\"树树皆秋色，山山惟落晖。\"句\n\n【马】写行旅征战，见\"牧人驱犊返，猎马带禽归。\"句\n\n【秋】写萧瑟悲愁，见\"树树皆秋色，山山惟落晖。\"句\n\n【暮】写迟暮思乡，见\"东皋薄暮望，徙倚欲何依。\"句",
-    "background": "此为唐王绩登临远眺时所作，登高望远，寄托身世与家国之感。"
+    "notes": "【东皋】皋（gāo），水边高地；王绩自号“东皋子”，此指其隐居躬耕之地，亦取陶渊明“登东皋以舒啸”之意。\n【薄暮】傍晚，日将落之时。\n【徙倚】徘徊、流连不去之貌。\n【依】依托、归依；欲何依，写无所归依的彷徨。\n【落晖】落日的余光。\n【驱犊返】驱赶着牛犊返家。\n【带禽归】猎马驮着猎获的禽鸟归来。\n【采薇】薇，野豌豆；伯夷、叔齐隐于首阳山采薇而食之典，此指高洁的隐逸之志。",
+    "appreciation": "王绩是隋末唐初的隐逸诗人，此诗被推为唐代最早成熟的五律之一。首联“东皋薄暮望，徙倚欲何依”点时点地，彷徨无依之情笼罩全篇；颔联“树树皆秋色，山山惟落晖”叠字对举，秋色落晖，静穆苍茫，为千古写秋名句；颈联牧人猎马，一返一归，人间烟火了然，反衬诗人之无所归依；尾联“相顾无相识，长歌怀采薇”，由眼前无识之人转向首阳采薇的伯夷叔齐，孤独与高洁并见。全诗由望而生情，景情相生，是唐人五律的开山示范之作。",
+    "structure": "【起】东皋薄暮望、徙倚欲何依——点望之时地与彷徨之情。\n【承】树树皆秋色、山山惟落晖——望中萧瑟远景。\n【转】牧人驱犊返、猎马带禽归——人间归有所依，反衬己之无依。\n【合】相顾无相识、长歌怀采薇——孤独中向古隐士寄怀。",
+    "imagery": "【东皋薄暮】日暮登高的诗人形象。\n【树树秋色·山山落晖】叠字铺陈的秋望图。\n【牧返猎归】人间归依的反衬。\n【采薇】首阳高隐的精神归宿。",
+    "background": "王绩（约590—644），字无功，自号东皋子，绛州龙门人，隋末唐初诗人，仕隋为秘书省正字，入唐为太乐丞，不久弃官归隐，嗜酒，著《醉乡记》。此诗作于隐居东皋之时，易代之际遗逸彷徨的心态跃然纸上，也被视为唐代五律定型的先声。",
+    "content_stage": "complete"
   },
   {
     "key": "a1d21a90f0",
@@ -357,39 +483,57 @@
       "莫卖卢龙塞，归邀麟阁名。"
     ],
     "baihua_lines": [
-      "诗人以凝练笔触描绘出金天方肃杀，白露始专征的动人情景。",
-      "诗人以凝练笔触描绘出王师非乐战，之子慎佳兵的动人情景。",
-      "微风轻轻吹拂，带来远方的气息。",
-      "望着远方，思乡之情油然而生。"
+      "秋气方自肃杀，白露时节大军始受命出征。",
+      "王师出征并非乐于战争，你们这些人要慎重用兵。",
+      "海上之气侵逼南部边地，塞外之风横扫北平。",
+      "不要轻易出卖卢龙塞的天地，只为归来时在麒麟阁上求取名位。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代陈子昂的《送著作佐郎崔融等从梁王东征》是《千家诗》中的经典诗作品。全诗以凝练的语言诗人以凝练笔触描绘出金天方肃杀，白露始专征的动人情景。诗人以凝练笔触描绘出王师非乐战，之子慎佳兵的动人情景。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"金天方肃杀，白露始专征\"起笔点题；次句\"王师非乐战，之子慎佳兵\"承接延展；三句\"海气侵南部，边风扫北平\"转折翻进；末句\"莫卖卢龙塞，归邀麟阁名\"收束点旨。",
-    "img": "",
-    "bg": "此为唐陈子昂亲历边塞时所作，写边塞风光与征人情怀，约作于出塞从戎期间。",
-    "theme": "写边塞风光与戍边情怀，展现征人的忠勇与乡愁。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "The autumn sky turns stern and deadly; at White Dew the campaign is first commissioned.",
+      "The royal army does not delight in war: you, sirs, must be wary in the use of arms.",
+      "Sea vapors press upon the southern marches; frontier winds sweep the northern plain.",
+      "Do not sell away the pass of Lulong merely to earn a name in the Kirin Pavilion when you return."
+    ],
+    "note": "【金天】秋天；五行说秋属金，故称。\n【肃杀】秋气摧败万物之貌，兼指战时气象。\n【白露】节气名，约在农历八月，点出征伐之时。\n【专征】受帝王之命得专行征伐。\n【乐战】乐于战争、好战。\n【之子】这些人，指崔融等出征诸人；语出《诗经》。\n【佳兵】语出《老子》“夫佳兵者，不祥之器”；佳兵，精良的兵器，引申指用兵。\n【海气侵南部】海上之气侵逼南部（唐南部边地），写战地形势。\n【卖】轻易换取；莫卖，诫勿轻易出卖边塞重地以换取功名。\n【卢龙塞】古关塞名，在今河北喜峰口一带，曹操北征乌桓曾由此出兵。\n【麟阁】麒麟阁，汉宣帝图画功臣像于其上，代指朝廷功名。",
+    "baihua": "秋气方自肃杀，白露时节大军始受命出征。\n王师出征并非乐于战争，你们这些人要慎重用兵。\n海上之气侵逼南部边地，塞外之风横扫北平。\n不要轻易出卖卢龙塞的天地，只为归来时在麒麟阁上求取名位。",
+    "appr": "万岁通天元年（696）契丹叛乱，武则天命梁王武攸宜东征，此诗为陈子昂送著作佐郎崔融等从征而作。首联金天肃杀、白露专征，点时点事，气象严峻；颔联“王师非乐战，之子慎佳兵”用《老子》“佳兵不祥”之诫，主张慎重用兵，见诗人对战争的清醒态度；颈联海气边风，写战地形势之广远；尾联“莫卖卢龙塞，归邀麟阁名”用田畴辞封之典，诫诸将勿以边塞之地与将士之血换取个人功名，讽意深长。送行诗而有诫兵之思，正是陈子昂风骨兴寄的体现。",
+    "st": "【起】金天方肃杀、白露始专征——点出征之时与事。\n【承】王师非乐战、之子慎佳兵——诫慎用兵的宗旨。\n【转】海气侵南部、边风扫北平——战地形势。\n【合】莫卖卢龙塞、归邀麟阁名——用田畴之典诫勿邀功。",
+    "img": "【金天肃杀】秋气征伐的严峻底色。\n【海气边风】南北战场的辽阔形势。\n【卢龙塞】边塞重地的分量。\n【麟阁】功名画像与诫勉的对照。",
+    "bg": "陈子昂（约661—702），字伯玉，梓州射洪人，初唐诗人，倡导汉魏风骨与兴寄，为唐诗革新的先驱。万岁通天元年（696）契丹李尽忠叛乱，武攸宜（武则天族侄，封梁王）率军东征，陈子昂任参谋；此诗送著作佐郎崔融等从征。卢龙塞用田畴典：曹操北征乌桓从田畴之策出卢龙塞，后欲封畴，畴辞曰“岂可卖卢龙之塞，以易赏禄”。",
+    "theme": "送人东征；诫慎用兵、勿以边功易私名的深意，风骨兴寄的军旅之作。",
+    "en_body": [
+      "The autumn sky turns stern and deadly; at White Dew the campaign is first commissioned.",
+      "The royal army does not delight in war: you, sirs, must be wary in the use of arms.",
+      "Sea vapors press upon the southern marches; frontier winds sweep the northern plain.",
+      "Do not sell away the pass of Lulong merely to earn a name in the Kirin Pavilion when you return."
+    ],
+    "en_translation": [
+      "The autumn sky turns stern and deadly; at White Dew the campaign is first commissioned.",
+      "The royal army does not delight in war: you, sirs, must be wary in the use of arms.",
+      "Sea vapors press upon the southern marches; frontier winds sweep the northern plain.",
+      "Do not sell away the pass of Lulong merely to earn a name in the Kirin Pavilion when you return."
+    ],
     "en_title": "送著作佐郎崔融等从梁王东征",
     "en_author": "陈子昂",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "严正恳切",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "陈子昂",
+      "送别",
+      "军旅"
     ],
     "anthology": "千家诗",
     "incipit": "金天方肃杀，白露始专征",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"金天方肃杀，白露始专征\"起笔点题；次句\"王师非乐战，之子慎佳兵\"承接延展；三句\"海气侵南部，边风扫北平\"转折翻进；末句\"莫卖卢龙塞，归邀麟阁名\"收束点旨。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"海气侵南部，边风扫北平。\"句\n\n【露】写秋意短暂，见\"金天方肃杀，白露始专征。\"句\n\n【海】写壮阔豪情，见\"海气侵南部，边风扫北平。\"句\n\n【阁】写登高望远，见\"莫卖卢龙塞，归邀麟阁名。\"句",
-    "background": "此为唐陈子昂亲历边塞时所作，写边塞风光与征人情怀，约作于出塞从戎期间。"
+    "notes": "【金天】秋天；五行说秋属金，故称。\n【肃杀】秋气摧败万物之貌，兼指战时气象。\n【白露】节气名，约在农历八月，点出征伐之时。\n【专征】受帝王之命得专行征伐。\n【乐战】乐于战争、好战。\n【之子】这些人，指崔融等出征诸人；语出《诗经》。\n【佳兵】语出《老子》“夫佳兵者，不祥之器”；佳兵，精良的兵器，引申指用兵。\n【海气侵南部】海上之气侵逼南部（唐南部边地），写战地形势。\n【卖】轻易换取；莫卖，诫勿轻易出卖边塞重地以换取功名。\n【卢龙塞】古关塞名，在今河北喜峰口一带，曹操北征乌桓曾由此出兵。\n【麟阁】麒麟阁，汉宣帝图画功臣像于其上，代指朝廷功名。",
+    "appreciation": "万岁通天元年（696）契丹叛乱，武则天命梁王武攸宜东征，此诗为陈子昂送著作佐郎崔融等从征而作。首联金天肃杀、白露专征，点时点事，气象严峻；颔联“王师非乐战，之子慎佳兵”用《老子》“佳兵不祥”之诫，主张慎重用兵，见诗人对战争的清醒态度；颈联海气边风，写战地形势之广远；尾联“莫卖卢龙塞，归邀麟阁名”用田畴辞封之典，诫诸将勿以边塞之地与将士之血换取个人功名，讽意深长。送行诗而有诫兵之思，正是陈子昂风骨兴寄的体现。",
+    "structure": "【起】金天方肃杀、白露始专征——点出征之时与事。\n【承】王师非乐战、之子慎佳兵——诫慎用兵的宗旨。\n【转】海气侵南部、边风扫北平——战地形势。\n【合】莫卖卢龙塞、归邀麟阁名——用田畴之典诫勿邀功。",
+    "imagery": "【金天肃杀】秋气征伐的严峻底色。\n【海气边风】南北战场的辽阔形势。\n【卢龙塞】边塞重地的分量。\n【麟阁】功名画像与诫勉的对照。",
+    "background": "陈子昂（约661—702），字伯玉，梓州射洪人，初唐诗人，倡导汉魏风骨与兴寄，为唐诗革新的先驱。万岁通天元年（696）契丹李尽忠叛乱，武攸宜（武则天族侄，封梁王）率军东征，陈子昂任参谋；此诗送著作佐郎崔融等从征。卢龙塞用田畴典：曹操北征乌桓从田畴之策出卢龙塞，后欲封畴，畴辞曰“岂可卖卢龙之塞，以易赏禄”。",
+    "content_stage": "complete"
   },
   {
     "key": "be6b00c02a",
@@ -400,57 +544,83 @@
     "genre": "诗",
     "subtitle": "【千家诗】唐·杜甫",
     "lines": [
-      "其一。",
       "落日放船好，轻风生浪迟。",
       "竹深留客处，荷净纳凉时。",
       "公子调冰水，佳人雪藕丝。",
       "片云头上黑，应是雨催诗。",
-      "其二。",
       "雨来沾席上，风急打船头。",
       "越女红裙湿，燕姬翠黛愁。",
       "缆侵堤柳系，幔卷浪花浮。",
       "归路翻萧飒，陂塘五月秋。"
     ],
     "baihua_lines": [
-      "诗人以凝练笔触描绘出其一的动人情景。",
-      "花瓣纷纷飘落，带着春意逝去。",
-      "诗人以凝练笔触描绘出竹深留客处，荷净纳凉时的动人情景。",
-      "江水悠悠流淌，载着无尽思绪。",
-      "细雨淅淅沥沥落下，打湿了衣襟。",
-      "诗人以凝练笔触描绘出其二的动人情景。",
-      "微风轻轻吹拂，带来远方的气息。",
-      "心中涌起绵绵愁思，难以排遣。",
-      "花瓣纷纷飘落，带着春意逝去。",
-      "皎洁的明月高悬夜空，清辉洒满大地。"
+      "落日时分放船出游最好，轻风缓缓吹来，水浪迟迟才生。",
+      "竹林深处正是留客之地，荷叶清净正是纳凉之时。",
+      "公子调好了冰镇的凉水，佳人削出雪白细嫩的藕丝。",
+      "头顶上一片乌云变黑了，应是骤雨来催人作诗。",
+      "雨点打来沾湿了座席，急风扑打着船头。",
+      "越地来的女子红裙被雨沾湿，燕地的美姬蹙起含愁的黛眉。",
+      "船缆系在堤边探入水中的柳根上，船幔被风卷起，浪花在船边浮动。",
+      "归路上反而一派萧疏凄凉，五月盛夏的池塘竟生出一片秋意。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代杜甫的《携妓纳凉晚际遇雨》是《千家诗》中的经典诗作品。全诗以凝练的语言诗人以凝练笔触描绘出其一的动人情景。花瓣纷纷飘落，带着春意逝去。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "开篇\"其一\"起笔，奠定基调；中间以\"其二\"铺展，承转有致；末以\"归路翻萧飒，陂塘五月秋\"收束，余味不尽。",
-    "img": "花：繁花满眼；柳：杨柳依依；燕：新燕衔泥；日：日光明朗；荷：荷风送香",
-    "bg": "此为唐杜甫寄赠友人之作，抒写对友人的情谊，具体创作年代已难确考。",
-    "theme": "写与友人的交往情谊，寄寓真挚的友情。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "At sunset, the best hour to launch the boat; a light breeze, slow to raise the waves.",
+      "Deep bamboo groves are the place to keep one's guests; clean lotus leaves, the time to enjoy the cool.",
+      "The young lord mixes water cooled with ice; the fair one slices lotus root white as snow.",
+      "A patch of cloud turns black overhead—surely the rain has come to hasten our verses.",
+      "Rain falls and dampens the mats; the wind beats hard on the bow.",
+      "The Yue girl's red skirt is soaked; the Yan beauty's dark brows knit with sorrow.",
+      "The cable is tied to willow roots at the dike; the awning rolls up, wave-froth drifting at the side.",
+      "On the road home all turns bleak and chill; in the fifth month the ponds have taken on autumn."
+    ],
+    "note": "题谓携妓纳凉、晚际遇雨，二首连章：首章写放船纳凉之乐与“雨催诗”之趣，次章写雨来风急、归路萧飒之变。\n【放船】开船、行船。\n【生浪迟】轻风之下浪生迟缓，写风之细。\n【调冰水】调（tiáo），拌和；夏日以冰调和之水，唐人消暑之俗。\n【雪藕丝】雪，削出、洁白如雪；佳人削出雪白的藕丝。\n【片云头上黑】头顶上一片乌云变黑，骤雨将临之兆。\n【雨催诗】骤雨来得恰好，催人吟诗。\n【沾席】雨水沾湿座席。\n【越女·燕姬】泛指所携歌妓（越地之女、燕地之姬，代指美人）。\n【翠黛】黛（dài），青黑色画眉颜料；翠黛愁，美人蹙眉含愁。\n【缆侵堤柳系】船缆系在堤边探入水中的柳根上。\n【幔卷浪花浮】船幔被风卷起，浪花在船边浮动。\n【翻萧飒】翻，反而；萧飒，风雨萧疏凄凉。\n【陂塘】陂（bēi），池塘；五月盛夏的池塘竟现出秋意。",
+    "baihua": "落日时分放船出游最好，轻风缓缓吹来，水浪迟迟才生。\n竹林深处正是留客之地，荷叶清净正是纳凉之时。\n公子调好了冰镇的凉水，佳人削出雪白细嫩的藕丝。\n头顶上一片乌云变黑了，应是骤雨来催人作诗。\n雨点打来沾湿了座席，急风扑打着船头。\n越地来的女子红裙被雨沾湿，燕地的美姬蹙起含愁的黛眉。\n船缆系在堤边探入水中的柳根上，船幔被风卷起，浪花在船边浮动。\n归路上反而一派萧疏凄凉，五月盛夏的池塘竟生出一片秋意。",
+    "appr": "杜甫少游齐赵时期的连章快作。首章纳凉之乐层层铺展：落日放船、轻风迟浪，竹深荷净、公子佳人，闲逸之至；颈联“公子调冰水，佳人雪藕丝”写贵游消夏之趣，唐俗如画；“片云头上黑，应是雨催诗”一句奇警——骤雨不扫兴反成诗料，见诗人兴会之高。次章雨来风急：沾席打船、红裙翠黛、缆柳幔浪，雨中狼狈与美人蹙眉并写；结以“归路翻萧飒，陂塘五月秋”，五月盛夏忽生秋意，乐极而变，余致萧然。二章一乐一变，章法映带成趣。",
+    "st": "【起】落日放船好、轻风生浪迟——放船之乐。\n【承】竹深荷净、公子佳人——纳凉宴游之趣。\n【转】片云头黑、应是雨催诗——雨至，兴会转为诗料。\n【合】雨沾席、风打船、归路萧飒、五月秋——雨后归途的萧瑟作结。",
+    "img": "【落日放船·轻风迟浪】晚游的闲逸。\n【竹深荷净】纳凉的清境。\n【冰水藕丝】贵游消夏的唐俗画意。\n【片云头黑·雨催诗】骤雨成诗料的奇趣。\n【红裙翠黛·五月秋】雨后萧瑟与美人蹙眉的收束。",
+    "bg": "杜甫（712—770），字子美，盛唐现实主义诗歌高峰。此二首为杜甫早年游齐赵间的消夏快作，题《携妓纳凉晚际遇雨二首》，写携妓泛舟纳凉而晚遇骤雨之景；旧注多系于开元后期漫游时期。",
+    "theme": "携妓纳凉遇雨；宴游之乐与骤雨萧瑟的一乐一变，雨催诗的兴会之趣。",
+    "en_body": [
+      "At sunset, the best hour to launch the boat; a light breeze, slow to raise the waves.",
+      "Deep bamboo groves are the place to keep one's guests; clean lotus leaves, the time to enjoy the cool.",
+      "The young lord mixes water cooled with ice; the fair one slices lotus root white as snow.",
+      "A patch of cloud turns black overhead—surely the rain has come to hasten our verses.",
+      "Rain falls and dampens the mats; the wind beats hard on the bow.",
+      "The Yue girl's red skirt is soaked; the Yan beauty's dark brows knit with sorrow.",
+      "The cable is tied to willow roots at the dike; the awning rolls up, wave-froth drifting at the side.",
+      "On the road home all turns bleak and chill; in the fifth month the ponds have taken on autumn."
+    ],
+    "en_translation": [
+      "At sunset, the best hour to launch the boat; a light breeze, slow to raise the waves.",
+      "Deep bamboo groves are the place to keep one's guests; clean lotus leaves, the time to enjoy the cool.",
+      "The young lord mixes water cooled with ice; the fair one slices lotus root white as snow.",
+      "A patch of cloud turns black overhead—surely the rain has come to hasten our verses.",
+      "Rain falls and dampens the mats; the wind beats hard on the bow.",
+      "The Yue girl's red skirt is soaked; the Yan beauty's dark brows knit with sorrow.",
+      "The cable is tied to willow roots at the dike; the awning rolls up, wave-froth drifting at the side.",
+      "On the road home all turns bleak and chill; in the fifth month the ponds have taken on autumn."
+    ],
     "en_title": "携妓纳凉晚际遇雨",
     "en_author": "杜甫",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "闲逸萧爽",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "杜甫",
+      "纪游",
+      "连章"
     ],
     "anthology": "千家诗",
-    "incipit": "其一",
-    "notes": "",
-    "appreciation": "",
-    "structure": "开篇\"其一\"起笔，奠定基调；中间以\"其二\"铺展，承转有致；末以\"归路翻萧飒，陂塘五月秋\"收束，余味不尽。",
-    "imagery": "【月】常寄托思乡怀人之情，见\"归路翻萧飒，陂塘五月秋。\"句\n\n【日】或写时光流逝或抒豪情，见\"落日放船好，轻风生浪迟。\"句\n\n【风】渲染氛围，或萧瑟或舒畅，见\"落日放船好，轻风生浪迟。\"句\n\n【雨】常带凄清愁绪，见\"片云头上黑，应是雨催诗。\"句\n\n【云】或写飘逸或写沉郁，见\"片云头上黑，应是雨催诗。\"句\n\n【雪】写高洁或严寒，见\"公子调冰水，佳人雪藕丝。\"句",
-    "background": "此为唐杜甫寄赠友人之作，抒写对友人的情谊，具体创作年代已难确考。"
+    "incipit": "落日放船好，轻风生浪迟",
+    "notes": "题谓携妓纳凉、晚际遇雨，二首连章：首章写放船纳凉之乐与“雨催诗”之趣，次章写雨来风急、归路萧飒之变。\n【放船】开船、行船。\n【生浪迟】轻风之下浪生迟缓，写风之细。\n【调冰水】调（tiáo），拌和；夏日以冰调和之水，唐人消暑之俗。\n【雪藕丝】雪，削出、洁白如雪；佳人削出雪白的藕丝。\n【片云头上黑】头顶上一片乌云变黑，骤雨将临之兆。\n【雨催诗】骤雨来得恰好，催人吟诗。\n【沾席】雨水沾湿座席。\n【越女·燕姬】泛指所携歌妓（越地之女、燕地之姬，代指美人）。\n【翠黛】黛（dài），青黑色画眉颜料；翠黛愁，美人蹙眉含愁。\n【缆侵堤柳系】船缆系在堤边探入水中的柳根上。\n【幔卷浪花浮】船幔被风卷起，浪花在船边浮动。\n【翻萧飒】翻，反而；萧飒，风雨萧疏凄凉。\n【陂塘】陂（bēi），池塘；五月盛夏的池塘竟现出秋意。",
+    "appreciation": "杜甫少游齐赵时期的连章快作。首章纳凉之乐层层铺展：落日放船、轻风迟浪，竹深荷净、公子佳人，闲逸之至；颈联“公子调冰水，佳人雪藕丝”写贵游消夏之趣，唐俗如画；“片云头上黑，应是雨催诗”一句奇警——骤雨不扫兴反成诗料，见诗人兴会之高。次章雨来风急：沾席打船、红裙翠黛、缆柳幔浪，雨中狼狈与美人蹙眉并写；结以“归路翻萧飒，陂塘五月秋”，五月盛夏忽生秋意，乐极而变，余致萧然。二章一乐一变，章法映带成趣。",
+    "structure": "【起】落日放船好、轻风生浪迟——放船之乐。\n【承】竹深荷净、公子佳人——纳凉宴游之趣。\n【转】片云头黑、应是雨催诗——雨至，兴会转为诗料。\n【合】雨沾席、风打船、归路萧飒、五月秋——雨后归途的萧瑟作结。",
+    "imagery": "【落日放船·轻风迟浪】晚游的闲逸。\n【竹深荷净】纳凉的清境。\n【冰水藕丝】贵游消夏的唐俗画意。\n【片云头黑·雨催诗】骤雨成诗料的奇趣。\n【红裙翠黛·五月秋】雨后萧瑟与美人蹙眉的收束。",
+    "background": "杜甫（712—770），字子美，盛唐现实主义诗歌高峰。此二首为杜甫早年游齐赵间的消夏快作，题《携妓纳凉晚际遇雨二首》，写携妓泛舟纳凉而晚遇骤雨之景；旧注多系于开元后期漫游时期。",
+    "content_stage": "complete"
   },
   {
     "key": "81b71040e0",
@@ -467,39 +637,57 @@
       "更疑天路近，梦与白云游。"
     ],
     "baihua_lines": [
-      "花瓣纷纷飘落，带着春意逝去。",
-      "秋意渐浓，满目萧瑟之景映入眼帘。",
-      "诗人以凝练笔触描绘出画壁余鸿雁，纱窗宿斗牛的动人情景。",
-      "诗人漫游着眼前之景，心中感慨万千。"
+      "香气氤氲的楼阁坐落在东山之下，繁花如烟，境界在尘世之外显出幽静。",
+      "傍晚悬起灯火，群峰如屏障环抱；卷起帘幔，五湖的秋色扑面而来。",
+      "壁画上还留着古旧的鸿雁，高窗的纱幔间仿佛宿着斗、牛星宿。",
+      "更疑心登天之路就在近旁，梦里与白云一同遨游。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代孙逖的《宿云门寺阁》是《千家诗》中的经典诗作品。全诗以凝练的语言花瓣纷纷飘落，带着春意逝去。秋意渐浓，满目萧瑟之景映入眼帘。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"香阁东山下，烟花象外幽\"起笔点题；次句\"悬灯千嶂夕，卷幔五湖秋\"承接延展；三句\"画壁余鸿雁，纱窗宿斗牛\"转折翻进；末句\"更疑天路近，梦与白云游\"收束点旨。",
-    "img": "花：繁花满眼；云：白云悠悠；烟：淡烟轻霭；秋：秋气萧森；雁：征雁南飞",
-    "bg": "此为唐孙逖闲居时所作，写日常闲适意趣，约作于罢官或归隐时期。",
-    "theme": "写闲居自适的生活意趣，表达恬淡自足的心境。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "The incense-scented pavilion stands beneath the eastern hills; flowers haze like smoke, and a quiet beyond this world prevails.",
+      "At dusk a lamp hangs among a thousand peaks; I roll the curtain upon the autumn of the Five Lakes.",
+      "On the painted wall the geese of old remain; by the gauze window the Dipper and Ox stars seem to pass the night.",
+      "I almost think the road to heaven is near: in dream I wander off with the white clouds."
+    ],
+    "note": "【东山】指寺阁所傍之山（云门寺在越州云门山下，阁居山下，一说泛指东面山峦）。\n【烟花】繁花如烟霭，写山寺春景绚烂。\n【象外】尘世迹象之外，谓超尘出俗之境。\n【悬灯千嶂夕】嶂（zhàng），如屏障的山峰；傍晚悬灯，群峰环抱之中。\n【卷幔五湖秋】卷起帘幔，五湖（太湖一带水乡）的秋色扑面而来。\n【画壁余鸿雁】壁画上残留着古旧的鸿雁画迹。\n【宿斗牛】斗牛，二十八宿中的斗宿与牛宿；谓阁高接天，纱窗间仿佛与斗牛星宿同宿。\n【天路】上天的路。",
+    "baihua": "香气氤氲的楼阁坐落在东山之下，繁花如烟，境界在尘世之外显出幽静。\n傍晚悬起灯火，群峰如屏障环抱；卷起帘幔，五湖的秋色扑面而来。\n壁画上还留着古旧的鸿雁，高窗的纱幔间仿佛宿着斗、牛星宿。\n更疑心登天之路就在近旁，梦里与白云一同遨游。",
+    "appr": "孙逖夜宿云门寺阁之作，以“高”字为一篇之眼。“悬灯千嶂夕，卷幔五湖秋”一悬一卷，灯照群峰、幔纳五湖，阁之高峻如在半空；“画壁余鸿雁，纱窗宿斗牛”由古画写到星宿，纱窗宿斗牛以夸张写阁高接天，奇思壮采而不失逼真；尾联“更疑天路近，梦与白云游”顺势而下，由疑而梦，缥缈作结。全篇由实入虚、层层推高，是唐人纪游五律中以奇想取胜的名篇。",
+    "st": "【起】香阁东山下、烟花象外幽——点阁之所处与幽境。\n【承】悬灯千嶂夕、卷幔五湖秋——写阁之高峻与视野。\n【转】画壁余鸿雁、纱窗宿斗牛——由人迹而接天象。\n【合】更疑天路近、梦与白云游——缥缈作结。",
+    "img": "【悬灯千嶂】暮色中的高阁灯火。\n【卷幔五湖】凭幔纳尽的水国秋色。\n【画壁鸿雁】古壁画迹的时间纵深。\n【纱窗斗牛】阁高宿星的奇想。\n【白云】梦游仙境的收束意象。",
+    "bg": "孙逖（约696—761），博州武水人，盛唐文人，开元中举文藻蕴科，官至刑部侍郎，曾知贡举，文称一时之选。云门寺：在越州（今浙江绍兴）云门山下，古刹名蓝。此诗为夜宿寺阁纪游之作。",
+    "theme": "宿寺纪游；以层层推高之笔写云门寺阁之高峻幽绝，缥缈欲仙。",
+    "en_body": [
+      "The incense-scented pavilion stands beneath the eastern hills; flowers haze like smoke, and a quiet beyond this world prevails.",
+      "At dusk a lamp hangs among a thousand peaks; I roll the curtain upon the autumn of the Five Lakes.",
+      "On the painted wall the geese of old remain; by the gauze window the Dipper and Ox stars seem to pass the night.",
+      "I almost think the road to heaven is near: in dream I wander off with the white clouds."
+    ],
+    "en_translation": [
+      "The incense-scented pavilion stands beneath the eastern hills; flowers haze like smoke, and a quiet beyond this world prevails.",
+      "At dusk a lamp hangs among a thousand peaks; I roll the curtain upon the autumn of the Five Lakes.",
+      "On the painted wall the geese of old remain; by the gauze window the Dipper and Ox stars seem to pass the night.",
+      "I almost think the road to heaven is near: in dream I wander off with the white clouds."
+    ],
     "en_title": "宿云门寺阁",
     "en_author": "孙逖",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "清逸缥缈",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "孙逖",
+      "纪游",
+      "山水"
     ],
     "anthology": "千家诗",
     "incipit": "香阁东山下，烟花象外幽",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"香阁东山下，烟花象外幽\"起笔点题；次句\"悬灯千嶂夕，卷幔五湖秋\"承接延展；三句\"画壁余鸿雁，纱窗宿斗牛\"转折翻进；末句\"更疑天路近，梦与白云游\"收束点旨。",
-    "imagery": "【云】或写飘逸或写沉郁，见\"更疑天路近，梦与白云游。\"句\n\n【烟】写朦胧愁绪，见\"香阁东山下，烟花象外幽。\"句\n\n【山】写巍峨阻隔或隐逸，见\"香阁东山下，烟花象外幽。\"句\n\n【湖】写开阔宁静，见\"悬灯千嶂夕，卷幔五湖秋。\"句\n\n【花】写美好或伤春，见\"香阁东山下，烟花象外幽。\"句\n\n【雁】写思乡传书，见\"画壁余鸿雁，纱窗宿斗牛。\"句",
-    "background": "此为唐孙逖闲居时所作，写日常闲适意趣，约作于罢官或归隐时期。"
+    "notes": "【东山】指寺阁所傍之山（云门寺在越州云门山下，阁居山下，一说泛指东面山峦）。\n【烟花】繁花如烟霭，写山寺春景绚烂。\n【象外】尘世迹象之外，谓超尘出俗之境。\n【悬灯千嶂夕】嶂（zhàng），如屏障的山峰；傍晚悬灯，群峰环抱之中。\n【卷幔五湖秋】卷起帘幔，五湖（太湖一带水乡）的秋色扑面而来。\n【画壁余鸿雁】壁画上残留着古旧的鸿雁画迹。\n【宿斗牛】斗牛，二十八宿中的斗宿与牛宿；谓阁高接天，纱窗间仿佛与斗牛星宿同宿。\n【天路】上天的路。",
+    "appreciation": "孙逖夜宿云门寺阁之作，以“高”字为一篇之眼。“悬灯千嶂夕，卷幔五湖秋”一悬一卷，灯照群峰、幔纳五湖，阁之高峻如在半空；“画壁余鸿雁，纱窗宿斗牛”由古画写到星宿，纱窗宿斗牛以夸张写阁高接天，奇思壮采而不失逼真；尾联“更疑天路近，梦与白云游”顺势而下，由疑而梦，缥缈作结。全篇由实入虚、层层推高，是唐人纪游五律中以奇想取胜的名篇。",
+    "structure": "【起】香阁东山下、烟花象外幽——点阁之所处与幽境。\n【承】悬灯千嶂夕、卷幔五湖秋——写阁之高峻与视野。\n【转】画壁余鸿雁、纱窗宿斗牛——由人迹而接天象。\n【合】更疑天路近、梦与白云游——缥缈作结。",
+    "imagery": "【悬灯千嶂】暮色中的高阁灯火。\n【卷幔五湖】凭幔纳尽的水国秋色。\n【画壁鸿雁】古壁画迹的时间纵深。\n【纱窗斗牛】阁高宿星的奇想。\n【白云】梦游仙境的收束意象。",
+    "background": "孙逖（约696—761），博州武水人，盛唐文人，开元中举文藻蕴科，官至刑部侍郎，曾知贡举，文称一时之选。云门寺：在越州（今浙江绍兴）云门山下，古刹名蓝。此诗为夜宿寺阁纪游之作。",
+    "content_stage": "complete"
   },
   {
     "key": "1072faeacc",
@@ -516,39 +704,57 @@
       "谁念北楼上，临风怀谢公。"
     ],
     "baihua_lines": [
-      "江水悠悠流淌，载着无尽思绪。",
-      "花瓣纷纷飘落，带着春意逝去。",
-      "秋意渐浓，满目萧瑟之景映入眼帘。",
-      "微风轻轻吹拂，带来远方的气息。"
+      "江城宣城美得如在画中，傍晚登山眺望，天空一片晴朗。",
+      "两条溪水澄澈，夹城如一面明镜；两座桥横跨水上，像落下的彩虹。",
+      "人间炊烟缭绕，橘柚的碧色带上了寒意；秋色渐深，梧桐已然苍老。",
+      "有谁想到北楼上正有人迎着秋风，怀念着当年的谢公？"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代李白的《秋登宣城谢眺北楼》是《千家诗》中的经典诗作品。全诗以凝练的语言江水悠悠流淌，载着无尽思绪。花瓣纷纷飘落，带着春意逝去。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"江城如画里，山晚望晴空\"起笔点题；次句\"两水夹明镜，双桥落彩虹\"承接延展；三句\"人烟寒橘柚，秋色老梧桐\"转折翻进；末句\"谁念北楼上，临风怀谢公\"收束点旨。",
-    "img": "晴：天朗气清；烟：淡烟轻霭；秋：秋气萧森；寒：寒意侵人",
-    "bg": "此为唐李白体察民情时所作，写农人疾苦，饱含现实关怀。",
-    "theme": "写农人劳作之辛苦，表达对民生疾苦的同情。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "The river city lies as if within a painting; from the hills at dusk I gaze into a clear sky.",
+      "Two streams clasp the town like bright mirrors; two bridges drop across them like rainbows.",
+      "Human smoke brings cold to the tangerine trees; autumn hues grow old upon the wutong.",
+      "Who would think that on the north tower someone faces the wind, remembering Lord Xie of old?"
+    ],
+    "note": "【江城】临江之城，指宣城。\n【两水】宛溪、句溪，二水绕宣城而过。\n【明镜】谓两水澄澈，夹城如一面明镜。\n【双桥】宛溪上的凤凰桥、济川桥。\n【彩虹】谓双桥横跨水上，如落下的彩虹。\n【人烟寒橘柚】人家炊烟缭绕，使橘柚的碧色带上了寒意。\n【秋色老梧桐】秋色渐深，使梧桐苍老。\n【谢公】谢朓（464—499），南齐诗人，曾任宣城太守，李白一生倾慕的前辈。",
+    "baihua": "江城宣城美得如在画中，傍晚登山眺望，天空一片晴朗。\n两条溪水澄澈，夹城如一面明镜；两座桥横跨水上，像落下的彩虹。\n人间炊烟缭绕，橘柚的碧色带上了寒意；秋色渐深，梧桐已然苍老。\n有谁想到北楼上正有人迎着秋风，怀念着当年的谢公？",
+    "appr": "此诗约作于天宝十三载（754）李白游宣城时，登谢朓所建北楼而作。首联“江城如画里”总摄宣城风物之美；颔联“两水夹明镜，双桥落彩虹”以明镜、彩虹状溪桥，化工之笔，为传诵名句；颈联“人烟寒橘柚，秋色老梧桐”炼一“寒”一“老”字，秋意沉入物色，是李白五律中罕见的精警之对；尾联“谁念北楼上，临风怀谢公”由景转怀，登楼怀谢，倾慕前贤而兼寄知音难遇之慨。全篇明丽与苍凉相生，是李白山水五律的压卷之作。",
+    "st": "【起】江城如画里、山晚望晴空——总写登临所见。\n【承】两水夹明镜、双桥落彩虹——溪桥胜景。\n【转】人烟寒橘柚、秋色老梧桐——炼字写深秋。\n【合】谁念北楼上、临风怀谢公——怀古寄慨作结。",
+    "img": "【两水明镜·双桥彩虹】澄澈绚丽的城郊胜景。\n【寒橘柚·老梧桐】炼字点染的深秋物色。\n【北楼临风】登楼怀古的诗人形象。\n【谢公】南齐诗人谢朓的精神知己。",
+    "bg": "李白（701—762），字太白，号青莲居士，盛唐浪漫主义诗歌高峰。谢朓任宣城太守时建楼于陵阳山，后世称谢朓楼（北楼）。此诗约作于天宝十三载（754）李白游宣城时；李白平生屡以谢朓自比，“中间小谢又清发”即推重其清丽诗风。",
+    "theme": "登楼览胜与怀古；宣城如画的秋景与临风怀谢朓的知音之慕。",
+    "en_body": [
+      "The river city lies as if within a painting; from the hills at dusk I gaze into a clear sky.",
+      "Two streams clasp the town like bright mirrors; two bridges drop across them like rainbows.",
+      "Human smoke brings cold to the tangerine trees; autumn hues grow old upon the wutong.",
+      "Who would think that on the north tower someone faces the wind, remembering Lord Xie of old?"
+    ],
+    "en_translation": [
+      "The river city lies as if within a painting; from the hills at dusk I gaze into a clear sky.",
+      "Two streams clasp the town like bright mirrors; two bridges drop across them like rainbows.",
+      "Human smoke brings cold to the tangerine trees; autumn hues grow old upon the wutong.",
+      "Who would think that on the north tower someone faces the wind, remembering Lord Xie of old?"
+    ],
     "en_title": "秋登宣城谢眺北楼",
     "en_author": "李白",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "清丽怀古",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "李白",
+      "登楼",
+      "怀古"
     ],
     "anthology": "千家诗",
     "incipit": "江城如画里，山晚望晴空",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"江城如画里，山晚望晴空\"起笔点题；次句\"两水夹明镜，双桥落彩虹\"承接延展；三句\"人烟寒橘柚，秋色老梧桐\"转折翻进；末句\"谁念北楼上，临风怀谢公\"收束点旨。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"谁念北楼上，临风怀谢公。\"句\n\n【烟】写朦胧愁绪，见\"人烟寒橘柚，秋色老梧桐。\"句\n\n【山】写巍峨阻隔或隐逸，见\"江城如画里，山晚望晴空。\"句\n\n【江】写壮阔或羁旅，见\"江城如画里，山晚望晴空。\"句\n\n【梧桐】写秋意愁绪，见\"人烟寒橘柚，秋色老梧桐。\"句\n\n【桥】写离别相逢，见\"两水夹明镜，双桥落彩虹。\"句",
-    "background": "此为唐李白体察民情时所作，写农人疾苦，饱含现实关怀。"
+    "notes": "【江城】临江之城，指宣城。\n【两水】宛溪、句溪，二水绕宣城而过。\n【明镜】谓两水澄澈，夹城如一面明镜。\n【双桥】宛溪上的凤凰桥、济川桥。\n【彩虹】谓双桥横跨水上，如落下的彩虹。\n【人烟寒橘柚】人家炊烟缭绕，使橘柚的碧色带上了寒意。\n【秋色老梧桐】秋色渐深，使梧桐苍老。\n【谢公】谢朓（464—499），南齐诗人，曾任宣城太守，李白一生倾慕的前辈。",
+    "appreciation": "此诗约作于天宝十三载（754）李白游宣城时，登谢朓所建北楼而作。首联“江城如画里”总摄宣城风物之美；颔联“两水夹明镜，双桥落彩虹”以明镜、彩虹状溪桥，化工之笔，为传诵名句；颈联“人烟寒橘柚，秋色老梧桐”炼一“寒”一“老”字，秋意沉入物色，是李白五律中罕见的精警之对；尾联“谁念北楼上，临风怀谢公”由景转怀，登楼怀谢，倾慕前贤而兼寄知音难遇之慨。全篇明丽与苍凉相生，是李白山水五律的压卷之作。",
+    "structure": "【起】江城如画里、山晚望晴空——总写登临所见。\n【承】两水夹明镜、双桥落彩虹——溪桥胜景。\n【转】人烟寒橘柚、秋色老梧桐——炼字写深秋。\n【合】谁念北楼上、临风怀谢公——怀古寄慨作结。",
+    "imagery": "【两水明镜·双桥彩虹】澄澈绚丽的城郊胜景。\n【寒橘柚·老梧桐】炼字点染的深秋物色。\n【北楼临风】登楼怀古的诗人形象。\n【谢公】南齐诗人谢朓的精神知己。",
+    "background": "李白（701—762），字太白，号青莲居士，盛唐浪漫主义诗歌高峰。谢朓任宣城太守时建楼于陵阳山，后世称谢朓楼（北楼）。此诗约作于天宝十三载（754）李白游宣城时；李白平生屡以谢朓自比，“中间小谢又清发”即推重其清丽诗风。",
+    "content_stage": "complete"
   },
   {
     "key": "a8fffa8b8f",
@@ -565,39 +771,57 @@
       "坐观垂钓者，徒有羡鱼情。"
     ],
     "baihua_lines": [
-      "皎洁的明月高悬夜空，清辉洒满大地。",
-      "诗人以凝练笔触描绘出气蒸云梦泽，波撼岳阳城的动人情景。",
-      "诗人以凝练笔触描绘出欲济无舟楫，端居耻圣明的动人情景。",
-      "诗人以凝练笔触描绘出坐观垂钓者，徒有羡鱼情的动人情景。"
+      "八月洞庭湖水盛涨与岸齐平，水天涵混，分不清哪是天光哪是湖水。",
+      "水汽蒸腾，笼罩着整个云梦大泽；波涛汹涌，撼动着岳阳城郭。",
+      "想要渡湖却没有船与桨，圣明之世闲居无事，实在有愧。",
+      "坐着观看人家垂钓，空有羡慕鱼儿上钩的心情。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代孟浩然的《临洞庭》是《千家诗》中的经典诗作品。全诗以凝练的语言皎洁的明月高悬夜空，清辉洒满大地。诗人以凝练笔触描绘出气蒸云梦泽，波撼岳阳城的动人情景。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"八月湖水平，涵虚混太清\"起笔点题；次句\"气蒸云梦泽，波撼岳阳城\"承接延展；三句\"欲济无舟楫，端居耻圣明\"转折翻进；末句\"坐观垂钓者，徒有羡鱼情\"收束点旨。",
-    "img": "月：月色清辉；云：白云悠悠；梦：梦魂牵绕",
-    "bg": "此为唐孟浩然游赏山水时所作，描摹自然景物，约作于游历或闲居期间。",
-    "theme": "描摹山水自然之美，表达寄情山水的悠然心境。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "In the eighth month the lake waters lie level with the shore; lake and sky blur in one vague clarity.",
+      "Vapors steam over the vast marsh of Yunmeng; the waves rock the walls of Yueyang town.",
+      "I would cross, but I have neither boat nor oar; to sit idle in a sage-bright age is shame.",
+      "Sitting to watch the anglers fishing, I vainly cherish a longing for the fish."
+    ],
+    "note": "【湖水平】八月湖水盛涨，与岸齐平。\n【涵虚】涵，包含；虚，水汽；谓湖水涵容天光水汽。\n【太清】天空。\n【云梦泽】古大泽，跨今湖北湖南之地，洞庭湖为其遗存之一部。\n【撼】摇动；波撼岳阳城，极写洞庭波涛之势。\n【济】渡。\n【舟楫】楫（jí），船桨；字面为渡湖之具，喻指进身之阶与济世之具，语意双关。\n【端居】平居闲处，无所作为。\n【耻圣明】圣明，圣明之世；在圣明之世闲居无为，引以为耻。\n【羡鱼情】用“临渊羡鱼，不如退而结网”语意；坐观垂钓而徒然羡鱼，喻望人引荐而无门路。",
+    "baihua": "八月洞庭湖水盛涨与岸齐平，水天涵混，分不清哪是天光哪是湖水。\n水汽蒸腾，笼罩着整个云梦大泽；波涛汹涌，撼动着岳阳城郭。\n想要渡湖却没有船与桨，圣明之世闲居无事，实在有愧。\n坐着观看人家垂钓，空有羡慕鱼儿上钩的心情。",
+    "appr": "此诗一题《望洞庭湖赠张丞相》，是孟浩然投赠张九龄的干谒名作。前四句写洞庭壮景：“气蒸云梦泽，波撼岳阳城”一蒸一撼，泽国大气包举无余，为千古咏洞庭绝唱；后四句陡转干谒本意：“欲济无舟楫”以渡湖喻进身无阶，“端居耻圣明”言不甘闲废，“坐观垂钓者，徒有羡鱼情”用临渊羡鱼之典作结，望援引而不露寒乞之相。干谒诗写得气象堂皇、不卑不亢，正是盛唐气象与孟浩然人格的绝佳注脚。",
+    "st": "【起】八月湖水平、涵虚混太清——洞庭秋水总貌。\n【承】气蒸云梦泽、波撼岳阳城——湖势的极笔。\n【转】欲济无舟楫、端居耻圣明——由湖入情，喻进身无门。\n【合】坐观垂钓者、徒有羡鱼情——望荐之诚作结。",
+    "img": "【湖平混太清】水天一色的浑茫。\n【气蒸云梦·波撼岳阳】洞庭壮景的极笔。\n【舟楫】济世进身的双关意象。\n【垂钓·羡鱼】望荐无门的干谒妙喻。",
+    "bg": "孟浩然（689—740），襄州襄阳人，盛唐山水田园诗派代表，一生大多以布衣终老。此诗约作于开元二十一年（733）前后，孟浩然西游长安求仕不遇，诗投丞相张九龄以求引荐，故一题《望洞庭湖赠张丞相》。",
+    "theme": "咏洞庭壮景兼干谒求荐；以渡湖无楫、临渊羡鱼喻进身无门而望援引。",
+    "en_body": [
+      "In the eighth month the lake waters lie level with the shore; lake and sky blur in one vague clarity.",
+      "Vapors steam over the vast marsh of Yunmeng; the waves rock the walls of Yueyang town.",
+      "I would cross, but I have neither boat nor oar; to sit idle in a sage-bright age is shame.",
+      "Sitting to watch the anglers fishing, I vainly cherish a longing for the fish."
+    ],
+    "en_translation": [
+      "In the eighth month the lake waters lie level with the shore; lake and sky blur in one vague clarity.",
+      "Vapors steam over the vast marsh of Yunmeng; the waves rock the walls of Yueyang town.",
+      "I would cross, but I have neither boat nor oar; to sit idle in a sage-bright age is shame.",
+      "Sitting to watch the anglers fishing, I vainly cherish a longing for the fish."
+    ],
     "en_title": "临洞庭",
     "en_author": "孟浩然",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "壮阔恳切",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "孟浩然",
+      "干谒",
+      "洞庭"
     ],
     "anthology": "千家诗",
     "incipit": "八月湖水平，涵虚混太清",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"八月湖水平，涵虚混太清\"起笔点题；次句\"气蒸云梦泽，波撼岳阳城\"承接延展；三句\"欲济无舟楫，端居耻圣明\"转折翻进；末句\"坐观垂钓者，徒有羡鱼情\"收束点旨。",
-    "imagery": "【月】常寄托思乡怀人之情，见\"八月湖水平，涵虚混太清。\"句\n\n【云】或写飘逸或写沉郁，见\"气蒸云梦泽，波撼岳阳城。\"句\n\n【湖】写开阔宁静，见\"八月湖水平，涵虚混太清。\"句\n\n【鱼】写自在，见\"坐观垂钓者，徒有羡鱼情。\"句\n\n【舟】写漂泊隐逸，见\"欲济无舟楫，端居耻圣明。\"句\n\n【庭】写居家秋意，见\"\"句",
-    "background": "此为唐孟浩然游赏山水时所作，描摹自然景物，约作于游历或闲居期间。"
+    "notes": "【湖水平】八月湖水盛涨，与岸齐平。\n【涵虚】涵，包含；虚，水汽；谓湖水涵容天光水汽。\n【太清】天空。\n【云梦泽】古大泽，跨今湖北湖南之地，洞庭湖为其遗存之一部。\n【撼】摇动；波撼岳阳城，极写洞庭波涛之势。\n【济】渡。\n【舟楫】楫（jí），船桨；字面为渡湖之具，喻指进身之阶与济世之具，语意双关。\n【端居】平居闲处，无所作为。\n【耻圣明】圣明，圣明之世；在圣明之世闲居无为，引以为耻。\n【羡鱼情】用“临渊羡鱼，不如退而结网”语意；坐观垂钓而徒然羡鱼，喻望人引荐而无门路。",
+    "appreciation": "此诗一题《望洞庭湖赠张丞相》，是孟浩然投赠张九龄的干谒名作。前四句写洞庭壮景：“气蒸云梦泽，波撼岳阳城”一蒸一撼，泽国大气包举无余，为千古咏洞庭绝唱；后四句陡转干谒本意：“欲济无舟楫”以渡湖喻进身无阶，“端居耻圣明”言不甘闲废，“坐观垂钓者，徒有羡鱼情”用临渊羡鱼之典作结，望援引而不露寒乞之相。干谒诗写得气象堂皇、不卑不亢，正是盛唐气象与孟浩然人格的绝佳注脚。",
+    "structure": "【起】八月湖水平、涵虚混太清——洞庭秋水总貌。\n【承】气蒸云梦泽、波撼岳阳城——湖势的极笔。\n【转】欲济无舟楫、端居耻圣明——由湖入情，喻进身无门。\n【合】坐观垂钓者、徒有羡鱼情——望荐之诚作结。",
+    "imagery": "【湖平混太清】水天一色的浑茫。\n【气蒸云梦·波撼岳阳】洞庭壮景的极笔。\n【舟楫】济世进身的双关意象。\n【垂钓·羡鱼】望荐无门的干谒妙喻。",
+    "background": "孟浩然（689—740），襄州襄阳人，盛唐山水田园诗派代表，一生大多以布衣终老。此诗约作于开元二十一年（733）前后，孟浩然西游长安求仕不遇，诗投丞相张九龄以求引荐，故一题《望洞庭湖赠张丞相》。",
+    "content_stage": "complete"
   },
   {
     "key": "713abc2bc7",
@@ -614,39 +838,57 @@
       "自当逢雨露，行矣顺风波。"
     ],
     "baihua_lines": [
-      "诗人以凝练笔触描绘出谪去君无恨，闽中我旧过的动人情景。",
-      "秋意渐浓，满目萧瑟之景映入眼帘。",
-      "诗人以凝练笔触描绘出东路云山合，南天瘴疠和的动人情景。",
-      "微风轻轻吹拂，带来远方的气息。"
+      "您被贬谪离去不必怨恨，闽中那地方我早年曾经游历。",
+      "那里大抵秋雁稀少，只是夜里的猿啼很多。",
+      "东行的路上云山连绵交合，南天的瘴气与云山相混弥漫。",
+      "您自会遇到朝廷雨露般的恩泽，放心前行，一路顺风顺浪。"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代高适的《送郑侍御谪闽中》是《千家诗》中的经典诗作品。全诗以凝练的语言诗人以凝练笔触描绘出谪去君无恨，闽中我旧过的动人情景。秋意渐浓，满目萧瑟之景映入眼帘。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"谪去君无恨，闽中我旧过\"起笔点题；次句\"大都秋雁少，只是夜猿多\"承接延展；三句\"东路云山合，南天瘴疠和\"转折翻进；末句\"自当逢雨露，行矣顺风波\"收束点旨。",
-    "img": "云：白云悠悠；秋：秋气萧森；雁：征雁南飞；猿：哀猿断肠；雨：冷雨敲窗",
-    "bg": "此为唐高适送别友人时所作，借眼前景物寄托离别之情，具体创作年代难以确考。",
-    "theme": "借送别场景抒写与友人离别的不舍之情。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "You go into exile with no cause for grief; in Min I traveled once myself, long ago.",
+      "There, for the most part, autumn wild geese are few, but the gibbons cry all night without number.",
+      "On the eastern road clouds and hills close in together; in the southern sky the miasma drifts with the mist.",
+      "You shall meet the rain and dew of royal grace again—go now, and let wind and wave be kind."
+    ],
+    "note": "【谪去】谪（zhé），因罪被降职远调。\n【闽中】今福建一带，唐时为贬谪之地。\n【旧过】过（guō），探访、经历；谓高适早年曾经游历闽中。\n【大都】大抵、大概。\n【秋雁少】闽地偏南，秋日北雁少见；雁足传书之典，雁少兼含家书难达之意。\n【夜猿多】夜间猿声哀啼很多，写闽中荒僻。\n【东路云山合】东行路上云山连绵交合。\n【瘴疠】瘴（zhàng），南方湿热郁蒸致病之气；疠（lì），瘟疫。\n【南天瘴疠和】和，相混相伴；谓南天瘴气与云山相和弥漫。\n【雨露】君主恩泽，喻终将遇赦归还。\n【风波】旅途风浪，兼含处世风波之意。",
+    "baihua": "您被贬谪离去不必怨恨，闽中那地方我早年曾经游历。\n那里大抵秋雁稀少，只是夜里的猿啼很多。\n东行的路上云山连绵交合，南天的瘴气与云山相混弥漫。\n您自会遇到朝廷雨露般的恩泽，放心前行，一路顺风顺浪。",
+    "appr": "高适送友人郑侍御贬谪闽中之作，妙在全以宽慰之语出之：“谪去君无恨”劈头即言无罪可怨，“闽中我旧过”以亲身阅历为友人壮行；颔颈两联以“大都”“只是”“东路”“南天”诸语铺写闽中秋雁夜猿、云山瘴疠，看似历数其苦，实以旧游者的从容化解贬途之惧；尾联“自当逢雨露，行矣顺风波”，断言终将遇赦而归，风骨朗然。全篇不作凄苦之音，友朋之情与旷达之怀相济，是高适送别诗的堂皇本色。",
+    "st": "【起】谪去君无恨、闽中我旧过——宽慰破题。\n【承】大都秋雁少、只是夜猿多——闽中荒僻之实。\n【转】东路云山合、南天瘴疠和——贬途山水之险。\n【合】自当逢雨露、行矣顺风波——期以恩赦，壮其行色。",
+    "img": "【秋雁】家书难达的荒僻。\n【夜猿】闽山夜境的哀声。\n【云山瘴疠】南天贬途的险恶底色。\n【雨露】终得恩赦的希望之光。",
+    "bg": "高适（约704—765），渤海蓨人，盛唐边塞诗人，与岑参并称“高岑”，官至散骑常侍，封渤海县侯。此诗为送郑侍御贬谪闽中（今福建）而作；高适早年南北游历，诗中自言曾“旧过”闽中。",
+    "theme": "送友贬谪；历数闽中山川而不作苦语，期以雨露恩赦的旷达宽慰。",
+    "en_body": [
+      "You go into exile with no cause for grief; in Min I traveled once myself, long ago.",
+      "There, for the most part, autumn wild geese are few, but the gibbons cry all night without number.",
+      "On the eastern road clouds and hills close in together; in the southern sky the miasma drifts with the mist.",
+      "You shall meet the rain and dew of royal grace again—go now, and let wind and wave be kind."
+    ],
+    "en_translation": [
+      "You go into exile with no cause for grief; in Min I traveled once myself, long ago.",
+      "There, for the most part, autumn wild geese are few, but the gibbons cry all night without number.",
+      "On the eastern road clouds and hills close in together; in the southern sky the miasma drifts with the mist.",
+      "You shall meet the rain and dew of royal grace again—go now, and let wind and wave be kind."
+    ],
     "en_title": "送郑侍御谪闽中",
     "en_author": "高适",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "旷达宽慰",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "高适",
+      "送别",
+      "贬谪"
     ],
     "anthology": "千家诗",
     "incipit": "谪去君无恨，闽中我旧过",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"谪去君无恨，闽中我旧过\"起笔点题；次句\"大都秋雁少，只是夜猿多\"承接延展；三句\"东路云山合，南天瘴疠和\"转折翻进；末句\"自当逢雨露，行矣顺风波\"收束点旨。",
-    "imagery": "【风】渲染氛围，或萧瑟或舒畅，见\"自当逢雨露，行矣顺风波。\"句\n\n【雨】常带凄清愁绪，见\"自当逢雨露，行矣顺风波。\"句\n\n【云】或写飘逸或写沉郁，见\"东路云山合，南天瘴疠和。\"句\n\n【露】写秋意短暂，见\"自当逢雨露，行矣顺风波。\"句\n\n【山】写巍峨阻隔或隐逸，见\"东路云山合，南天瘴疠和。\"句\n\n【雁】写思乡传书，见\"大都秋雁少，只是夜猿多。\"句",
-    "background": "此为唐高适送别友人时所作，借眼前景物寄托离别之情，具体创作年代难以确考。"
+    "notes": "【谪去】谪（zhé），因罪被降职远调。\n【闽中】今福建一带，唐时为贬谪之地。\n【旧过】过（guō），探访、经历；谓高适早年曾经游历闽中。\n【大都】大抵、大概。\n【秋雁少】闽地偏南，秋日北雁少见；雁足传书之典，雁少兼含家书难达之意。\n【夜猿多】夜间猿声哀啼很多，写闽中荒僻。\n【东路云山合】东行路上云山连绵交合。\n【瘴疠】瘴（zhàng），南方湿热郁蒸致病之气；疠（lì），瘟疫。\n【南天瘴疠和】和，相混相伴；谓南天瘴气与云山相和弥漫。\n【雨露】君主恩泽，喻终将遇赦归还。\n【风波】旅途风浪，兼含处世风波之意。",
+    "appreciation": "高适送友人郑侍御贬谪闽中之作，妙在全以宽慰之语出之：“谪去君无恨”劈头即言无罪可怨，“闽中我旧过”以亲身阅历为友人壮行；颔颈两联以“大都”“只是”“东路”“南天”诸语铺写闽中秋雁夜猿、云山瘴疠，看似历数其苦，实以旧游者的从容化解贬途之惧；尾联“自当逢雨露，行矣顺风波”，断言终将遇赦而归，风骨朗然。全篇不作凄苦之音，友朋之情与旷达之怀相济，是高适送别诗的堂皇本色。",
+    "structure": "【起】谪去君无恨、闽中我旧过——宽慰破题。\n【承】大都秋雁少、只是夜猿多——闽中荒僻之实。\n【转】东路云山合、南天瘴疠和——贬途山水之险。\n【合】自当逢雨露、行矣顺风波——期以恩赦，壮其行色。",
+    "imagery": "【秋雁】家书难达的荒僻。\n【夜猿】闽山夜境的哀声。\n【云山瘴疠】南天贬途的险恶底色。\n【雨露】终得恩赦的希望之光。",
+    "background": "高适（约704—765），渤海蓨人，盛唐边塞诗人，与岑参并称“高岑”，官至散骑常侍，封渤海县侯。此诗为送郑侍御贬谪闽中（今福建）而作；高适早年南北游历，诗中自言曾“旧过”闽中。",
+    "content_stage": "complete"
   },
   {
     "key": "d0fc40e890",
@@ -663,39 +905,57 @@
       "故老思飞将，何时议筑坛。"
     ],
     "baihua_lines": [
-      "诗人以凝练笔触描绘出凤林戈未息，鱼海路常难的动人情景。",
-      "诗人以凝练笔触描绘出候火云峰峻，悬军幕井乾的动人情景。",
-      "皎洁的明月高悬夜空，清辉洒满大地。",
-      "心中涌起绵绵愁思，难以排遣。"
+      "凤林关的战事还没有止息，去鱼海的路途常常艰险难行。",
+      "烽火直上，与峻峭的云峰相接；孤军深入，营中幕井的水已经枯竭。",
+      "大风连天吹动，仿佛西极之地都在摇动；月色掠过北庭，一片寒光。",
+      "故老们思念飞将军李广那样的良将，什么时候才能议定筑坛拜将之事呢？"
     ],
-    "en_lines": [],
-    "note": "",
-    "baihua": "这首唐代杜甫的《秦州杂诗》是《千家诗》中的经典诗作品。全诗以凝练的语言诗人以凝练笔触描绘出凤林戈未息，鱼海路常难的动人情景。诗人以凝练笔触描绘出候火云峰峻，悬军幕井乾的动人情景。作品情景交融，意境优美，是诗创作中的佳作。",
-    "appr": "",
-    "st": "首句\"凤林戈未息，鱼海路常难\"起笔点题；次句\"候火云峰峻，悬军幕井乾\"承接延展；三句\"风连西极动，月过北庭寒\"转折翻进；末句\"故老思飞将，何时议筑坛\"收束点旨。",
-    "img": "月：月色清辉；云：白云悠悠；寒：寒意侵人",
-    "bg": "此为唐杜甫亲历边塞时所作，写边塞风光与征人情怀，约作于出塞从戎期间。",
-    "theme": "写边塞风光与戍边情怀，展现征人的忠勇与乡愁。",
-    "en_body": "",
-    "en_translation": [],
+    "en_lines": [
+      "At Fenglin Pass the fighting is not yet stilled; the road to Yuhai is ever hard to travel.",
+      "Beacon fires climb steep as the cloud-piercing peaks; the isolated army's camp wells have run dry.",
+      "The wind sweeps on till the farthest west seems shaken; the moon passes over Beiting in cold light.",
+      "The elders long for the Flying General again—when will they take counsel to build the general's altar?"
+    ],
+    "note": "【凤林】凤林关，在今甘肃临夏一带，唐与吐蕃交争之地。\n【戈】干戈，代指战争。\n【鱼海】西北边地地名（一作白亭海，一说居延海一带）。\n【候火】候（hòu），侦察；候火，烽火、烽燧。\n【悬军】深入敌境而孤立无援的军队。\n【幕井】军营帐幕旁的水井。\n【乾】同“干”，枯竭。\n【西极】西方极远之地。\n【北庭】北庭都护府，唐设于西域的军政建置。\n【飞将】“飞将军”李广，汉名将，匈奴畏之；此借指御边良将。\n【筑坛】筑坛拜将之典：汉高祖刘邦筑坛斋戒，拜韩信为大将；此指朝廷登坛拜将、任用良将以安边。",
+    "baihua": "凤林关的战事还没有止息，去鱼海的路途常常艰险难行。\n烽火直上，与峻峭的云峰相接；孤军深入，营中幕井的水已经枯竭。\n大风连天吹动，仿佛西极之地都在摇动；月色掠过北庭，一片寒光。\n故老们思念飞将军李广那样的良将，什么时候才能议定筑坛拜将之事呢？",
+    "appr": "乾元二年（759）杜甫弃官西行流寓秦州，时吐蕃侵扰、边警频仍，遂有《秦州杂诗二十首》，此为其七。首联凤林未息、鱼海路难，边战边警直陈于前；颔联“候火云峰峻，悬军幕井乾”，烽燧接云、孤军井竭，写军情之急与戍守之苦；颈联风连西极、月过北庭，天地摇动、边月生寒，境界雄浑而忧思深沉；尾联故老思飞将、何时议筑坛，用李广与韩信拜将二典，问朝廷何时起用良将安边，忧国之怀与用世之志并见。边情国事与身世之感交织，是杜甫秦州时期的代表之作。",
+    "st": "【起】凤林戈未息、鱼海路常难——边战边警的时局。\n【承】候火云峰峻、悬军幕井乾——烽燧孤军的军情。\n【转】风连西极动、月过北庭寒——天地动摇的边塞气象。\n【合】故老思飞将、何时议筑坛——拜将安边的呼吁作结。",
+    "img": "【候火云峰】烽燧接云的边警。\n【悬军幕井】孤军井竭的戍苦。\n【风连西极·月过北庭】天地寒动的雄浑境界。\n【筑坛】登坛拜将的用世之望。",
+    "bg": "杜甫（712—770），字子美，盛唐现实主义诗歌高峰。乾元二年（759）关辅饥馑，杜甫弃华州司功参军之职西行，流寓秦州（今甘肃天水），作《秦州杂诗二十首》；时吐蕃势力逼近，河陇边警不断。筑坛用韩信典：汉王刘邦择吉日斋戒、设坛场，拜韩信为大将军。",
+    "theme": "边警与忧国；秦州所见的烽火孤军与思飞将、盼拜将安边的深忧。",
+    "en_body": [
+      "At Fenglin Pass the fighting is not yet stilled; the road to Yuhai is ever hard to travel.",
+      "Beacon fires climb steep as the cloud-piercing peaks; the isolated army's camp wells have run dry.",
+      "The wind sweeps on till the farthest west seems shaken; the moon passes over Beiting in cold light.",
+      "The elders long for the Flying General again—when will they take counsel to build the general's altar?"
+    ],
+    "en_translation": [
+      "At Fenglin Pass the fighting is not yet stilled; the road to Yuhai is ever hard to travel.",
+      "Beacon fires climb steep as the cloud-piercing peaks; the isolated army's camp wells have run dry.",
+      "The wind sweeps on till the farthest west seems shaken; the moon passes over Beiting in cold light.",
+      "The elders long for the Flying General again—when will they take counsel to build the general's altar?"
+    ],
     "en_title": "秦州杂诗",
     "en_author": "杜甫",
     "en_dynasty": "唐",
     "en_translator": "",
     "en_ready": "",
-    "emotion": "抒怀",
+    "emotion": "沉郁忧时",
     "tags": [
       "唐",
-      "诗",
-      "千家诗"
+      "五律",
+      "杜甫",
+      "边塞",
+      "忧国"
     ],
     "anthology": "千家诗",
     "incipit": "凤林戈未息，鱼海路常难",
-    "notes": "",
-    "appreciation": "",
-    "structure": "首句\"凤林戈未息，鱼海路常难\"起笔点题；次句\"候火云峰峻，悬军幕井乾\"承接延展；三句\"风连西极动，月过北庭寒\"转折翻进；末句\"故老思飞将，何时议筑坛\"收束点旨。",
-    "imagery": "【月】常寄托思乡怀人之情，见\"风连西极动，月过北庭寒。\"句\n\n【风】渲染氛围，或萧瑟或舒畅，见\"风连西极动，月过北庭寒。\"句\n\n【云】或写飘逸或写沉郁，见\"候火云峰峻，悬军幕井乾。\"句\n\n【海】写壮阔豪情，见\"凤林戈未息，鱼海路常难。\"句\n\n【峰】写高峻壮志，见\"候火云峰峻，悬军幕井乾。\"句\n\n【鱼】写自在，见\"凤林戈未息，鱼海路常难。\"句",
-    "background": "此为唐杜甫亲历边塞时所作，写边塞风光与征人情怀，约作于出塞从戎期间。"
+    "notes": "【凤林】凤林关，在今甘肃临夏一带，唐与吐蕃交争之地。\n【戈】干戈，代指战争。\n【鱼海】西北边地地名（一作白亭海，一说居延海一带）。\n【候火】候（hòu），侦察；候火，烽火、烽燧。\n【悬军】深入敌境而孤立无援的军队。\n【幕井】军营帐幕旁的水井。\n【乾】同“干”，枯竭。\n【西极】西方极远之地。\n【北庭】北庭都护府，唐设于西域的军政建置。\n【飞将】“飞将军”李广，汉名将，匈奴畏之；此借指御边良将。\n【筑坛】筑坛拜将之典：汉高祖刘邦筑坛斋戒，拜韩信为大将；此指朝廷登坛拜将、任用良将以安边。",
+    "appreciation": "乾元二年（759）杜甫弃官西行流寓秦州，时吐蕃侵扰、边警频仍，遂有《秦州杂诗二十首》，此为其七。首联凤林未息、鱼海路难，边战边警直陈于前；颔联“候火云峰峻，悬军幕井乾”，烽燧接云、孤军井竭，写军情之急与戍守之苦；颈联风连西极、月过北庭，天地摇动、边月生寒，境界雄浑而忧思深沉；尾联故老思飞将、何时议筑坛，用李广与韩信拜将二典，问朝廷何时起用良将安边，忧国之怀与用世之志并见。边情国事与身世之感交织，是杜甫秦州时期的代表之作。",
+    "structure": "【起】凤林戈未息、鱼海路常难——边战边警的时局。\n【承】候火云峰峻、悬军幕井乾——烽燧孤军的军情。\n【转】风连西极动、月过北庭寒——天地动摇的边塞气象。\n【合】故老思飞将、何时议筑坛——拜将安边的呼吁作结。",
+    "imagery": "【候火云峰】烽燧接云的边警。\n【悬军幕井】孤军井竭的戍苦。\n【风连西极·月过北庭】天地寒动的雄浑境界。\n【筑坛】登坛拜将的用世之望。",
+    "background": "杜甫（712—770），字子美，盛唐现实主义诗歌高峰。乾元二年（759）关辅饥馑，杜甫弃华州司功参军之职西行，流寓秦州（今甘肃天水），作《秦州杂诗二十首》；时吐蕃势力逼近，河陇边警不断。筑坛用韩信典：汉王刘邦择吉日斋戒、设坛场，拜韩信为大将军。",
+    "content_stage": "complete"
   },
   {
     "key": "c16cac9aa0",
@@ -1260,7 +1520,12 @@
       "诗人以凝练笔触描绘出千门万户曈曈日的动人情景。",
       "诗人以凝练笔触描绘出总把新桃换旧符的动人情景。"
     ],
-    "en_lines": [],
+    "en_lines": [
+      "Amid the crackle of firecrackers the old year passes away;",
+      "the spring wind brings warmth into the Tusu wine.",
+      "The rising sun shines bright on thousands of gates and doors;",
+      "all take new peach-wood charms to replace the old."
+    ],
     "note": "【元日】农历正月初一，即春节，是一年的第一天，古代最隆重的节日。\n【爆竹】古人烧竹子使其爆裂发声，用以驱山魈恶鬼，后来演变为用纸卷火药燃放，是春节送旧迎新的核心习俗。\n【一岁除】一年过去了，旧的一年结束。\n【屠苏】即屠苏酒，古代春节时合家饮用的药酒，相传为华佗创制，用多种药材浸泡而成，有避邪防疫、祈求长寿之意；饮法特殊，从年少者开始，年长者最后饮，寓意长者添岁。\n【曈曈（tóng）】日出时光明灿烂的样子，写元日朝阳初照的明丽景象。\n【桃符】古代春节时挂在大门上的两块桃木板，上画神荼、郁垒二神以驱鬼辟邪，每年元日更换，是后世春联的前身。\n【新桃换旧符】用新桃符换下旧桃符，既是春节习俗，也一语双关，暗喻新法取代旧制的除旧布新之意。\n此诗作于宋神宗熙宁二年（1069）正月初一，王安石当年拜参知政事（副宰相），开始推行青苗、均输、募役等新法，即历史上著名的“王安石变法”。\n诗中爆竹、屠苏、桃符等记载了宋代春节的典型习俗，是研究宋代节俗的重要文献。\n此诗并非单纯写节俗，而是借元日除旧布新的气象，寄托作者推行新政、革除旧弊的政治理想与乐观自信。",
     "baihua": "这首宋代王安石的《元日》是《千家诗》中的经典诗作品。全诗以凝练的语言诗人以凝练笔触描绘出爆竹声中一岁除的动人情景。微风轻轻吹拂，带来远方的气息。作品情景交融，意境优美，是诗创作中的佳作。",
     "appr": "《元日》是北宋政治家、诗人王安石于熙宁二年（1069）任参知政事、主持变法之初所作的一首七言绝句。元日即农历正月初一春节，是一年之始。当时王安石拜参知政事，推行新法，革除旧弊，北宋朝廷上下呈现出除旧布新的气象，王安石借春节习俗抒发自己推行变法的政治抱负与乐观自信。清高宗敕编《唐宋诗醇》虽评唐诗，但对王安石此诗“意新语工”颇为称道；宋普闻《诗史》云：“介甫《元日》诗，格高韵远，不徒为节物写。”全诗以起承转合结构成章：起句“爆竹声中一岁除”，从听觉入手，爆竹声声，旧岁已除，开篇即点出春节送旧的习俗；承句“春风送暖入屠苏”，由听觉转触觉与味觉，春风送暖，合家饮屠苏酒，写出新春暖意与节日习俗；转句“千门万户曈曈日”，从视觉写朝阳初照、光明遍洒千家万户的明丽景象，气象宏阔；合句“总把新桃换旧符”，收束点旨，以桃符换新的习俗，寄托除旧布新的变法理想，一语双关。此诗题材为节序即事之作，句句写春节民俗，而句句暗含除旧布新的政治寓意，将节日习俗与政治抱负完美融合，是宋诗“以理入诗”的典型代表，也成为咏春节最著名的诗作，千年来传诵不衰。",
@@ -1268,8 +1533,18 @@
     "img": "【爆竹】声声爆竹，渲染春节热闹喜庆氛围，象征旧岁逝去、旧弊破除；\n\n【春风送暖】和煦春风，既写春日暖意，也暗喻新政带来的生机与希望；\n\n【曈曈日】初升的朝阳，光明灿烂，普照千门万户，象征变法的光明前景与新气象；\n\n【新桃旧符】桃符意象，既是春节驱邪的民俗物品，也象征新制取代旧法的革新。",
     "bg": "此诗作于宋神宗熙宁二年（1069）正月初一。熙宁元年（1068）神宗即位，锐意革新，召王安石入京主持变法。熙宁二年二月王安石拜参知政事，设立制置三司条例司，开始推行青苗法、均输法等一系列新法，史称“熙宁变法”或“王安石变法”。元日之时，王安石见朝廷上下除旧布新，充满生机，自己的政治抱负即将施展，心中充满乐观与自信，遂借春节民俗写下这首名作。诗中爆竹、屠苏、桃符等都是宋代春节的典型习俗，诗风刚健明快，体现出王安石作为政治家的开阔胸襟与改革气魄。",
     "theme": "描写元日春节除旧布新的热闹景象，寄托作者推行新法、革除旧弊的政治抱负，展现出对改革前景的乐观自信。",
-    "en_body": "",
-    "en_translation": [],
+    "en_body": [
+      "Amid the crackle of firecrackers the old year passes away;",
+      "the spring wind brings warmth into the Tusu wine.",
+      "The rising sun shines bright on thousands of gates and doors;",
+      "all take new peach-wood charms to replace the old."
+    ],
+    "en_translation": [
+      "Amid the crackle of firecrackers the old year passes away;",
+      "the spring wind brings warmth into the Tusu wine.",
+      "The rising sun shines bright on thousands of gates and doors;",
+      "all take new peach-wood charms to replace the old."
+    ],
     "en_title": "元日",
     "en_author": "王安石",
     "en_dynasty": "宋",
