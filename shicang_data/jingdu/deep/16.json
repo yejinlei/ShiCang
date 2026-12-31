@@ -220,7 +220,7 @@
       "我愿平东海，身沉心不改。大海无平期，我心无绝时。",
       "呜呼！君不见，西山衔木众鸟多，鹊来燕去自成窠。"
     ],
-    "note": "",
+    "note": "【衔木】神话中炎帝幼女溺死东海化为精卫鸟，常衔西山木石以填东海。\n【一寸身】微小纤弱的身躯。\n【终古】永远、直至世界尽头。\n【自成窠】各自筑巢安居，讽刺随波逐流、苟且偷安的世人。窠，鸟窝。",
     "tr": "",
     "appr": "顾炎武《精卫》借精卫填海的传说抒写坚贞不屈之志。前四句以精卫衔木填海设问，赞其虽渺小而志不馁；中四句“身沉心不改”“我心无绝时”直抒胸臆，表明矢志复国、百折不回之决心；末以众鸟各营私窠反衬，讥讽趋利避害者，愈显精卫之孤高卓绝。",
     "st": "【起】万事有不平，尔何空自苦——以精卫衔木填海起兴，设问其自苦之由。\n【承】长将一寸身，衔木到终古——写精卫以渺小之躯而志不馁，为下文蓄势。\n【转】我愿平东海……我心无绝时——由设问转为直抒，身沉心不改，气骨凛然。\n【合】呜呼！君不见……鹊来燕去自成窠——以众鸟营私作结，与精卫之志对比，褒贬自明。",
@@ -249,18 +249,17 @@
       "呜呼！君不见，西山衔木众鸟多，鹊来燕去自成窠。"
     ],
     "body_from": "全唐诗",
-    "notes": "",
+    "notes": "【衔木】神话中炎帝幼女溺死东海化为精卫鸟，常衔西山木石以填东海。\n【一寸身】微小纤弱的身躯。\n【终古】永远、直至世界尽头。\n【自成窠】各自筑巢安居，讽刺随波逐流、苟且偷安的世人。窠，鸟窝。",
     "translation": "",
     "appreciation": "顾炎武《精卫》借精卫填海的传说抒写坚贞不屈之志。前四句以精卫衔木填海设问，赞其虽渺小而志不馁；中四句“身沉心不改”“我心无绝时”直抒胸臆，表明矢志复国、百折不回之决心；末以众鸟各营私窠反衬，讥讽趋利避害者，愈显精卫之孤高卓绝。",
     "structure": "【起】万事有不平，尔何空自苦——以精卫衔木填海起兴，设问其自苦之由。\n【承】长将一寸身，衔木到终古——写精卫以渺小之躯而志不馁，为下文蓄势。\n【转】我愿平东海……我心无绝时——由设问转为直抒，身沉心不改，气骨凛然。\n【合】呜呼！君不见……鹊来燕去自成窠——以众鸟营私作结，与精卫之志对比，褒贬自明。",
-    "imagery": [
-      "【精卫】衔木填海之神鸟，喻矢志不渝、虽小而不馁的志士。",
-      "【一寸身】极言精卫之渺小，衬其志之宏大，喻孤身而志不屈。",
-      "【东海】精卫所填之海，喻难平的艰险与未竟之业。",
-      "【鹊·燕·窠】各营私巢的众鸟，喻避害趋利、明哲保身之人。"
-    ],
+    "imagery": "【精卫】衔木填海之神鸟，喻矢志不渝、虽小而不馁的志士。\n【一寸身】极言精卫之渺小，衬其志之宏大，喻孤身而志不屈。\n【东海】精卫所填之海，喻难平的艰险与未竟之业。\n【鹊·燕·窠】各营私巢的众鸟，喻避害趋利、明哲保身之人。",
     "background": "顾炎武（1613—1682），字宁人，号亭林，明末清初思想家、学者。明亡后志图恢复，坚贞不屈。此诗借精卫填海言志，寄托其复国不遂而志不衰的孤忠。",
-    "en_translation": "",
+    "en_translation": [
+      "All things in the world have their wrongs — why, then, torment yourself for nothing? With a body but an inch long, you carry wood till the end of time.",
+      "I would fill up the Eastern Sea; though my body sink, my heart will not change. The sea has no day of being filled; my heart has no hour of giving up.",
+      "Alas! Do you not see: on the western hills many birds carry wood, but magpies and swallows come and go, each building its own nest."
+    ],
     "en_title": "精卫",
     "en_author": "顾炎武",
     "en_dynasty": "明清",
@@ -279,7 +278,7 @@
     "key": "ec8ebee769",
     "id": "deep_0803",
     "body_fix": "2026-12",
-    "content_stage": "stage3-batch3"
+    "content_stage": "stage4-batch16"
   },
   {
     "slug": "deep_0806",
@@ -586,7 +585,7 @@
       "仙佛茫茫两未成，只知独夜不平鸣。风蓬飘尽悲歌气，泥絮沾来薄幸名。",
       "十有九人堪白眼，百无一用是书生。莫因诗卷愁成谶，春鸟秋虫自作声。"
     ],
-    "note": "",
+    "note": "【仙佛】道家成仙与佛家成佛，喻出世解脱之路。\n【不平鸣】化用韩愈“大凡物不得其平则鸣”，指借诗抒发胸中不平。\n【风蓬】随风飘转的蓬草，喻身世漂泊。\n【薄幸名】负心薄情的名声。\n【白眼】典出阮籍青白眼，表示轻视厌恶。\n【百无一用是书生】书生在世俗功利面前毫无用处的悲愤自嘲。\n【成谶】诗中忧愁之语不幸应验为现实。谶，预言。",
     "tr": "",
     "appr": "这是黄景仁抒写寒士不平之作。首联写求仙求佛两皆无成，只知独夜作不平之鸣；颔联以风中蓬草、泥中柳絮自况，写飘零潦倒、浪得薄幸之名；颈联“十有九人堪白眼，百无一用是书生”为传诵名句，道尽寒士遭际与自嘲；尾联劝己莫因诗而愁成谶，如春鸟秋虫自吟其声。全诗愤激苍凉，为清代寒士诗的代表。",
     "st": "【起】仙佛茫茫两未成——以仙、佛两途皆茫无所成起笔。\n【承】只知独夜不平鸣——写独夜作不平之鸣，愤懑自见。\n【转】十有九人堪白眼——转出愤世之语：世人多堪白眼。\n【合】莫因诗卷愁成谶——以自我宽解、诗声自鸣收束。",
@@ -613,18 +612,16 @@
       "十有九人堪白眼，百无一用是书生。莫因诗卷愁成谶，春鸟秋虫自作声。"
     ],
     "body_from": "全唐诗",
-    "notes": "",
+    "notes": "【仙佛】道家成仙与佛家成佛，喻出世解脱之路。\n【不平鸣】化用韩愈“大凡物不得其平则鸣”，指借诗抒发胸中不平。\n【风蓬】随风飘转的蓬草，喻身世漂泊。\n【薄幸名】负心薄情的名声。\n【白眼】典出阮籍青白眼，表示轻视厌恶。\n【百无一用是书生】书生在世俗功利面前毫无用处的悲愤自嘲。\n【成谶】诗中忧愁之语不幸应验为现实。谶，预言。",
     "translation": "",
     "appreciation": "这是黄景仁抒写寒士不平之作。首联写求仙求佛两皆无成，只知独夜作不平之鸣；颔联以风中蓬草、泥中柳絮自况，写飘零潦倒、浪得薄幸之名；颈联“十有九人堪白眼，百无一用是书生”为传诵名句，道尽寒士遭际与自嘲；尾联劝己莫因诗而愁成谶，如春鸟秋虫自吟其声。全诗愤激苍凉，为清代寒士诗的代表。",
     "structure": "【起】仙佛茫茫两未成——以仙、佛两途皆茫无所成起笔。\n【承】只知独夜不平鸣——写独夜作不平之鸣，愤懑自见。\n【转】十有九人堪白眼——转出愤世之语：世人多堪白眼。\n【合】莫因诗卷愁成谶——以自我宽解、诗声自鸣收束。",
-    "imagery": [
-      "【风蓬】风中飘转的蓬草，喻身世飘零。",
-      "【泥絮】沾泥的柳絮，喻潦倒失意、落得薄幸之名。",
-      "【白眼】冷淡的目光，喻世俗的势利冷遇。",
-      "【春鸟秋虫】春鸟秋虫自鸣其声，喻情动于中而自发为诗。"
-    ],
+    "imagery": "【风蓬】风中飘转的蓬草，喻身世飘零。\n【泥絮】沾泥的柳絮，喻潦倒失意、落得薄幸之名。\n【白眼】冷淡的目光，喻世俗的势利冷遇。\n【春鸟秋虫】春鸟秋虫自鸣其声，喻情动于中而自发为诗。",
     "background": "《杂感》是清代诗人黄景仁所作。黄景仁（1749—1783），字仲则，一生潦倒不遇。此诗写其怀才不遇、身世飘零的愤懑与自嘲。",
-    "en_translation": [],
+    "en_translation": [
+      "Immortal and Buddha, both are far beyond my reach; I only know how in lone nights I cry against the wrong. Like tumbleweed in wind my grief-song's spirit is blown; like willow-down in mud I've won a name of shallow fame.",
+      "Nine out of ten men well deserve a cold, white stare, while a scholar, of all things, is of no use at all. Let not your verse-book's grief come true as a foretelling; spring birds and autumn insects voice their own songs still."
+    ],
     "en_title": "杂感",
     "en_author": "黄景仁",
     "en_dynasty": "明清",
@@ -641,7 +638,7 @@
     "key": "d17fd990ab",
     "id": "deep_0808",
     "body_fix": "2026-12",
-    "content_stage": "stage3-batch2"
+    "content_stage": "stage4-batch16"
   },
   {
     "slug": "deep_0809",
@@ -819,7 +816,7 @@
       "黄土同抟人，今古何愚贤。即今忽已古，断自何代前。明窗敞流离，高炉爇香烟。左陈端溪砚，右列薛涛笺。",
       "我手写我口，古岂能拘牵。即今流俗语，我若登简编。五千年后人，惊为古斓斑。"
     ],
-    "note": "",
+    "note": "【大块】大自然、天地。\n【大圜】苍天、宇宙。\n【隶首】传说中黄帝时发明算术的史官。\n【羲轩】伏羲氏与轩辕黄帝。\n【三代】夏、商、周三代。\n【六经】《诗》《书》《礼》《乐》《易》《春秋》。\n【糟粕】粗劣无用的残渣。\n【黄土同抟人】女娲抟土造人典故，喻古今人类本质相同。\n【流离】同“琉璃”，指玻璃窗。\n【爇】点燃、焚烧。\n【端溪砚】广东肇庆端溪所产名砚。\n【薛涛笺】唐代女诗人薛涛创制的精美诗笺。\n【我手写我口】倡导诗歌语言解放，以当代鲜活口语入诗。\n【古斓斑】色彩斑斓的古雅典籍。",
     "tr": "",
     "appr": "黄遵宪《杂感》是晚清“诗界革命”的宣言之作。诗由天地开辟、人世悠远说起，指出古今本无定限；继而痛斥俗儒尊古剽窃、不敢创新之弊；末以“我手写我口，古岂能拘牵”点题，主张以俗语入诗、敢于创新，境界开阔，气魄豪迈，开近代诗歌变革之先声。",
     "st": "【起】大块凿混沌……若居三代先——由天地久远说起，指出古今之限本属相对。\n【承】俗儒好尊古……妄造丛罪愆——痛斥俗儒尊古剽窃、禁锢诗文之弊。\n【转】黄土同抟人……右列薛涛笺——以抟土造人不论愚贤、今古本无定断，转出新意。\n【合】我手写我口……惊为古斓斑——以“我手写我口”点题收束，主张创新、以俗语入诗。",
@@ -850,18 +847,18 @@
       "我手写我口，古岂能拘牵。即今流俗语，我若登简编。五千年后人，惊为古斓斑。"
     ],
     "body_from": "全唐诗",
-    "notes": "",
+    "notes": "【大块】大自然、天地。\n【大圜】苍天、宇宙。\n【隶首】传说中黄帝时发明算术的史官。\n【羲轩】伏羲氏与轩辕黄帝。\n【三代】夏、商、周三代。\n【六经】《诗》《书》《礼》《乐》《易》《春秋》。\n【糟粕】粗劣无用的残渣。\n【黄土同抟人】女娲抟土造人典故，喻古今人类本质相同。\n【流离】同“琉璃”，指玻璃窗。\n【爇】点燃、焚烧。\n【端溪砚】广东肇庆端溪所产名砚。\n【薛涛笺】唐代女诗人薛涛创制的精美诗笺。\n【我手写我口】倡导诗歌语言解放，以当代鲜活口语入诗。\n【古斓斑】色彩斑斓的古雅典籍。",
     "translation": "",
     "appreciation": "黄遵宪《杂感》是晚清“诗界革命”的宣言之作。诗由天地开辟、人世悠远说起，指出古今本无定限；继而痛斥俗儒尊古剽窃、不敢创新之弊；末以“我手写我口，古岂能拘牵”点题，主张以俗语入诗、敢于创新，境界开阔，气魄豪迈，开近代诗歌变革之先声。",
     "structure": "【起】大块凿混沌……若居三代先——由天地久远说起，指出古今之限本属相对。\n【承】俗儒好尊古……妄造丛罪愆——痛斥俗儒尊古剽窃、禁锢诗文之弊。\n【转】黄土同抟人……右列薛涛笺——以抟土造人不论愚贤、今古本无定断，转出新意。\n【合】我手写我口……惊为古斓斑——以“我手写我口”点题收束，主张创新、以俗语入诗。",
-    "imagery": [
-      "【大块·大圜】天地宇宙之大，以时间的久远映衬古今相对，气魄雄阔。",
-      "【六经·故纸】俗儒所尊之经典与旧纸，喻尊古泥古之弊。",
-      "【端溪砚·薛涛笺】文房之具，写诗人挥毫著书、务实创新的情状。",
-      "【古斓斑】将今日流俗之语视为后世之古，翻出新意，寄寓变革之志。"
-    ],
+    "imagery": "【大块·大圜】天地宇宙之大，以时间的久远映衬古今相对，气魄雄阔。\n【六经·故纸】俗儒所尊之经典与旧纸，喻尊古泥古之弊。\n【端溪砚·薛涛笺】文房之具，写诗人挥毫著书、务实创新的情状。\n【古斓斑】将今日流俗之语视为后世之古，翻出新意，寄寓变革之志。",
     "background": "黄遵宪（1848—1905），字公度，晚清诗人、外交家，主张“诗界革命”，力求以新思想、新语汇入诗。此诗为其诗学主张的集中表达，反对泥古、提倡创新。",
-    "en_translation": "",
+    "en_translation": [
+      "When the great mass broke through chaos, round and round the great sphere spun; even Li Shou could not reckon how many tens of thousands of years. Fuxi and Xuanyuan made written words — only five thousand years to now. Looking at later men, I seem to live before the Three Dynasties.",
+      "Common scholars love to revere the old, day after day poring over dead paper; if a word is not in the Six Classics, they dare not set it in a poem. The husks the ancients threw away, they drool over at sight; they gladly steal by custom, and rashly heap up their crimes.",
+      "Of yellow clay men are all moulded alike — why should old and new differ in worth? The present has suddenly become the past — from what age shall we draw the line? Bright windows open to the glassy light, a tall stove burns its incense; on the left the Duanxi inkstone, on the right Xue Tao's fine paper.",
+      "My hand writes what my mouth speaks — how can the ancients bind me? Even the vulgar words of today, if I set them on the page, five thousand years hence men will marvel at as antique and bright."
+    ],
     "en_title": "杂感",
     "en_author": "黄遵宪",
     "en_dynasty": "明清",
@@ -882,7 +879,7 @@
     "key": "13bc94d792",
     "id": "deep_0811",
     "body_fix": "2026-12",
-    "content_stage": "stage3-batch3"
+    "content_stage": "stage4-batch16"
   },
   {
     "slug": "deep_0812",
@@ -895,7 +892,7 @@
       "金粉东南十五州，万重恩怨属名流。牢盆狎客操全算，团扇才人踞上游。",
       "避席畏闻文字狱，著书都为稻粱谋。田横五百人安在，难道归来尽列侯。"
     ],
-    "note": "",
+    "note": "【金粉东南】指繁华绮丽的江南地区。\n【牢盆狎客】指把持盐政牟利的盐商及其清客幕僚。牢盆，煮盐器具。\n【团扇才人】指只会题诗画扇、附庸风雅的文人。\n【文字狱】清代严酷的思想文化禁锢与文字迫害。\n【稻粱谋】为糊口谋生奔波。\n【田横五百人】秦末齐王田横自刎后，五百义士皆从死海岛，此处反问感慨当世气节沦丧。",
     "tr": "",
     "appr": "这是龚自珍借咏史讽世的名篇。诗人说东南繁华之地，恩怨纷争尽出名流之间；盐商狎客操纵算计，轻薄文士窃据要津。士人避席唯恐牵涉文字狱，著书只为稻粱生计；当年田横五百义士如今何在，难道归来都成了列侯？诗人抨击世风颓靡、士人风骨尽失，暗讽清代文字狱之酷，笔锋冷峻沉痛。",
     "st": "【起】金粉东南十五州——以繁华东南起笔，铺陈世态。\n【承】万重恩怨属名流——写恩怨纷争皆出名流，讽其虚浮。\n【转】避席畏闻文字狱——转出文祸之酷，士人恐惧避席。\n【合】田横五百人安在——以田横义士发问收束，慨叹风骨不存。",
@@ -922,18 +919,16 @@
       "避席畏闻文字狱，著书都为稻粱谋。田横五百人安在，难道归来尽列侯。"
     ],
     "body_from": "全唐诗",
-    "notes": "",
+    "notes": "【金粉东南】指繁华绮丽的江南地区。\n【牢盆狎客】指把持盐政牟利的盐商及其清客幕僚。牢盆，煮盐器具。\n【团扇才人】指只会题诗画扇、附庸风雅的文人。\n【文字狱】清代严酷的思想文化禁锢与文字迫害。\n【稻粱谋】为糊口谋生奔波。\n【田横五百人】秦末齐王田横自刎后，五百义士皆从死海岛，此处反问感慨当世气节沦丧。",
     "translation": "",
     "appreciation": "这是龚自珍借咏史讽世的名篇。诗人说东南繁华之地，恩怨纷争尽出名流之间；盐商狎客操纵算计，轻薄文士窃据要津。士人避席唯恐牵涉文字狱，著书只为稻粱生计；当年田横五百义士如今何在，难道归来都成了列侯？诗人抨击世风颓靡、士人风骨尽失，暗讽清代文字狱之酷，笔锋冷峻沉痛。",
     "structure": "【起】金粉东南十五州——以繁华东南起笔，铺陈世态。\n【承】万重恩怨属名流——写恩怨纷争皆出名流，讽其虚浮。\n【转】避席畏闻文字狱——转出文祸之酷，士人恐惧避席。\n【合】田横五百人安在——以田横义士发问收束，慨叹风骨不存。",
-    "imagery": [
-      "【金粉】六朝以来的繁华粉饰，喻虚浮的东南世风。",
-      "【牢盆狎客】盐商与帮闲清客，代指操纵财势的势利之徒。",
-      "【文字狱】清代罗织文网的冤狱。",
-      "【田横五百人】田横部下五百义士，喻忠义风骨。"
-    ],
+    "imagery": "【金粉】六朝以来的繁华粉饰，喻虚浮的东南世风。\n【牢盆狎客】盐商与帮闲清客，代指操纵财势的势利之徒。\n【文字狱】清代罗织文网的冤狱。\n【田横五百人】田横部下五百义士，喻忠义风骨。",
     "background": "《咏史》是龚自珍道光年间所作。当时清代文网严密、文字狱屡兴，士风颓靡。诗人借咏史抨击时弊，寄寓对世风与士节的忧虑。",
-    "en_translation": [],
+    "en_translation": [
+      "In the gold-dusted Southeast, throughout its fifteen states, all the feuds and passions fall to men of fame; salt merchants' hangers-on work out the whole account, while shallow, silken wits hold the upper stations.",
+      "They leave their seats, alarmed by word-imprisonment; they write their books only to earn daily bread. Where are Tian Heng's five hundred faithful men — could they all come back as lords?"
+    ],
     "en_title": "咏史",
     "en_author": "龚自珍",
     "en_dynasty": "明清",
@@ -950,7 +945,7 @@
     "key": "250ec82a48",
     "id": "deep_0812",
     "body_fix": "2026-12",
-    "content_stage": "stage3-batch2"
+    "content_stage": "stage4-batch16"
   },
   {
     "slug": "deep_0813",
@@ -963,7 +958,7 @@
       "春夜伤心坐画屏，不如放眼入青冥。一山突起丘陵妒，万籁无言帝坐灵。",
       "塞上似腾奇女气，江东久陨少微星。平生不蓄湘累问，唤出姮娥诗与听。"
     ],
-    "note": "",
+    "note": "【画屏】绘有图画的屏风。\n【青冥】高远青苍的天空。\n【帝坐灵】星宿名（帝座星），喻朝廷中枢。\n【少微星】星名，古代象征处士贤人；陨落喻贤才凋零。\n【湘累】指屈原（累，无罪而囚死）。\n【姮娥】即嫦娥，月中仙女。",
     "tr": "",
     "appr": "这是龚自珍《夜坐》二首之一，写春夜独坐的忧愤。诗人春夜对屏伤心，索性放眼夜空：山峰突起而遭丘陵嫉妒，万籁俱寂似天威森然。塞上仿佛升腾奇女的灵气，江东少微星久已陨落；诗人平生不学屈原的天问，却唤出嫦娥来听其诗。全篇意象奇崛，寄托其怀才不遇、忧世愤激之情。",
     "st": "【起】春夜伤心坐画屏——点出春夜独坐、对屏伤心之情。\n【承】不如放眼入青冥——由室内转向夜空，拓开境界。\n【转】一山突起丘陵妒——借山丘相妒，隐喻才高见嫉。\n【合】唤出姮娥诗与听——以唤月中嫦娥听诗作结，奇想孤高。",
@@ -990,19 +985,16 @@
       "塞上似腾奇女气，江东久陨少微星。平生不蓄湘累问，唤出姮娥诗与听。"
     ],
     "body_from": "全唐诗",
-    "notes": "",
+    "notes": "【画屏】绘有图画的屏风。\n【青冥】高远青苍的天空。\n【帝坐灵】星宿名（帝座星），喻朝廷中枢。\n【少微星】星名，古代象征处士贤人；陨落喻贤才凋零。\n【湘累】指屈原（累，无罪而囚死）。\n【姮娥】即嫦娥，月中仙女。",
     "translation": "",
     "appreciation": "这是龚自珍《夜坐》二首之一，写春夜独坐的忧愤。诗人春夜对屏伤心，索性放眼夜空：山峰突起而遭丘陵嫉妒，万籁俱寂似天威森然。塞上仿佛升腾奇女的灵气，江东少微星久已陨落；诗人平生不学屈原的天问，却唤出嫦娥来听其诗。全篇意象奇崛，寄托其怀才不遇、忧世愤激之情。",
     "structure": "【起】春夜伤心坐画屏——点出春夜独坐、对屏伤心之情。\n【承】不如放眼入青冥——由室内转向夜空，拓开境界。\n【转】一山突起丘陵妒——借山丘相妒，隐喻才高见嫉。\n【合】唤出姮娥诗与听——以唤月中嫦娥听诗作结，奇想孤高。",
-    "imagery": [
-      "【画屏】屏风，独坐伤心的背景。",
-      "【青冥】青苍的夜空。",
-      "【山／丘陵】突起的山与嫉妒的丘陵，喻才高遭忌。",
-      "【少微星】象征名士之星，喻人才凋零。",
-      "【姮娥】嫦娥，诗人唤之听诗的对象，寄寓孤怀。"
-    ],
+    "imagery": "【画屏】屏风，独坐伤心的背景。\n【青冥】青苍的夜空。\n【山／丘陵】突起的山与嫉妒的丘陵，喻才高遭忌。\n【少微星】象征名士之星，喻人才凋零。\n【姮娥】嫦娥，诗人唤之听诗的对象，寄寓孤怀。",
     "background": "《夜坐》是龚自珍所著组诗（二首）。清代文网森严、人才凋敝，此诗寄托其忧世愤激与才高不遇之感，作于道光年间。",
-    "en_translation": [],
+    "en_translation": [
+      "Sitting in sorrow by the painted screen this spring night, better far to gaze up into the dark blue deep; one peak juts high, and hills around it grow with spite, all sounds are hushed, as if the Lord on high kept silent watch.",
+      "On the frontier a hero maiden's aura seems to rise, while o'er the East the star of scholars long has fallen low. I never stored up Qu Yuan's agonizing cries; I call out Chang'e to hear my verses as they flow."
+    ],
     "en_title": "夜坐",
     "en_author": "龚自珍",
     "en_dynasty": "明清",
@@ -1019,7 +1011,7 @@
     "key": "28798f7118",
     "id": "deep_0813",
     "body_fix": "2026-12",
-    "content_stage": "stage3-batch2"
+    "content_stage": "stage4-batch16"
   },
   {
     "slug": "deep_0814",
